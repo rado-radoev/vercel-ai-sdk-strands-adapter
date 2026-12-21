@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "strands-ai-sdk-adapter": "file:../.."
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "tsx": "4.23.16",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "custom-contract-layer-example",
+  "private": true,
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

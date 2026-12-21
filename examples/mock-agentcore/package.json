@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "strands-ai-sdk-adapter": "file:../.."
+  },
+  "description": "TypeScript mock of the Amazon Bedrock AgentCore Runtime HTTP contract (POST /invocations + GET /ping) emitting scripted Strands TypeScript wire events over SSE. Used by the strands-ai-sdk-adapter examples and E2E suite.",
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "tsx": "4.23.16",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "mock-agentcore-example",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

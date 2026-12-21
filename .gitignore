@@ -1,0 +1,14 @@
+.AGENTS/
+node_modules/
+dist/
+*.tgz
+coverage/
+*.tsbuildinfo
+.smoke-tmp/
+etc/tmp/
+temp/
+e2e/.app/
+e2e/artifacts/
+e2e/test-results/
+.next/
+.typedoc-out/

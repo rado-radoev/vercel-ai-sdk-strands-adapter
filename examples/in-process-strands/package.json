@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "@strands-agents/sdk": "1.29.0",
+    "ai": "6.0.351",
+    "strands-ai-sdk-adapter": "file:../..",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "tsx": "4.23.16",
+    "typescript": "npm:@typescript/typescript6@6.0.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "in-process-strands-example",
+  "private": true,
+  "scripts": {
+    "demo": "tsx src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

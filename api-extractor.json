@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/api-extractor/v7/api-extractor.schema.json",
+  "apiReport": {
+    "enabled": true,
+    "reportFolder": "<projectFolder>/etc",
+    "reportTempFolder": "<projectFolder>/temp"
+  },
+  "bundledPackages": [],
+  "compiler": { "tsconfigFilePath": "<projectFolder>/tsconfig.build.json" },
+  "docModel": { "enabled": false },
+  "dtsRollup": { "enabled": false },
+  "mainEntryPointFilePath": "<projectFolder>/dist/index.d.ts",
+  "messages": {
+    "compilerMessageReporting": { "default": { "logLevel": "warning" } },
+    "extractorMessageReporting": { "default": { "logLevel": "warning" } },
+    "tsdocMessageReporting": { "default": { "logLevel": "warning" } }
+  },
+  "tsdocMetadata": { "enabled": false }
+}

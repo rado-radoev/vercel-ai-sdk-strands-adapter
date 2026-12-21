@@ -1,0 +1,9 @@
+dist
+node_modules
+coverage
+.AGENTS
+etc
+*.tgz
+package-lock.json
+.smoke-tmp
+temp/

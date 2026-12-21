@@ -1,0 +1,17 @@
+{
+  "description": "End-to-end gate: packed adapter tarball -> real Next.js useChat app -> mock AgentCore -> headless Chromium (TEST-PLAN E1-E12).",
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "strands-ai-sdk-adapter-e2e",
+  "private": true,
+  "scripts": {
+    "test": "node run.mjs",
+    "test:specs": "playwright test"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
