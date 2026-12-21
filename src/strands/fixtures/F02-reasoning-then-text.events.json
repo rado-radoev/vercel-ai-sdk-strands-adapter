@@ -1,0 +1,232 @@
+[
+  {
+    "type": "beforeInvocationEvent"
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "text": "Think, then answer"
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeModelCallEvent",
+    "projectedInputTokens": 5
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStartEvent",
+      "role": "assistant"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "reasoningContentDelta",
+        "text": "Think"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "reasoningContentDelta",
+        "text": "ing"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "reasoningContentDelta",
+        "signature": "sig-1"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStopEvent"
+    }
+  },
+  {
+    "type": "contentBlockEvent",
+    "contentBlock": {
+      "reasoning": {
+        "text": "Thinking",
+        "signature": "sig-1"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "textDelta",
+        "text": "Answer"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStopEvent"
+    }
+  },
+  {
+    "type": "contentBlockEvent",
+    "contentBlock": {
+      "text": "Answer"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMetadataEvent",
+      "usage": {
+        "inputTokens": 12,
+        "outputTokens": 9,
+        "totalTokens": 21
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStopEvent",
+      "stopReason": "endTurn"
+    }
+  },
+  {
+    "type": "modelMessageEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "reasoning": {
+            "text": "Thinking",
+            "signature": "sig-1"
+          }
+        },
+        {
+          "text": "Answer"
+        }
+      ],
+      "metadata": {
+        "usage": {
+          "inputTokens": 12,
+          "outputTokens": 9,
+          "totalTokens": 21
+        }
+      }
+    },
+    "stopReason": "endTurn"
+  },
+  {
+    "type": "afterModelCallEvent",
+    "attemptCount": 1,
+    "stopData": {
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "reasoning": {
+              "text": "Thinking",
+              "signature": "sig-1"
+            }
+          },
+          {
+            "text": "Answer"
+          }
+        ],
+        "metadata": {
+          "usage": {
+            "inputTokens": 12,
+            "outputTokens": 9,
+            "totalTokens": 21
+          }
+        }
+      },
+      "stopReason": "endTurn"
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "reasoning": {
+            "text": "Thinking",
+            "signature": "sig-1"
+          }
+        },
+        {
+          "text": "Answer"
+        }
+      ],
+      "metadata": {
+        "usage": {
+          "inputTokens": 12,
+          "outputTokens": 9,
+          "totalTokens": 21
+        }
+      }
+    }
+  },
+  {
+    "type": "afterInvocationEvent"
+  },
+  {
+    "type": "agentResultEvent",
+    "result": {
+      "type": "agentResult",
+      "stopReason": "endTurn",
+      "lastMessage": {
+        "role": "assistant",
+        "content": [
+          {
+            "reasoning": {
+              "text": "Thinking",
+              "signature": "sig-1"
+            }
+          },
+          {
+            "text": "Answer"
+          }
+        ],
+        "metadata": {
+          "usage": {
+            "inputTokens": 12,
+            "outputTokens": 9,
+            "totalTokens": 21
+          }
+        }
+      }
+    }
+  }
+]

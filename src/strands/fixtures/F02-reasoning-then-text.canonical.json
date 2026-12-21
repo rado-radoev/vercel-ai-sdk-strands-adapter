@@ -1,0 +1,84 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "messageId": "msg-1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "reasoning-start",
+    "blockId": "reasoning-0",
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "reasoning-delta",
+    "blockId": "reasoning-0",
+    "delta": "Think",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "reasoning-delta",
+    "blockId": "reasoning-0",
+    "delta": "ing",
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "reasoning-end",
+    "blockId": "reasoning-0",
+    "signature": "sig-1",
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 6
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-0",
+    "delta": "Answer",
+    "runId": "run-1",
+    "sequence": 7
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 8
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-1",
+    "finishReason": "stop",
+    "usage": {
+      "inputTokens": 12,
+      "outputTokens": 9,
+      "totalTokens": 21
+    },
+    "runId": "run-1",
+    "sequence": 9
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "usage": {
+      "inputTokens": 12,
+      "outputTokens": 9,
+      "totalTokens": 21
+    },
+    "runId": "run-1",
+    "sequence": 10
+  }
+]
