@@ -1,0 +1,9 @@
+[
+  {
+    "type": "text-delta",
+    "text": "Hi."
+  },
+  {
+    "type": "done"
+  }
+]

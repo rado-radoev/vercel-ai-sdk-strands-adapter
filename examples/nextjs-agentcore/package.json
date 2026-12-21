@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+    "@ai-sdk/react": "3.0.354",
+    "@aws-sdk/client-bedrock-agentcore": "3.1194.0",
+    "@strands-agents/sdk": "1.29.0",
+    "ai": "6.0.351",
+    "bedrock-agentcore": "0.6.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "strands-ai-sdk-adapter": "file:../..",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "nextjs-agentcore-example",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "test:entrypoint": "vitest run --config agentcore-entrypoint/vitest.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

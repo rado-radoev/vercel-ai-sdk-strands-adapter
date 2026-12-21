@@ -1,0 +1,92 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "agentcore-step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "reasoning-start",
+    "blockId": "reasoning-0",
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "reasoning-delta",
+    "blockId": "reasoning-0",
+    "delta": "Checking sources…",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "reasoning-end",
+    "blockId": "reasoning-0",
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-0",
+    "delta": "Paris is in France.",
+    "runId": "run-1",
+    "sequence": 6
+  },
+  {
+    "type": "source",
+    "sourceId": "src-1",
+    "source": {
+      "kind": "url",
+      "url": "https://example.com/paris",
+      "title": "Paris"
+    },
+    "runId": "run-1",
+    "sequence": 7
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-0",
+    "citations": [
+      {
+        "sourceId": "src-1",
+        "title": "Paris",
+        "location": {
+          "kind": "web",
+          "url": "https://example.com/paris"
+        },
+        "citedText": ["Paris is in France."]
+      }
+    ],
+    "runId": "run-1",
+    "sequence": 8
+  },
+  {
+    "type": "step-finished",
+    "stepId": "agentcore-step-1",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 9
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "usage": {
+      "inputTokens": 12,
+      "outputTokens": 7,
+      "totalTokens": 19
+    },
+    "runId": "run-1",
+    "sequence": 10
+  }
+]

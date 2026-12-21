@@ -1,0 +1,35 @@
+[
+  {
+    "type": "reasoning-delta",
+    "text": "Checking sources…"
+  },
+  {
+    "type": "text-delta",
+    "text": "Paris is in France."
+  },
+  {
+    "type": "citation",
+    "citation": {
+      "location": {
+        "type": "web",
+        "url": "https://example.com/paris",
+        "title": "Paris"
+      },
+      "generatedContent": {
+        "text": "Paris is in France."
+      }
+    }
+  },
+  {
+    "type": "usage",
+    "usage": {
+      "inputTokens": 12,
+      "outputTokens": 7,
+      "totalTokens": 19
+    }
+  },
+  {
+    "type": "done",
+    "stopReason": "endTurn"
+  }
+]

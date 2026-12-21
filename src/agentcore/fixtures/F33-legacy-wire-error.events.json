@@ -1,0 +1,10 @@
+[
+  {
+    "type": "text-delta",
+    "text": "Partial ans"
+  },
+  {
+    "type": "error",
+    "error": "model exploded"
+  }
+]

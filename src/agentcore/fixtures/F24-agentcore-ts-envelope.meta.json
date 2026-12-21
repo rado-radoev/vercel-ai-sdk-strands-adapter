@@ -1,0 +1,10 @@
+{
+  "provenance": "Strands frames recorded from a real @strands-agents/sdk@1.29.0 fake-Model run (the F04 recording); envelope frames ({data:{...}} wrap, raw-string, heartbeat, custom event) composed per TEST-PLAN F24; canonical recorded by replaying the SSE bytes through the agentcore source",
+  "recorded": true,
+  "sdkVersion": "1.29.0",
+  "expectedWarnings": ["unknown-envelope"],
+  "recordedWarnings": ["unknown-envelope"],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 F24 (unknown-envelope for the custom frame; the wrapped yield unwraps silently and the heartbeat produces no frame) and hand-checked against the recorded warnings",
+  "recordingNotes": "Shorthand 'hello' text opens its own implicit step (agentcore-step-1) closed before the Strands step-2; heartbeat produces no frame; second-turn text carries a 4-byte emoji and CRLF framing per F27/P3. Wire tool results arrive wrapped as {toolResult:{...}}; the dialect unwraps one level in classifyToolResult, so the tool output lands as tool-output-available.",
+  "options": null
+}

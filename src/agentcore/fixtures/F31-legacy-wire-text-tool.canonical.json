@@ -1,0 +1,111 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "agentcore-step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-0",
+    "delta": "Let me check. ",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "tool-input-start",
+    "toolCallId": "tooluse_1",
+    "toolName": "calculator",
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "tool-input-delta",
+    "toolCallId": "tooluse_1",
+    "inputTextDelta": "{\"a\": 5,",
+    "runId": "run-1",
+    "sequence": 6
+  },
+  {
+    "type": "tool-input-delta",
+    "toolCallId": "tooluse_1",
+    "inputTextDelta": " \"b\": 3}",
+    "runId": "run-1",
+    "sequence": 7
+  },
+  {
+    "type": "tool-input-available",
+    "toolCallId": "tooluse_1",
+    "toolName": "calculator",
+    "input": {
+      "a": 5,
+      "b": 3
+    },
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 8
+  },
+  {
+    "type": "tool-output-available",
+    "toolCallId": "tooluse_1",
+    "content": [
+      {
+        "type": "text",
+        "text": "8"
+      }
+    ],
+    "runId": "run-1",
+    "sequence": 9
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 10
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-0",
+    "delta": "The answer is 8.",
+    "runId": "run-1",
+    "sequence": 11
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 12
+  },
+  {
+    "type": "step-finished",
+    "stepId": "agentcore-step-1",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 13
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 14
+  }
+]

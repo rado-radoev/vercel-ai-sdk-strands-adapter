@@ -1,0 +1,46 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "agentcore-step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-0",
+    "delta": "Hi.",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "step-finished",
+    "stepId": "agentcore-step-1",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 6
+  }
+]

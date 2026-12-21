@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "fixtures": [
+    {
+      "id": "F24",
+      "name": "agentcore-ts-envelope",
+      "legs": {
+        "canonical": "F24-agentcore-ts-envelope.canonical.json",
+        "meta": "F24-agentcore-ts-envelope.meta.json",
+        "sse": "F24-agentcore-ts-envelope.sse.txt"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F25",
+      "name": "agentcore-ts-error-frame",
+      "programmatic": {
+        "file": "src/agentcore/normalize.test.ts",
+        "test": "TC-E07 error frames become run-error"
+      },
+      "oracle": {
+        "programmatic": {
+          "file": "src/agentcore/normalize.test.ts",
+          "test": "TC-E07 error frames become run-error"
+        }
+      }
+    },
+    {
+      "id": "F26",
+      "name": "agentcore-json-response",
+      "programmatic": {
+        "file": "src/agentcore/source.test.ts",
+        "test": "TC-H14/F26 non-streaming JSON string becomes a text terminal"
+      },
+      "oracle": {
+        "programmatic": {
+          "file": "src/agentcore/source.test.ts",
+          "test": "TC-H14/F26 non-streaming JSON string becomes a text terminal"
+        }
+      }
+    },
+    {
+      "id": "F26b",
+      "name": "agentcore-json-response-object",
+      "programmatic": {
+        "file": "src/agentcore/source.test.ts",
+        "test": "F26b non-streaming JSON object becomes strands-response data"
+      },
+      "oracle": {
+        "programmatic": {
+          "file": "src/agentcore/source.test.ts",
+          "test": "F26b non-streaming JSON object becomes strands-response data"
+        }
+      }
+    },
+    {
+      "id": "F27",
+      "name": "sse-split-invariance",
+      "programmatic": {
+        "file": "src/strands/fixtures.test.ts",
+        "test": "F27 F24 SSE bytes parse identically at every split offset"
+      },
+      "oracle": {
+        "programmatic": {
+          "file": "src/strands/fixtures.test.ts",
+          "test": "F27 F24 SSE bytes parse identically at every split offset"
+        }
+      }
+    },
+    {
+      "id": "F31",
+      "name": "legacy-wire-text-tool",
+      "legs": {
+        "canonical": "F31-legacy-wire-text-tool.canonical.json",
+        "meta": "F31-legacy-wire-text-tool.meta.json",
+        "events": "F31-legacy-wire-text-tool.events.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F32",
+      "name": "legacy-wire-citation-usage",
+      "legs": {
+        "canonical": "F32-legacy-wire-citation-usage.canonical.json",
+        "meta": "F32-legacy-wire-citation-usage.meta.json",
+        "events": "F32-legacy-wire-citation-usage.events.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F32b",
+      "name": "legacy-wire-done-no-stopreason",
+      "legs": {
+        "canonical": "F32b-legacy-wire-done-no-stopreason.canonical.json",
+        "meta": "F32b-legacy-wire-done-no-stopreason.meta.json",
+        "events": "F32b-legacy-wire-done-no-stopreason.events.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F33",
+      "name": "legacy-wire-error",
+      "legs": {
+        "canonical": "F33-legacy-wire-error.canonical.json",
+        "meta": "F33-legacy-wire-error.meta.json",
+        "events": "F33-legacy-wire-error.events.json"
+      },
+      "oracle": {
+        "expectError": true
+      }
+    },
+    {
+      "id": "F34",
+      "name": "canonical-passthrough",
+      "programmatic": {
+        "file": "src/agentcore/normalize.test.ts",
+        "test": "F34 canonical passthrough: discrimination probes + gapless re-stamp after transforms"
+      },
+      "oracle": {
+        "programmatic": {
+          "file": "src/agentcore/normalize.test.ts",
+          "test": "F34 canonical passthrough: discrimination probes + gapless re-stamp after transforms"
+        }
+      }
+    }
+  ]
+}

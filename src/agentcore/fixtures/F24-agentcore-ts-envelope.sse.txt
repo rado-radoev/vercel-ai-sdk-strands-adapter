@@ -1,0 +1,75 @@
+data: {"type":"beforeInvocationEvent"}
+
+data: {"type":"messageAddedEvent","message":{"role":"user","content":[{"text":"What is 5+3?"}]}}
+
+data: {"type":"beforeModelCallEvent","projectedInputTokens":86}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelMessageStartEvent","role":"assistant"}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelContentBlockStartEvent","start":{"type":"toolUseStart","name":"calculator","toolUseId":"tooluse_1"}}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelContentBlockDeltaEvent","delta":{"type":"toolUseInputDelta","input":"{\"a\": 5,"}}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelContentBlockDeltaEvent","delta":{"type":"toolUseInputDelta","input":" \"b\":"}}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelContentBlockDeltaEvent","delta":{"type":"toolUseInputDelta","input":" 3}"}}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelContentBlockStopEvent"}}
+
+data: {"type":"contentBlockEvent","contentBlock":{"toolUse":{"name":"calculator","toolUseId":"tooluse_1","input":{"a":5,"b":3}}}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelMetadataEvent","usage":{"inputTokens":20,"outputTokens":10,"totalTokens":30}}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelMessageStopEvent","stopReason":"toolUse"}}
+
+data: {"type":"modelMessageEvent","message":{"role":"assistant","content":[{"toolUse":{"name":"calculator","toolUseId":"tooluse_1","input":{"a":5,"b":3}}}],"metadata":{"usage":{"inputTokens":20,"outputTokens":10,"totalTokens":30}}},"stopReason":"toolUse"}
+
+data: {"type":"afterModelCallEvent","attemptCount":1,"stopData":{"message":{"role":"assistant","content":[{"toolUse":{"name":"calculator","toolUseId":"tooluse_1","input":{"a":5,"b":3}}}],"metadata":{"usage":{"inputTokens":20,"outputTokens":10,"totalTokens":30}}},"stopReason":"toolUse"}}
+
+data: {"type":"beforeToolsEvent","message":{"role":"assistant","content":[{"toolUse":{"name":"calculator","toolUseId":"tooluse_1","input":{"a":5,"b":3}}}],"metadata":{"usage":{"inputTokens":20,"outputTokens":10,"totalTokens":30}}}}
+
+data: {"type":"beforeToolCallEvent","toolUse":{"name":"calculator","toolUseId":"tooluse_1","input":{"a":5,"b":3}}}
+
+data: {"type":"afterToolCallEvent","toolUse":{"name":"calculator","toolUseId":"tooluse_1","input":{"a":5,"b":3}},"result":{"toolResult":{"toolUseId":"tooluse_1","status":"success","content":[{"text":"8"}]}}}
+
+data: {"type":"toolResultEvent","result":{"toolResult":{"toolUseId":"tooluse_1","status":"success","content":[{"text":"8"}]}}}
+
+data: {"data":{"type":"afterToolsEvent","message":{"role":"user","content":[{"toolResult":{"toolUseId":"tooluse_1","status":"success","content":[{"text":"8"}]}}]}}}
+
+data: {"type":"messageAddedEvent","message":{"role":"assistant","content":[{"toolUse":{"name":"calculator","toolUseId":"tooluse_1","input":{"a":5,"b":3}}}],"metadata":{"usage":{"inputTokens":20,"outputTokens":10,"totalTokens":30}}}}
+
+data: {"type":"messageAddedEvent","message":{"role":"user","content":[{"toolResult":{"toolUseId":"tooluse_1","status":"success","content":[{"text":"8"}]}}]}}
+
+data: hello
+
+: ping
+
+event: custom
+data: {"x":1}
+
+data: {"type":"beforeModelCallEvent","projectedInputTokens":31}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelMessageStartEvent","role":"assistant"}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelContentBlockStartEvent"}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelContentBlockDeltaEvent","delta":{"type":"textDelta","text":"The answer is 8. 😀"}}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelContentBlockStopEvent"}}
+
+data: {"type":"contentBlockEvent","contentBlock":{"text":"The answer is 8. 😀"}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelMetadataEvent","usage":{"inputTokens":25,"outputTokens":8,"totalTokens":33}}}
+
+data: {"type":"modelStreamUpdateEvent","event":{"type":"modelMessageStopEvent","stopReason":"endTurn"}}
+
+data: {"type":"modelMessageEvent","message":{"role":"assistant","content":[{"text":"The answer is 8. 😀"}],"metadata":{"usage":{"inputTokens":25,"outputTokens":8,"totalTokens":33}}},"stopReason":"endTurn"}
+
+data: {"type":"afterModelCallEvent","attemptCount":1,"stopData":{"message":{"role":"assistant","content":[{"text":"The answer is 8. 😀"}],"metadata":{"usage":{"inputTokens":25,"outputTokens":8,"totalTokens":33}}},"stopReason":"endTurn"}}
+
+data: {"type":"messageAddedEvent","message":{"role":"assistant","content":[{"text":"The answer is 8. 😀"}],"metadata":{"usage":{"inputTokens":25,"outputTokens":8,"totalTokens":33}}}}
+
+data: {"type":"afterInvocationEvent"}
+
+data: {"type":"agentResultEvent","result":{"type":"agentResult","stopReason":"endTurn","lastMessage":{"role":"assistant","content":[{"text":"The answer is 8. 😀"}],"metadata":{"usage":{"inputTokens":25,"outputTokens":8,"totalTokens":33}}}}}
+
