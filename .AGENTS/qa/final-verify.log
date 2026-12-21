@@ -1,0 +1,12 @@
+
+> strands-ai-sdk-adapter@0.1.0 verify
+> npm run format:check && npm run lint && npm run typecheck && npm run test && npm run test:types && npm run test:coverage && npm run build && npm run check:warnings && npm run check:api && npm run test:smoke && npm run check:examples
+
+
+> strands-ai-sdk-adapter@0.1.0 format:check
+> prettier --check .
+
+Checking formatting...
+[warn] examples/nextjs-agentcore/tsconfig.json
+[warn] src/strands-sdk/agent-like.ts
+[warn] Code style issues found in 2 files. Run Prettier with --write to fix.

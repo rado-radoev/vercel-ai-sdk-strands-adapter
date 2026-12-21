@@ -1,0 +1,25 @@
+=== git status ===
+On branch fix/b7-gates
+nothing to commit, working tree clean
+=== git log (B7 branch) ===
+43352ca test(next): TC-H09 leak check strips random messageId UUID
+a00928b fix(gates): build cleans dist first so stale outputs never ship
+0c4801c chore(examples): refresh locks for coverage-istanbul devDep
+fd89017 fix(gates): clean-verify honors CLEAN_VERIFY_TMPDIR, reports failing step
+d4e9dc2 fix(gates): parser-based comment strip with re-parse self-check
+40cb9ab style: prettier strip-dist-comments
+96ca903 fix(gates): comment-strip build keeps release tags; fix P1/P8 property defects
+a0ab4f7 style: prettier on B7 gate files
+82b8623 fix(smoke): bare-core emit returns outputs/warnings shape
+c02ad2c fix(smoke): bare-core transition call passes the emit function
+188b324 test: close per-scope coverage gaps (B7)
+82e8231 fix(pack): exclude d.ts.map to meet PK2 budget at final size; smoke consumer fixes
+661108d docs(typedoc): document all public members, fix links and exports (B7)
+0508965 fix(gates): smoke npm resolution, tsbuildinfo conflict, lint-clean factory validation
+ff8e8d7 test(properties): complete P1-P11 property suite at fixed seeds (G9)
+a69ed28 test(fixtures): manifest-driven fixture legs, real-SDK re-recording, F24/F29 (ADR-046.8)
+3f99971 feat(gates): B7 gate infrastructure — verify chain, libcheck, pack gate, smoke matrix, coverage scopes
+=== diff stat vs fix/integration ===
+ typedoc.json                                       |   20 +
+ vitest.config.ts                                   |   59 +
+ 187 files changed, 18018 insertions(+), 1217 deletions(-)

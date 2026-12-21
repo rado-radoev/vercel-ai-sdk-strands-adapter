@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "kind": "request",
+      "at": "2026-12-21T19:10:29.631Z",
+      "sessionId": "chat-K7icrW9XSGdyKOnX-aaaa2ca9ce33c17c",
+      "scenario": "legacy-tool",
+      "payload": {
+        "version": 1,
+        "messages": [
+          {
+            "id": "CD9FytkGqpBzIaCC",
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "text": "legacy please"
+              }
+            ]
+          }
+        ],
+        "prompt": "legacy please",
+        "messageId": "CD9FytkGqpBzIaCC",
+        "chatId": "K7icrW9XSGdyKOnX",
+        "sessionId": "chat-K7icrW9XSGdyKOnX-aaaa2ca9ce33c17c",
+        "trigger": "submit-message",
+        "metadata": {
+          "scenario": "legacy-tool"
+        }
+      }
+    },
+    {
+      "kind": "disconnect",
+      "at": "2026-12-21T19:10:29.952Z",
+      "scenario": "legacy-tool",
+      "afterMs": 321
+    }
+  ]
+}

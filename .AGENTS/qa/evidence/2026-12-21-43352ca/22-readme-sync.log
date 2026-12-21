@@ -1,0 +1,3 @@
+=== node scripts/check-readme.mjs (PK13 README-sync) ===
+README snippet sync OK (11 TypeScript blocks match their examples).
+exit: 0

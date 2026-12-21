@@ -1,0 +1,144 @@
+=== npm run check:examples ===
+
+> strands-ai-sdk-adapter@0.1.0 check:examples
+> node scripts/check-examples.mjs
+
+
+=== build adapter ===
+
+> strands-ai-sdk-adapter@0.1.0 build
+> node -e "require('node:fs').rmSync('dist',{recursive:true,force:true})" && tsc -b tsconfig.build.json --force && node scripts/strip-dist-comments.mjs && node scripts/assert-dist.mjs
+
+strip-dist-comments OK: 155 js stripped, 155 d.ts tag-reduced, 310 maps removed
+assert-dist OK: 8 entry declarations present
+
+=== typecheck mock-agentcore ===
+
+> mock-agentcore-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== test mock-agentcore ===
+
+> mock-agentcore-example@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter-b7/examples/mock-agentcore[39m
+
+ [32m✓[39m src/server.test.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 4310[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m
+[2m   Start at [22m 19:19:43
+[2m   Duration [22m 4.69s[2m (tests 97%, transform 2%, import 1%)[22m
+
+
+=== typecheck nextjs-agentcore ===
+
+> nextjs-agentcore-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== typecheck agentcore-entrypoint ===
+
+=== build nextjs-agentcore ===
+
+> nextjs-agentcore-example@0.1.0 build
+> next build
+
+▲ Next.js 16.5.3 (Turbopack)
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter-b7/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter-b7/examples/nextjs-agentcore/package-lock.json
+
+✓ Running next.config.ts took 262ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 900ms
+  Running TypeScript ...
+  Finished TypeScript in 2.7s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/3) ...
+✓ Generating static pages using 3 workers (3/3) in 374ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/agent
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+=== typecheck in-process-strands ===
+
+> in-process-strands-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== typecheck custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== test custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter-b7/examples/custom-contract-layer[39m
+
+ [32m✓[39m src/redact.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/citations.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m   Start at [22m 19:20:09
+[2m   Duration [22m 705ms[2m (transform 61%, import 31%, worker 4%, tests 3%)[22m
+
+
+=== demo custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 demo
+> tsx src/demo.ts
+
+transformed events:
+  run-started
+  step-started
+  text-start
+  text-delta
+  text-end
+  data
+  step-finished
+  run-finished
+final message parts:
+  {"type":"step-start"}
+  {"type":"text","text":"Reach me at [redacted-email] or call [redacted-phone]."}
+  {"type":"data","name":"citation","data":{"number":1,"sourceId":"src-1","kind":"url","title":"Example Docs","url":"https://example.com/docs"},"id":"src-1"}
+usage entries recorded: 2
+demo OK
+
+=== readme snippet sync ===
+README snippet sync OK (11 TypeScript blocks match their examples).
+
+=== summary ===
+PASS  build adapter
+PASS  typecheck mock-agentcore
+PASS  test mock-agentcore
+PASS  typecheck nextjs-agentcore
+PASS  typecheck agentcore-entrypoint
+PASS  build nextjs-agentcore
+PASS  typecheck in-process-strands
+PASS  typecheck custom-contract-layer
+PASS  test custom-contract-layer
+PASS  demo custom-contract-layer
+PASS  readme snippet sync
+exit: 0

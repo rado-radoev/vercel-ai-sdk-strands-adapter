@@ -1,0 +1,55 @@
+=== npm run check:api ===
+
+> strands-ai-sdk-adapter@0.1.0 check:api
+> api-extractor run && api-extractor run -c api-extractor.core.json && api-extractor run -c api-extractor.ai-sdk.json && api-extractor run -c api-extractor.strands.json && api-extractor run -c api-extractor.strands-sdk.json && api-extractor run -c api-extractor.agentcore.json && api-extractor run -c api-extractor.next.json && api-extractor run -c api-extractor.testing.json
+
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Using configuration from ./api-extractor.json
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+exit: 0

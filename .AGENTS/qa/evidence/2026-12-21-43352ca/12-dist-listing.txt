@@ -1,0 +1,29 @@
+=== dist file count by extension ===
+    155 js
+    155 ts
+      1 tsbuildinfo
+=== dist top-level ===
+agentcore
+ai-sdk
+compose.d.ts
+compose.js
+core
+index.d.ts
+index.js
+next
+strands
+strands-sdk
+testing
+=== src top-level (mirror check) ===
+agentcore
+ai-sdk
+compose-coverage.test.ts
+compose.test.ts
+compose.ts
+core
+index.ts
+next
+strands
+strands-sdk
+test-utils
+testing

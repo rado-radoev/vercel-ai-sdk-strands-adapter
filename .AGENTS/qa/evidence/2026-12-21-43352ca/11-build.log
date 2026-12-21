@@ -1,0 +1,18 @@
+=== rm -rf dist && npm run build (freshness leg 1) ===
+
+> strands-ai-sdk-adapter@0.1.0 build
+> node -e "require('node:fs').rmSync('dist',{recursive:true,force:true})" && tsc -b tsconfig.build.json --force && node scripts/strip-dist-comments.mjs && node scripts/assert-dist.mjs
+
+strip-dist-comments OK: 155 js stripped, 155 d.ts tag-reduced, 310 maps removed
+assert-dist OK: 8 entry declarations present
+exit: 0
+=== stale tsbuildinfo leg: touch dist/.tsbuildinfo older, rm dist/index.d.ts, rebuild ===
+
+> strands-ai-sdk-adapter@0.1.0 build
+> node -e "require('node:fs').rmSync('dist',{recursive:true,force:true})" && tsc -b tsconfig.build.json --force && node scripts/strip-dist-comments.mjs && node scripts/assert-dist.mjs
+
+strip-dist-comments OK: 155 js stripped, 155 d.ts tag-reduced, 310 maps removed
+assert-dist OK: 8 entry declarations present
+exit: 0
+dist/index.d.ts
+dist/index.d.ts present after stale-tsbuildinfo rebuild

@@ -1,0 +1,91 @@
+=== npm run test:smoke ===
+
+> strands-ai-sdk-adapter@0.1.0 test:smoke
+> node scripts/smoke.mjs
+
+smoke: building…
+smoke: tarball strands-ai-sdk-adapter-0.1.0.tgz (389889 bytes, sha256 cbcb27c141bb8f8cd6c9f4694b55c6ab85e266c353eefa20d74403701bb3f009)
+PASS  [node22/ai6] PK7 subpath imports
+PASS  [node22/ai6] PK7 root symbols
+PASS  [node22/ai6] PK7 core symbols
+PASS  [node22/ai6] PK7 ai-sdk symbols
+PASS  [node22/ai6] PK7 strands symbols
+PASS  [node22/ai6] PK7 strands-sdk symbols
+PASS  [node22/ai6] PK7 agentcore symbols
+PASS  [node22/ai6] PK7 next symbols
+PASS  [node22/ai6] PK7 testing symbols
+PASS  [node22/ai6] PK9b toStrandsAgentLike(42) — AdapterConfigurationError
+PASS  [node22/ai6] PK9b agentSource(non-function) — AdapterConfigurationError
+PASS  [node22/ai6] PK9c structural fake agent — "Hello world"
+PASS  [node22/ai6] PK9d SDK transport without AWS peer — AdapterConfigurationError: The optional peer @aws-sdk/client-bedrock-agentcore is not installed. Install it with: npm install @aws-sdk/client-bedrock-agentcore
+PASS  [node22/ai6] PK10 F04 oracle final message — errors=0 parts=4
+PASS  [node22/ai6] PK11 handler headers — status=200
+PASS  [node22/ai6] PK11 body terminator — ":\"stop\"}\n\ndata: [DONE]\n\n"
+PASS  [node22/ai6] PK16 require(esm) — failed as documented ESM-only: ERR_PACKAGE_PATH_NOT_EXPORTED
+PASS  [node22/ai6] runtime legs exit — v22.14.0
+PASS  [node22/ai6] PK6 consumer typecheck (strict + exactOptionalPropertyTypes)
+PASS  [node22/ai7] PK7 subpath imports
+PASS  [node22/ai7] PK7 root symbols
+PASS  [node22/ai7] PK7 core symbols
+PASS  [node22/ai7] PK7 ai-sdk symbols
+PASS  [node22/ai7] PK7 strands symbols
+PASS  [node22/ai7] PK7 strands-sdk symbols
+PASS  [node22/ai7] PK7 agentcore symbols
+PASS  [node22/ai7] PK7 next symbols
+PASS  [node22/ai7] PK7 testing symbols
+PASS  [node22/ai7] PK9b toStrandsAgentLike(42) — AdapterConfigurationError
+PASS  [node22/ai7] PK9b agentSource(non-function) — AdapterConfigurationError
+PASS  [node22/ai7] PK9c structural fake agent — "Hello world"
+PASS  [node22/ai7] PK9d SDK transport without AWS peer — AdapterConfigurationError: The optional peer @aws-sdk/client-bedrock-agentcore is not installed. Install it with: npm install @aws-sdk/client-bedrock-agentcore
+PASS  [node22/ai7] PK10 F04 oracle final message — errors=0 parts=4
+PASS  [node22/ai7] PK11 handler headers — status=200
+PASS  [node22/ai7] PK11 body terminator — ":\"stop\"}\n\ndata: [DONE]\n\n"
+PASS  [node22/ai7] PK16 require(esm) — failed as documented ESM-only: ERR_PACKAGE_PATH_NOT_EXPORTED
+PASS  [node22/ai7] runtime legs exit — v22.14.0
+PASS  [node22/ai7] PK6 consumer typecheck (strict + exactOptionalPropertyTypes)
+PASS  [node24/ai6] PK7 subpath imports
+PASS  [node24/ai6] PK7 root symbols
+PASS  [node24/ai6] PK7 core symbols
+PASS  [node24/ai6] PK7 ai-sdk symbols
+PASS  [node24/ai6] PK7 strands symbols
+PASS  [node24/ai6] PK7 strands-sdk symbols
+PASS  [node24/ai6] PK7 agentcore symbols
+PASS  [node24/ai6] PK7 next symbols
+PASS  [node24/ai6] PK7 testing symbols
+PASS  [node24/ai6] PK9b toStrandsAgentLike(42) — AdapterConfigurationError
+PASS  [node24/ai6] PK9b agentSource(non-function) — AdapterConfigurationError
+PASS  [node24/ai6] PK9c structural fake agent — "Hello world"
+PASS  [node24/ai6] PK9d SDK transport without AWS peer — AdapterConfigurationError: The optional peer @aws-sdk/client-bedrock-agentcore is not installed. Install it with: npm install @aws-sdk/client-bedrock-agentcore
+PASS  [node24/ai6] PK10 F04 oracle final message — errors=0 parts=4
+PASS  [node24/ai6] PK11 handler headers — status=200
+PASS  [node24/ai6] PK11 body terminator — ":\"stop\"}\n\ndata: [DONE]\n\n"
+PASS  [node24/ai6] PK16 require(esm) — failed as documented ESM-only: ERR_PACKAGE_PATH_NOT_EXPORTED
+PASS  [node24/ai6] runtime legs exit — v24.22.1
+PASS  [node24/ai6] PK6 consumer typecheck (strict + exactOptionalPropertyTypes)
+PASS  [node24/ai7] PK7 subpath imports
+PASS  [node24/ai7] PK7 root symbols
+PASS  [node24/ai7] PK7 core symbols
+PASS  [node24/ai7] PK7 ai-sdk symbols
+PASS  [node24/ai7] PK7 strands symbols
+PASS  [node24/ai7] PK7 strands-sdk symbols
+PASS  [node24/ai7] PK7 agentcore symbols
+PASS  [node24/ai7] PK7 next symbols
+PASS  [node24/ai7] PK7 testing symbols
+PASS  [node24/ai7] PK9b toStrandsAgentLike(42) — AdapterConfigurationError
+PASS  [node24/ai7] PK9b agentSource(non-function) — AdapterConfigurationError
+PASS  [node24/ai7] PK9c structural fake agent — "Hello world"
+PASS  [node24/ai7] PK9d SDK transport without AWS peer — AdapterConfigurationError: The optional peer @aws-sdk/client-bedrock-agentcore is not installed. Install it with: npm install @aws-sdk/client-bedrock-agentcore
+PASS  [node24/ai7] PK10 F04 oracle final message — errors=0 parts=4
+PASS  [node24/ai7] PK11 handler headers — status=200
+PASS  [node24/ai7] PK11 body terminator — ":\"stop\"}\n\ndata: [DONE]\n\n"
+PASS  [node24/ai7] PK16 require(esm) — failed as documented ESM-only: ERR_PACKAGE_PATH_NOT_EXPORTED
+PASS  [node24/ai7] runtime legs exit — v24.22.1
+PASS  [node24/ai7] PK6 consumer typecheck (strict + exactOptionalPropertyTypes)
+PASS  [bare-core] PK8 bare-core import + transform — bare-core OK 5 object
+PASS  [example/ai6] next build
+PASS  [example/ai7] next build
+
+smoke matrix: 79/79 legs PASS
+tarball sha256 cbcb27c141bb8f8cd6c9f4694b55c6ab85e266c353eefa20d74403701bb3f009
+smoke OK
+exit: 0

@@ -1,0 +1,2361 @@
+[
+  {
+    "id": "strands-ai-sdk-adapter@0.1.0",
+    "name": "strands-ai-sdk-adapter",
+    "version": "0.1.0",
+    "size": 389889,
+    "unpackedSize": 1863290,
+    "shasum": "abc9c840e79b2b3dd40ad38da8d654394f0a0ea1",
+    "integrity": "sha512-CH/Nps2C5HykHpJ8y7uz5BSqFksd09LAvSuNL28ZlcraPw0qZOMclg7Khv4iu6Twhp4kDfnJJQu6pQ8Ph3YAEQ==",
+    "filename": "strands-ai-sdk-adapter-0.1.0.tgz",
+    "files": [
+      {
+        "path": "CHANGELOG.md",
+        "size": 161,
+        "mode": 416
+      },
+      {
+        "path": "LICENSE",
+        "size": 1092,
+        "mode": 416
+      },
+      {
+        "path": "README.md",
+        "size": 23758,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/async-queue.d.ts",
+        "size": 902,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/async-queue.js",
+        "size": 5512,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/http-transport.d.ts",
+        "size": 343,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/http-transport.js",
+        "size": 5757,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/index.d.ts",
+        "size": 1030,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/index.js",
+        "size": 507,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/legacy-citation.d.ts",
+        "size": 811,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/legacy-citation.js",
+        "size": 4580,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/legacy-guard.d.ts",
+        "size": 332,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/legacy-guard.js",
+        "size": 2033,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/legacy-output.d.ts",
+        "size": 440,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/legacy-output.js",
+        "size": 3254,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/legacy-wire.d.ts",
+        "size": 1524,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/legacy-wire.js",
+        "size": 6598,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalize-classify.d.ts",
+        "size": 1141,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalize-classify.js",
+        "size": 5502,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalize-pump.d.ts",
+        "size": 446,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalize-pump.js",
+        "size": 196,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalize.d.ts",
+        "size": 974,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalize.js",
+        "size": 2954,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalizer-framing.d.ts",
+        "size": 1850,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalizer-framing.js",
+        "size": 3846,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalizer-setup.d.ts",
+        "size": 488,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalizer-setup.js",
+        "size": 568,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalizer-terminal.d.ts",
+        "size": 1782,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalizer-terminal.js",
+        "size": 4979,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalizer.d.ts",
+        "size": 1101,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/normalizer.js",
+        "size": 9088,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/payload-session.d.ts",
+        "size": 405,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/payload-session.js",
+        "size": 1705,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/payload.d.ts",
+        "size": 1936,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/payload.js",
+        "size": 7951,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/sdk-transport.d.ts",
+        "size": 333,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/sdk-transport.js",
+        "size": 6414,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-body.d.ts",
+        "size": 891,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-body.js",
+        "size": 7442,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-json.d.ts",
+        "size": 752,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-json.js",
+        "size": 4179,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-prepare.d.ts",
+        "size": 1242,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-prepare.js",
+        "size": 3108,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-stamper.d.ts",
+        "size": 1944,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-stamper.js",
+        "size": 3554,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-stream.d.ts",
+        "size": 401,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source-stream.js",
+        "size": 6320,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source.d.ts",
+        "size": 1646,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/source.js",
+        "size": 7544,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/sse.d.ts",
+        "size": 623,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/sse.js",
+        "size": 5179,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/transport.d.ts",
+        "size": 1880,
+        "mode": 416
+      },
+      {
+        "path": "dist/agentcore/transport.js",
+        "size": 169,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-builders.d.ts",
+        "size": 4351,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-builders.js",
+        "size": 4741,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter-approval.d.ts",
+        "size": 390,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter-approval.js",
+        "size": 2202,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter-handlers.d.ts",
+        "size": 2398,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter-handlers.js",
+        "size": 5926,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter-terminal.d.ts",
+        "size": 521,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter-terminal.js",
+        "size": 3217,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter-tools.d.ts",
+        "size": 650,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter-tools.js",
+        "size": 7014,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter.d.ts",
+        "size": 2359,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunk-emitter.js",
+        "size": 6089,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunks.d.ts",
+        "size": 618,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/chunks.js",
+        "size": 1472,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/deserialize-error.d.ts",
+        "size": 196,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/deserialize-error.js",
+        "size": 1550,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/finish-reason-probe.d.ts",
+        "size": 162,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/finish-reason-probe.js",
+        "size": 590,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/index.d.ts",
+        "size": 732,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/index.js",
+        "size": 354,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-in-parts.d.ts",
+        "size": 1663,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-in-parts.js",
+        "size": 7350,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-in-tool.d.ts",
+        "size": 1229,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-in-tool.js",
+        "size": 7997,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-in.d.ts",
+        "size": 780,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-in.js",
+        "size": 7334,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-out-parts.d.ts",
+        "size": 991,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-out-parts.js",
+        "size": 4720,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-out.d.ts",
+        "size": 520,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/messages-out.js",
+        "size": 7454,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/request.d.ts",
+        "size": 2553,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/request.js",
+        "size": 6287,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/response.d.ts",
+        "size": 497,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/response.js",
+        "size": 439,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/stash.d.ts",
+        "size": 1023,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/stash.js",
+        "size": 2785,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/tool-output.d.ts",
+        "size": 625,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/tool-output.js",
+        "size": 6342,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/turn.d.ts",
+        "size": 253,
+        "mode": 416
+      },
+      {
+        "path": "dist/ai-sdk/turn.js",
+        "size": 4116,
+        "mode": 416
+      },
+      {
+        "path": "dist/compose.d.ts",
+        "size": 1358,
+        "mode": 416
+      },
+      {
+        "path": "dist/compose.js",
+        "size": 1689,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/abort.d.ts",
+        "size": 1537,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/abort.js",
+        "size": 4474,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-framing.d.ts",
+        "size": 764,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-framing.js",
+        "size": 3310,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-split.d.ts",
+        "size": 219,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-split.js",
+        "size": 2025,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-state.d.ts",
+        "size": 1760,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-state.js",
+        "size": 2009,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-text.d.ts",
+        "size": 924,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-text.js",
+        "size": 3302,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-tools.d.ts",
+        "size": 1186,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate-tools.js",
+        "size": 8724,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate.d.ts",
+        "size": 717,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/accumulate.js",
+        "size": 6652,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/bridge.d.ts",
+        "size": 967,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/bridge.js",
+        "size": 3673,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/data-names.d.ts",
+        "size": 674,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/data-names.js",
+        "size": 1712,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/documents.d.ts",
+        "size": 220,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/documents.js",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/errors.d.ts",
+        "size": 3259,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/errors.js",
+        "size": 4621,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/event-base.d.ts",
+        "size": 173,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/event-base.js",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/event-guards.d.ts",
+        "size": 150,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/event-guards.js",
+        "size": 9842,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/events.d.ts",
+        "size": 6036,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/events.js",
+        "size": 438,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/frontier.d.ts",
+        "size": 852,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/frontier.js",
+        "size": 2538,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/ids.d.ts",
+        "size": 67,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/ids.js",
+        "size": 622,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/index.d.ts",
+        "size": 3680,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/index.js",
+        "size": 1326,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/json-equal.d.ts",
+        "size": 151,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/json-equal.js",
+        "size": 1911,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/json.d.ts",
+        "size": 718,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/json.js",
+        "size": 7275,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/limits.d.ts",
+        "size": 291,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/limits.js",
+        "size": 207,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/messages.d.ts",
+        "size": 4745,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/messages.js",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/observers.d.ts",
+        "size": 1124,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/observers.js",
+        "size": 2197,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/ports.d.ts",
+        "size": 2813,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/ports.js",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/promise-interop.d.ts",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/promise-interop.js",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/tool-events.d.ts",
+        "size": 3000,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/tool-events.js",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/transform-stream.d.ts",
+        "size": 304,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/transform-stream.js",
+        "size": 6111,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/transforms.d.ts",
+        "size": 1346,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/transforms.js",
+        "size": 2516,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/driver.d.ts",
+        "size": 973,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/driver.js",
+        "size": 7205,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/reasoning-tracker.d.ts",
+        "size": 588,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/reasoning-tracker.js",
+        "size": 4821,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/route.d.ts",
+        "size": 340,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/route.js",
+        "size": 6884,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/state.d.ts",
+        "size": 3277,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/state.js",
+        "size": 959,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/step-deferral.d.ts",
+        "size": 851,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/step-deferral.js",
+        "size": 1437,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/step-tracker.d.ts",
+        "size": 1113,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/step-tracker.js",
+        "size": 7883,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/text-tracker.d.ts",
+        "size": 1373,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/text-tracker.js",
+        "size": 7060,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-approval-finalize.d.ts",
+        "size": 904,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-approval-finalize.js",
+        "size": 1868,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-approval-tracker.d.ts",
+        "size": 585,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-approval-tracker.js",
+        "size": 7151,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-common.d.ts",
+        "size": 3651,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-common.js",
+        "size": 5993,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-input-available.d.ts",
+        "size": 555,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-input-available.js",
+        "size": 5170,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-input-tracker.d.ts",
+        "size": 543,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-input-tracker.js",
+        "size": 4566,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-output-tracker.d.ts",
+        "size": 753,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-output-tracker.js",
+        "size": 7405,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-progress-tracker.d.ts",
+        "size": 463,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-progress-tracker.js",
+        "size": 2509,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-sanitize.d.ts",
+        "size": 868,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/tool-sanitize.js",
+        "size": 1522,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/transition.d.ts",
+        "size": 667,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/translator/transition.js",
+        "size": 5392,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/warnings.d.ts",
+        "size": 1314,
+        "mode": 416
+      },
+      {
+        "path": "dist/core/warnings.js",
+        "size": 1243,
+        "mode": 416
+      },
+      {
+        "path": "dist/index.d.ts",
+        "size": 3210,
+        "mode": 416
+      },
+      {
+        "path": "dist/index.js",
+        "size": 1535,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-chunk-options.d.ts",
+        "size": 304,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-chunk-options.js",
+        "size": 1941,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-finish.d.ts",
+        "size": 931,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-finish.js",
+        "size": 7442,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-pipeline.d.ts",
+        "size": 738,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-pipeline.js",
+        "size": 5743,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-seeds.d.ts",
+        "size": 369,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-seeds.js",
+        "size": 2274,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-stream.d.ts",
+        "size": 390,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-stream.js",
+        "size": 6800,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-types.d.ts",
+        "size": 3367,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/chat-types.js",
+        "size": 324,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/index.d.ts",
+        "size": 233,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/index.js",
+        "size": 111,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/route-handler.d.ts",
+        "size": 282,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/route-handler.js",
+        "size": 6579,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/route-input.d.ts",
+        "size": 1193,
+        "mode": 416
+      },
+      {
+        "path": "dist/next/route-input.js",
+        "size": 3964,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands-sdk/agent-like.d.ts",
+        "size": 1465,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands-sdk/agent-like.js",
+        "size": 3214,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands-sdk/index.d.ts",
+        "size": 211,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands-sdk/index.js",
+        "size": 123,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands-sdk/messages.d.ts",
+        "size": 531,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands-sdk/messages.js",
+        "size": 376,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/approval.d.ts",
+        "size": 1173,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/approval.js",
+        "size": 5775,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/citations.d.ts",
+        "size": 905,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/citations.js",
+        "size": 5445,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/classify-tool-content.d.ts",
+        "size": 311,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/classify-tool-content.js",
+        "size": 3245,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/classify.d.ts",
+        "size": 2956,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/classify.js",
+        "size": 5852,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/draft.d.ts",
+        "size": 461,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/draft.js",
+        "size": 152,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-blocks-counting.d.ts",
+        "size": 827,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-blocks-counting.js",
+        "size": 2579,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-blocks-routing.d.ts",
+        "size": 1283,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-blocks-routing.js",
+        "size": 3159,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-blocks.d.ts",
+        "size": 1635,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-blocks.js",
+        "size": 10002,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-tools-structured.d.ts",
+        "size": 344,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-tools-structured.js",
+        "size": 759,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-tools.d.ts",
+        "size": 1140,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-tools.js",
+        "size": 10031,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-translator-terminal.d.ts",
+        "size": 1342,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-translator-terminal.js",
+        "size": 6859,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-translator.d.ts",
+        "size": 1096,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events-translator.js",
+        "size": 7233,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events.d.ts",
+        "size": 596,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/events.js",
+        "size": 4125,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/guards.d.ts",
+        "size": 1266,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/guards.js",
+        "size": 4569,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/index.d.ts",
+        "size": 1598,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/index.js",
+        "size": 620,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/interrupt-responses.d.ts",
+        "size": 263,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/interrupt-responses.js",
+        "size": 2322,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/media-events.d.ts",
+        "size": 502,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/media-events.js",
+        "size": 1675,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/media.d.ts",
+        "size": 1536,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/media.js",
+        "size": 8824,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-in-parts.d.ts",
+        "size": 1102,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-in-parts.js",
+        "size": 3206,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-in.d.ts",
+        "size": 756,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-in.js",
+        "size": 8086,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-out-citations.d.ts",
+        "size": 375,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-out-citations.js",
+        "size": 1669,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-out-tooluse.d.ts",
+        "size": 608,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-out-tooluse.js",
+        "size": 1268,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-out.d.ts",
+        "size": 588,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-out.js",
+        "size": 6878,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-validate.d.ts",
+        "size": 369,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/messages-validate.js",
+        "size": 2231,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/model-events.d.ts",
+        "size": 1262,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/model-events.js",
+        "size": 5914,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/parse-blocks.d.ts",
+        "size": 1941,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/parse-blocks.js",
+        "size": 7834,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/parse-citation.d.ts",
+        "size": 365,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/parse-citation.js",
+        "size": 2952,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/source-stream.d.ts",
+        "size": 1142,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/source-stream.js",
+        "size": 4140,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/source.d.ts",
+        "size": 1681,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/source.js",
+        "size": 5638,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/steps.d.ts",
+        "size": 1061,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/steps.js",
+        "size": 5715,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/stop-reason.d.ts",
+        "size": 399,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/stop-reason.js",
+        "size": 938,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/text-blocks.d.ts",
+        "size": 2303,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/text-blocks.js",
+        "size": 9003,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/text-citations.d.ts",
+        "size": 451,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/text-citations.js",
+        "size": 677,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/throw-classify.d.ts",
+        "size": 342,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/throw-classify.js",
+        "size": 1483,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/tool-blocks.d.ts",
+        "size": 1863,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/tool-blocks.js",
+        "size": 8256,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/tool-finalize.d.ts",
+        "size": 1169,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/tool-finalize.js",
+        "size": 3735,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/tool-result.d.ts",
+        "size": 1076,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/tool-result.js",
+        "size": 6912,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/translator-handlers.d.ts",
+        "size": 1134,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/translator-handlers.js",
+        "size": 1849,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/types-events.d.ts",
+        "size": 4792,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/types-events.js",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/types.d.ts",
+        "size": 5481,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/types.js",
+        "size": 12,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/usage.d.ts",
+        "size": 301,
+        "mode": 416
+      },
+      {
+        "path": "dist/strands/usage.js",
+        "size": 1200,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/canonical-events.d.ts",
+        "size": 3051,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/canonical-events.js",
+        "size": 5324,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/collect.d.ts",
+        "size": 321,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/collect.js",
+        "size": 720,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/fixtures.d.ts",
+        "size": 348,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/fixtures.js",
+        "size": 1746,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/ids.d.ts",
+        "size": 394,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/ids.js",
+        "size": 569,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/index.d.ts",
+        "size": 1358,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/index.js",
+        "size": 838,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/mock-transport.d.ts",
+        "size": 1501,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/mock-transport.js",
+        "size": 2349,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/oracle.d.ts",
+        "size": 968,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/oracle.js",
+        "size": 1887,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/scenarios.d.ts",
+        "size": 650,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/scenarios.js",
+        "size": 6731,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/scripted-source.d.ts",
+        "size": 936,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/scripted-source.js",
+        "size": 1294,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/sse-fixture.d.ts",
+        "size": 572,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/sse-fixture.js",
+        "size": 2014,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/wire-events.d.ts",
+        "size": 3006,
+        "mode": 416
+      },
+      {
+        "path": "dist/testing/wire-events.js",
+        "size": 5954,
+        "mode": 416
+      },
+      {
+        "path": "package.json",
+        "size": 5526,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/async-queue.ts",
+        "size": 9152,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/http-transport.ts",
+        "size": 6260,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/index.ts",
+        "size": 1298,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/legacy-citation.ts",
+        "size": 6702,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/legacy-guard.ts",
+        "size": 3069,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/legacy-output.ts",
+        "size": 4074,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/legacy-wire.ts",
+        "size": 10082,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/normalize-classify.ts",
+        "size": 8090,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/normalize-pump.ts",
+        "size": 1146,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/normalize.ts",
+        "size": 6561,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/normalizer-framing.ts",
+        "size": 7085,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/normalizer-setup.ts",
+        "size": 1663,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/normalizer-terminal.ts",
+        "size": 8101,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/normalizer.ts",
+        "size": 10652,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/payload-session.ts",
+        "size": 3457,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/payload.ts",
+        "size": 13505,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/sdk-transport.ts",
+        "size": 7942,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/source-body.ts",
+        "size": 9617,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/source-json.ts",
+        "size": 5215,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/source-prepare.ts",
+        "size": 5682,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/source-stamper.ts",
+        "size": 6452,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/source-stream.ts",
+        "size": 8722,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/source.ts",
+        "size": 12891,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/sse.ts",
+        "size": 7096,
+        "mode": 416
+      },
+      {
+        "path": "src/agentcore/transport.ts",
+        "size": 4670,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/chunk-builders.ts",
+        "size": 11845,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/chunk-emitter-approval.ts",
+        "size": 3667,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/chunk-emitter-handlers.ts",
+        "size": 9370,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/chunk-emitter-terminal.ts",
+        "size": 5414,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/chunk-emitter-tools.ts",
+        "size": 8589,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/chunk-emitter.ts",
+        "size": 15023,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/chunks.ts",
+        "size": 3602,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/deserialize-error.ts",
+        "size": 2711,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/finish-reason-probe.ts",
+        "size": 1682,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/index.ts",
+        "size": 961,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/messages-in-parts.ts",
+        "size": 9917,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/messages-in-tool.ts",
+        "size": 10703,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/messages-in.ts",
+        "size": 11050,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/messages-out-parts.ts",
+        "size": 6121,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/messages-out.ts",
+        "size": 10635,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/request.ts",
+        "size": 12868,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/response.ts",
+        "size": 1792,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/stash.ts",
+        "size": 5051,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/tool-output.ts",
+        "size": 9849,
+        "mode": 416
+      },
+      {
+        "path": "src/ai-sdk/turn.ts",
+        "size": 5124,
+        "mode": 416
+      },
+      {
+        "path": "src/compose.ts",
+        "size": 4825,
+        "mode": 416
+      },
+      {
+        "path": "src/core/abort.ts",
+        "size": 11138,
+        "mode": 416
+      },
+      {
+        "path": "src/core/accumulate-framing.ts",
+        "size": 3897,
+        "mode": 416
+      },
+      {
+        "path": "src/core/accumulate-split.ts",
+        "size": 3265,
+        "mode": 416
+      },
+      {
+        "path": "src/core/accumulate-state.ts",
+        "size": 4328,
+        "mode": 416
+      },
+      {
+        "path": "src/core/accumulate-text.ts",
+        "size": 3795,
+        "mode": 416
+      },
+      {
+        "path": "src/core/accumulate-tools.ts",
+        "size": 9500,
+        "mode": 416
+      },
+      {
+        "path": "src/core/accumulate.ts",
+        "size": 10886,
+        "mode": 416
+      },
+      {
+        "path": "src/core/bridge.ts",
+        "size": 7738,
+        "mode": 416
+      },
+      {
+        "path": "src/core/data-names.ts",
+        "size": 3923,
+        "mode": 416
+      },
+      {
+        "path": "src/core/documents.ts",
+        "size": 840,
+        "mode": 416
+      },
+      {
+        "path": "src/core/errors.ts",
+        "size": 13625,
+        "mode": 416
+      },
+      {
+        "path": "src/core/event-base.ts",
+        "size": 801,
+        "mode": 416
+      },
+      {
+        "path": "src/core/event-guards.ts",
+        "size": 11060,
+        "mode": 416
+      },
+      {
+        "path": "src/core/events.ts",
+        "size": 12848,
+        "mode": 416
+      },
+      {
+        "path": "src/core/frontier.ts",
+        "size": 5349,
+        "mode": 416
+      },
+      {
+        "path": "src/core/ids.ts",
+        "size": 1101,
+        "mode": 416
+      },
+      {
+        "path": "src/core/index.ts",
+        "size": 4293,
+        "mode": 416
+      },
+      {
+        "path": "src/core/json-equal.ts",
+        "size": 2637,
+        "mode": 416
+      },
+      {
+        "path": "src/core/json.ts",
+        "size": 10391,
+        "mode": 416
+      },
+      {
+        "path": "src/core/limits.ts",
+        "size": 1045,
+        "mode": 416
+      },
+      {
+        "path": "src/core/messages.ts",
+        "size": 11689,
+        "mode": 416
+      },
+      {
+        "path": "src/core/observers.ts",
+        "size": 4425,
+        "mode": 416
+      },
+      {
+        "path": "src/core/ports.ts",
+        "size": 8000,
+        "mode": 416
+      },
+      {
+        "path": "src/core/promise-interop.ts",
+        "size": 530,
+        "mode": 416
+      },
+      {
+        "path": "src/core/tool-events.ts",
+        "size": 6600,
+        "mode": 416
+      },
+      {
+        "path": "src/core/transform-stream.ts",
+        "size": 8532,
+        "mode": 416
+      },
+      {
+        "path": "src/core/transforms.ts",
+        "size": 6532,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/driver.ts",
+        "size": 13173,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/reasoning-tracker.ts",
+        "size": 6044,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/route.ts",
+        "size": 9533,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/state.ts",
+        "size": 9966,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/step-deferral.ts",
+        "size": 3890,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/step-tracker.ts",
+        "size": 11873,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/text-tracker.ts",
+        "size": 9440,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/tool-approval-finalize.ts",
+        "size": 3221,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/tool-approval-tracker.ts",
+        "size": 8385,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/tool-common.ts",
+        "size": 12571,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/tool-input-available.ts",
+        "size": 6928,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/tool-input-tracker.ts",
+        "size": 6027,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/tool-output-tracker.ts",
+        "size": 9625,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/tool-progress-tracker.ts",
+        "size": 3818,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/tool-sanitize.ts",
+        "size": 2888,
+        "mode": 416
+      },
+      {
+        "path": "src/core/translator/transition.ts",
+        "size": 8472,
+        "mode": 416
+      },
+      {
+        "path": "src/core/warnings.ts",
+        "size": 3916,
+        "mode": 416
+      },
+      {
+        "path": "src/index.ts",
+        "size": 4428,
+        "mode": 416
+      },
+      {
+        "path": "src/next/chat-chunk-options.ts",
+        "size": 2644,
+        "mode": 416
+      },
+      {
+        "path": "src/next/chat-finish.ts",
+        "size": 10590,
+        "mode": 416
+      },
+      {
+        "path": "src/next/chat-pipeline.ts",
+        "size": 8916,
+        "mode": 416
+      },
+      {
+        "path": "src/next/chat-seeds.ts",
+        "size": 4079,
+        "mode": 416
+      },
+      {
+        "path": "src/next/chat-stream.ts",
+        "size": 10257,
+        "mode": 416
+      },
+      {
+        "path": "src/next/chat-types.ts",
+        "size": 7477,
+        "mode": 416
+      },
+      {
+        "path": "src/next/index.ts",
+        "size": 386,
+        "mode": 416
+      },
+      {
+        "path": "src/next/route-handler.ts",
+        "size": 8942,
+        "mode": 416
+      },
+      {
+        "path": "src/next/route-input.ts",
+        "size": 5329,
+        "mode": 416
+      },
+      {
+        "path": "src/strands-sdk/agent-like.ts",
+        "size": 9961,
+        "mode": 416
+      },
+      {
+        "path": "src/strands-sdk/index.ts",
+        "size": 573,
+        "mode": 416
+      },
+      {
+        "path": "src/strands-sdk/messages.ts",
+        "size": 1896,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/approval.ts",
+        "size": 9237,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/citations.ts",
+        "size": 7973,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/classify-tool-content.ts",
+        "size": 4574,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/classify.ts",
+        "size": 12875,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/draft.ts",
+        "size": 1194,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/events-blocks-counting.ts",
+        "size": 4490,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/events-blocks-routing.ts",
+        "size": 5227,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/events-blocks.ts",
+        "size": 13978,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/events-tools-structured.ts",
+        "size": 1506,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/events-tools.ts",
+        "size": 13002,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/events-translator-terminal.ts",
+        "size": 9381,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/events-translator.ts",
+        "size": 9057,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/events.ts",
+        "size": 6880,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/guards.ts",
+        "size": 7782,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/index.ts",
+        "size": 1927,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/interrupt-responses.ts",
+        "size": 3543,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/media-events.ts",
+        "size": 2865,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/media.ts",
+        "size": 12939,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/messages-in-parts.ts",
+        "size": 5182,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/messages-in.ts",
+        "size": 12202,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/messages-out-citations.ts",
+        "size": 2750,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/messages-out-tooluse.ts",
+        "size": 2465,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/messages-out.ts",
+        "size": 9690,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/messages-validate.ts",
+        "size": 2899,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/model-events.ts",
+        "size": 8192,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/parse-blocks.ts",
+        "size": 12159,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/parse-citation.ts",
+        "size": 3723,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/source-stream.ts",
+        "size": 6763,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/source.ts",
+        "size": 11213,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/steps.ts",
+        "size": 9791,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/stop-reason.ts",
+        "size": 2251,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/text-blocks.ts",
+        "size": 13228,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/text-citations.ts",
+        "size": 1598,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/throw-classify.ts",
+        "size": 2691,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/tool-blocks.ts",
+        "size": 11497,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/tool-finalize.ts",
+        "size": 6250,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/tool-result.ts",
+        "size": 10410,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/translator-handlers.ts",
+        "size": 3620,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/types-events.ts",
+        "size": 11265,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/types.ts",
+        "size": 14115,
+        "mode": 416
+      },
+      {
+        "path": "src/strands/usage.ts",
+        "size": 1846,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/canonical-events.ts",
+        "size": 13934,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/collect.ts",
+        "size": 1722,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/fixtures.ts",
+        "size": 3458,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/ids.ts",
+        "size": 1969,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/index.ts",
+        "size": 1859,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/mock-transport.ts",
+        "size": 6007,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/oracle.ts",
+        "size": 5329,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/scenarios.ts",
+        "size": 8662,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/scripted-source.ts",
+        "size": 3322,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/sse-fixture.ts",
+        "size": 3920,
+        "mode": 416
+      },
+      {
+        "path": "src/testing/wire-events.ts",
+        "size": 16707,
+        "mode": 416
+      }
+    ],
+    "entryCount": 469,
+    "bundled": []
+  }
+]

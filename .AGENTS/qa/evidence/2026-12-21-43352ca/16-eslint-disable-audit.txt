@@ -1,0 +1,38 @@
+=== grep -rn 'eslint-disable' src scripts ===
+src/agentcore/transport.ts:58:// eslint-disable-next-line @typescript-eslint/consistent-type-definitions -- SPEC §6.1 named interface exception (port contracts use interface)
+src/agentcore/transports.test.ts:267:        // eslint-disable-next-line @typescript-eslint/only-throw-error -- exercising the non-Error mapping
+src/ai-sdk/chunk-emitter.ts:75:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 names the generic UI_MESSAGE (AI SDK convention)
+src/ai-sdk/chunk-emitter.ts:167:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/chunk-emitter.ts:206:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/chunk-emitter.ts:218:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/chunk-emitter.ts:229:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/chunk-emitter.ts:236:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/chunk-emitter.ts:374:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/chunks.ts:27:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/chunks.ts:44:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/chunks.ts:63:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §5.6 generic name
+src/ai-sdk/response.ts:38:// eslint-disable-next-line @typescript-eslint/naming-convention -- AI SDK generic convention
+src/ai-sdk/request.ts:118:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §7.3 generic name
+src/ai-sdk/request.ts:336:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §7.3 generic name
+src/compose.ts:61:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §10.1 generic name
+src/compose.ts:80:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §10.1 generic name
+src/core/data-names.ts:20:// eslint-disable-next-line @typescript-eslint/no-inferrable-types -- isolatedDeclarations requires the explicit RegExp annotation
+src/core/event-base.ts:12:// eslint-disable-next-line @typescript-eslint/consistent-type-definitions -- SPEC §2.1 named interface exception (port/base contracts use interface)
+src/core/ports.ts:25:// eslint-disable-next-line @typescript-eslint/consistent-type-definitions -- SPEC §2.1 named interface exception (port contracts use interface)
+src/core/ports.ts:42:// eslint-disable-next-line @typescript-eslint/consistent-type-definitions -- SPEC §2.1 named interface exception (port contracts use interface)
+src/core/ports.ts:156:// eslint-disable-next-line @typescript-eslint/consistent-type-definitions -- SPEC §2.1 named interface exception (port contracts use interface)
+src/core/translator/transition.test.ts:302:    // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment -- deliberately invalid fixture
+src/next/chat-stream.ts:252:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §7.2 generic name
+src/next/chat-types.ts:32:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §7.1 generic name
+src/next/chat-types.ts:102:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §7.2 generic name
+src/next/chat-types.ts:131:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §7.1 generic name
+src/next/route-handler.ts:232:// eslint-disable-next-line @typescript-eslint/naming-convention -- SPEC §7.1 generic name
+src/strands-sdk/agent-like.test.ts:53:  // eslint-disable-next-line @typescript-eslint/no-empty-function -- fake model takes no config
+src/strands-sdk/branches.test.ts:15:  // eslint-disable-next-line @typescript-eslint/no-empty-function -- fake model takes no config
+src/strands-sdk/contract-v119.test.ts:33:  // eslint-disable-next-line @typescript-eslint/no-empty-function -- fake model takes no config
+src/strands-sdk/contract.test.ts:47:  // eslint-disable-next-line @typescript-eslint/no-empty-function -- fake model takes no config
+src/strands/coverage.test.ts:197:      // eslint-disable-next-line @typescript-eslint/only-throw-error -- exercising non-Error throw classification
+src/strands/f29-multi-turn.test.ts:48:  // eslint-disable-next-line @typescript-eslint/no-empty-function -- fake model takes no config
+src/test-utils/record-scenarios.ts:69:  // eslint-disable-next-line @typescript-eslint/no-empty-function -- fake model takes no config
+src/testing/collect.ts:55:// eslint-disable-next-line @typescript-eslint/require-await -- yields synchronously by design; the async-generator shape is the contract
+src/testing/oracle.ts:22:/* eslint-disable @typescript-eslint/naming-convention -- SPEC §10 names the UI message generic UI_MESSAGE, mirroring the AI SDK's own convention. */

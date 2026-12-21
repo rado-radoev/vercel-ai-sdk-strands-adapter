@@ -1,0 +1,17 @@
+=== node scripts/check-pack.mjs ===
+PASS  PK1 files array — ["dist","!dist/.tsbuildinfo","!dist/**/*.js.map","!dist/**/*.d.ts.map","src","!src/**/*.test.ts","!src/**/*.test-d.ts","!src/**/fixtures/**","!src/test-utils/**","README.md","LICENSE","CHANGELOG.md"]
+PASS  PK1 pack contents clean
+PASS  PK2 tarball ≤ 500 KB — 389889 bytes
+PASS  PK2 unpacked ≤ 2 MB — 1863290 bytes, 469 files
+PASS  PK12 zero .py files
+PASS  PK12 python mentions allowlisted only
+PASS  PK15 type module
+PASS  PK15 sideEffects false
+PASS  PK15 engines.node — >=22
+PASS  PK15 no runtime dependencies
+PASS  PK15 ai peer range
+PASS  PK15 optional peers
+PASS  PK15 types condition first in every export
+PASS  PK15 exact-pinned lint devDependencies
+check-pack OK
+exit: 0

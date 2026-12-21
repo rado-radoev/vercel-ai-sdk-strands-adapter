@@ -1,0 +1,7 @@
+=== npm run check:docs ===
+
+> strands-ai-sdk-adapter@0.1.0 check:docs
+> typedoc --treatWarningsAsErrors
+
+[96m[info][0m html generated at ./.typedoc-out
+exit: 0

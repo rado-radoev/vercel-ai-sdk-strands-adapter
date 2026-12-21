@@ -1,0 +1,2 @@
+=== grep -rn ': any|<any>' dist --include='*.d.ts' (expect 0) ===
+grep exit: 1 (1 = 0 hits)

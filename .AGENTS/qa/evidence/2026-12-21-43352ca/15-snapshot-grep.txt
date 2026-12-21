@@ -1,0 +1,2 @@
+=== grep -rn 'toMatchSnapshot|toMatchInlineSnapshot' src (expect 0) ===
+grep exit: 1 (1 = 0 hits)

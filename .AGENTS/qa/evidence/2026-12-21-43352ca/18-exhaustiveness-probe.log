@@ -1,0 +1,17 @@
+=== G17 EXHAUSTIVENESS PROBE: added BiteProbeEvent variant to CanonicalEvent union ===
+=== npm run typecheck (expect FAIL at unhandled switch sites) ===
+
+> strands-ai-sdk-adapter@0.1.0 typecheck
+> tsc -b
+
+src/ai-sdk/chunk-emitter.ts(269,7): error TS2741: Property '"bite-probe"' is missing in type '{ "run-started": (intent: RunStartedEvent | StepFinishedEvent | StepStartedEvent, context: EmitterContext, sink: EmitterSink) => void; ... 25 more ...; raw: ...; }' but required in type '{ readonly "bite-probe": IntentHandler<"bite-probe">; readonly data: IntentHandler<"data">; readonly file: IntentHandler<"file">; ... 24 more ...; readonly "tool-progress": IntentHandler<...>; }'.
+src/core/accumulate.ts(218,19): error TS2345: Argument of type 'BiteProbeEvent' is not assignable to parameter of type 'never'.
+src/core/event-guards.ts(200,7): error TS2741: Property '"bite-probe"' is missing in type '{ "run-started": (record: Readonly<Record<string, unknown>>) => boolean; "run-finished": (record: Readonly<Record<string, unknown>>) => boolean; "run-error": ...; ... 23 more ...; raw: ...; }' but required in type 'Readonly<Record<"bite-probe" | "data" | "file" | "interrupt-requested" | "raw" | "reasoning-delta" | "reasoning-end" | "reasoning-start" | "run-aborted" | "run-error" | "run-finished" | ... 16 more ... | "tool-progress", VariantValidator>>'.
+src/core/translator/route.ts(245,69): error TS2366: Function lacks ending return statement and return type does not include 'undefined'.
+typecheck exit: 2 (nonzero = bite confirmed)
+=== probe reverted (git checkout); npm run typecheck (expect PASS) ===
+
+> strands-ai-sdk-adapter@0.1.0 typecheck
+> tsc -b
+
+typecheck exit: 0

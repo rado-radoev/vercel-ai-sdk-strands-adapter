@@ -1,0 +1,42 @@
+
+> strands-ai-sdk-adapter@0.1.0 check:package
+> publint --strict && attw --pack .
+
+Running publint v0.3.25 for strands-ai-sdk-adapter...
+Packing files with `npm pack`...
+Linting...
+All good!
+
+strands-ai-sdk-adapter v0.1.0
+
+Build tools:
+- @arethetypeswrong/cli@0.18.6
+- typescript@npm:@typescript/typescript6@6.0.2
+- @microsoft/api-extractor@7.61.2
+
+⚠️ A require call resolved to an ESM JavaScript file, which is an error in Node and some bundlers. CommonJS consumers will need to use a dynamic import. https://github.com/arethetypeswrong/arethetypeswrong.github.io/blob/main/docs/problems/CJSResolvesToESM.md
+
+💀 Import failed to resolve to type declarations or JavaScript files. https://github.com/arethetypeswrong/arethetypeswrong.github.io/blob/main/docs/problems/NoResolution.md
+
+
+┌───────────────────────────────────────┬──────────────────────┬──────────────────────────────┬───────────────────┬───────────┐
+│                                       │ node10               │ node16 (from CJS)            │ node16 (from ESM) │ bundler   │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter"              │ 🟢                   │ ⚠️ ESM (dynamic import only) │ 🟢 (ESM)          │ 🟢        │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter/agentcore"    │ 💀 Resolution failed │ ⚠️ ESM (dynamic import only) │ 🟢 (ESM)          │ 🟢        │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter/ai-sdk"       │ 💀 Resolution failed │ ⚠️ ESM (dynamic import only) │ 🟢 (ESM)          │ 🟢        │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter/core"         │ 💀 Resolution failed │ ⚠️ ESM (dynamic import only) │ 🟢 (ESM)          │ 🟢        │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter/next"         │ 💀 Resolution failed │ ⚠️ ESM (dynamic import only) │ 🟢 (ESM)          │ 🟢        │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter/package.json" │ 🟢 (JSON)            │ 🟢 (JSON)                    │ 🟢 (JSON)         │ 🟢 (JSON) │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter/strands"      │ 💀 Resolution failed │ ⚠️ ESM (dynamic import only) │ 🟢 (ESM)          │ 🟢        │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter/strands-sdk"  │ 💀 Resolution failed │ ⚠️ ESM (dynamic import only) │ 🟢 (ESM)          │ 🟢        │
+├───────────────────────────────────────┼──────────────────────┼──────────────────────────────┼───────────────────┼───────────┤
+│ "strands-ai-sdk-adapter/testing"      │ 💀 Resolution failed │ ⚠️ ESM (dynamic import only) │ 🟢 (ESM)          │ 🟢        │
+└───────────────────────────────────────┴──────────────────────┴──────────────────────────────┴───────────────────┴───────────┘

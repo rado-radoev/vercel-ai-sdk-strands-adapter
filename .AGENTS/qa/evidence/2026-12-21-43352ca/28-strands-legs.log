@@ -1,0 +1,24 @@
+=== npx vitest run src/strands-sdk/contract.test.ts src/strands-sdk/contract-v119.test.ts ===
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter-b7[39m
+
+ [32m✓[39m src/strands-sdk/contract-v119.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 38[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 87[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m9 passed[39m[22m[90m (9)[39m
+[2m   Start at [22m 19:22:07
+[2m   Duration [22m 2.10s[2m (import 90%, transform 6%, tests 4%, worker 1%)[22m
+
+exit: 0
+=== drift: npm view @strands-agents/sdk version ===
+1.29.0
+=== pinned in package.json ===
+9:    "@strands-agents/sdk": "1.29.0",
+27:    "strands-sdk-v119": "npm:@strands-agents/sdk@1.19.0",
+89:    "strands-agents",
+105:    "@strands-agents/sdk": ">=1.0.0 <2.0.0",
+112:    "@strands-agents/sdk": {
+=== ai / @ai-sdk/react latest ===
+7.1.16
+4.0.212

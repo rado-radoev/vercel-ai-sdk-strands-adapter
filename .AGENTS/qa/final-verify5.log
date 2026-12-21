@@ -1,0 +1,619 @@
+
+> strands-ai-sdk-adapter@0.1.0 verify
+> npm run format:check && npm run lint && npm run typecheck && npm run test && npm run test:types && npm run test:coverage && npm run build && npm run check:warnings && npm run check:api && npm run test:smoke && npm run check:examples
+
+
+> strands-ai-sdk-adapter@0.1.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> strands-ai-sdk-adapter@0.1.0 lint
+> eslint .
+
+
+> strands-ai-sdk-adapter@0.1.0 typecheck
+> tsc -b
+
+
+> strands-ai-sdk-adapter@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter[39m
+
+ [32m✓[39m src/testing/oracle.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 474[2mms[22m[39m
+   [32m✓[39m readFinalUIMessage [2m(4)[22m
+     [33m[2m✓[22m[39m accumulates a valid chunk stream into the final message[33m 393[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/oracle.test.ts [2m([22m[2m36 tests[22m[2m)[22m[33m 588[2mms[22m[39m
+ [32m✓[39m src/agentcore/transports.test.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 398[2mms[22m[39m
+   [32m✓[39m createAgentCoreSdkTransport [2m(3)[22m
+     [33m[2m✓[22m[39m sends InvokeAgentRuntimeCommand with SSE accept and session id[33m 305[2mms[22m[39m
+ [32m✓[39m src/core/translator/property.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 103[2mms[22m[39m
+ [32m✓[39m src/strands/fixtures.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 208[2mms[22m[39m
+ [32m✓[39m src/next/handler.test.ts [2m([22m[2m47 tests[22m[2m)[22m[33m 1593[2mms[22m[39m
+   [32m✓[39m createRouteHandler [2m(31)[22m
+     [33m[2m✓[22m[39m TC-H08 default cap is exactly 10_000_000 bytes[33m 395[2mms[22m[39m
+     [33m[2m✓[22m[39m TC-H16 slow consumer keeps transport pulls bounded[33m 319[2mms[22m[39m
+ [32m✓[39m src/agentcore/source.test.ts [2m([22m[2m30 tests[22m[2m)[22m[32m 186[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/edges.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 113[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 177[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/request.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 119[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/chunks.test.ts [2m([22m[2m40 tests[22m[2m)[22m[32m 109[2mms[22m[39m
+ [32m✓[39m src/strands/approval.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m src/agentcore/sse.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 116[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/branches.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 203[2mms[22m[39m
+ [32m✓[39m src/core/json.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 105[2mms[22m[39m
+ [32m✓[39m src/core/accumulate.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 108[2mms[22m[39m
+ [32m✓[39m src/core/translator/transition.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 106[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-in.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 94[2mms[22m[39m
+ [32m✓[39m src/agentcore/legacy-fixtures.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 27[2mms[22m[39m
+ [32m✓[39m src/strands/branches.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+ [32m✓[39m src/agentcore/payload.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 94[2mms[22m[39m
+ [32m✓[39m src/compose.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 94[2mms[22m[39m
+ [32m✓[39m src/core/transforms.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 77[2mms[22m[39m
+ [32m✓[39m src/testing/scenarios.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m src/strands/events.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 102[2mms[22m[39m
+ [32m✓[39m src/strands/branches6.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/strands/branches5.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 75[2mms[22m[39m
+ [32m✓[39m src/testing/collect.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 78[2mms[22m[39m
+ [32m✓[39m src/strands/messages.test.ts [2m([22m[2m32 tests[22m[2m)[22m[32m 178[2mms[22m[39m
+ [32m✓[39m src/core/abort.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-out.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 21[2mms[22m[39m
+ [32m✓[39m src/core/translator/step-deferral.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 102[2mms[22m[39m
+ [32m✓[39m src/strands/coverage.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+ [32m✓[39m src/strands/branches4.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 74[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract-v119.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m src/core/bridge.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m src/core/translator/driver.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m src/strands/branches7.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/testing/sse-fixture.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/branches.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 28[2mms[22m[39m
+ [32m✓[39m src/core/translator/tool-common.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 51[2mms[22m[39m
+ [32m✓[39m src/agentcore/normalize.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 94[2mms[22m[39m
+ [32m✓[39m src/core/translator/tool-tracker.test.ts [2m([22m[2m38 tests[22m[2m)[22m[32m 94[2mms[22m[39m
+ [32m✓[39m src/agentcore/legacy.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 85[2mms[22m[39m
+ [32m✓[39m src/strands/guards.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 66[2mms[22m[39m
+ [32m✓[39m src/core/branches.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/testing/mock-transport.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 77[2mms[22m[39m
+ [32m✓[39m src/strands/branches2.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m src/strands/branches3.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/strands/dialect-port.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 70[2mms[22m[39m
+ [32m✓[39m src/testing/scripted-source.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 69[2mms[22m[39m
+ [32m✓[39m src/testing/fixtures.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 69[2mms[22m[39m
+ [32m✓[39m src/core/data-names.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 64[2mms[22m[39m
+ [32m✓[39m src/testing/canonical-events.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m src/core/observers.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/core/errors.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/core/event-guards.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/core/warnings.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 67[2mms[22m[39m
+ [32m✓[39m src/core/events.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 59[2mms[22m[39m
+ [32m✓[39m src/testing/ids.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/core/ids.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/core/translator/step-tracker.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m62 passed[39m[22m[90m (62)[39m
+[2m      Tests [22m [1m[32m797 passed[39m[22m[90m (797)[39m
+[2m   Start at [22m 11:32:30
+[2m   Duration [22m 17.47s[2m (import 53%, tests 34%, transform 9%, worker 4%)[22m
+
+[2m    Isolate [22m [33m62 workers spawned[39m[2m · ~470ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~9.25s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+
+> strands-ai-sdk-adapter@0.1.0 test:types
+> vitest run --typecheck
+
+[33mTesting types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.[39m
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter[39m
+
+ [32m✓[39m src/testing/oracle.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 402[2mms[22m[39m
+   [32m✓[39m readFinalUIMessage [2m(4)[22m
+     [33m[2m✓[22m[39m accumulates a valid chunk stream into the final message[33m 329[2mms[22m[39m
+ [32m✓[39m src/agentcore/transports.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 230[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/oracle.test.ts [2m([22m[2m36 tests[22m[2m)[22m[33m 562[2mms[22m[39m
+ [32m✓[39m src/strands/fixtures.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 120[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/branches.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 50[2mms[22m[39m
+ [32m✓[39m src/next/handler.test.ts [2m([22m[2m47 tests[22m[2m)[22m[33m 1600[2mms[22m[39m
+   [32m✓[39m createRouteHandler [2m(31)[22m
+     [33m[2m✓[22m[39m TC-H08 default cap is exactly 10_000_000 bytes[33m 379[2mms[22m[39m
+     [33m[2m✓[22m[39m TC-H16 slow consumer keeps transport pulls bounded[33m 421[2mms[22m[39m
+ [32m✓[39m src/agentcore/source.test.ts [2m([22m[2m30 tests[22m[2m)[22m[32m 168[2mms[22m[39m
+ [32m✓[39m src/strands/messages.test.ts [2m([22m[2m32 tests[22m[2m)[22m[32m 96[2mms[22m[39m
+ [32m✓[39m src/agentcore/sse.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 95[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/request.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 109[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/chunks.test.ts [2m([22m[2m40 tests[22m[2m)[22m[32m 140[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/edges.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 114[2mms[22m[39m
+ [32m✓[39m src/core/accumulate.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 92[2mms[22m[39m
+ [32m✓[39m src/core/json.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 110[2mms[22m[39m
+ [32m✓[39m src/core/translator/transition.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 33[2mms[22m[39m
+ [32m✓[39m src/core/translator/property.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 214[2mms[22m[39m
+ [32m✓[39m src/strands/events.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 95[2mms[22m[39m
+ [32m✓[39m src/core/translator/step-deferral.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 35[2mms[22m[39m
+ [32m✓[39m src/agentcore/normalize.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 87[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-in.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 74[2mms[22m[39m
+ [32m✓[39m src/compose.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m src/core/translator/tool-tracker.test.ts [2m([22m[2m38 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/agentcore/payload.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 103[2mms[22m[39m
+ [32m✓[39m src/core/abort.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [32m✓[39m src/agentcore/legacy.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 77[2mms[22m[39m
+ [32m✓[39m src/strands/approval.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/testing/canonical-events.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 71[2mms[22m[39m
+ [32m✓[39m src/core/bridge.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 79[2mms[22m[39m
+ [32m✓[39m src/testing/collect.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/testing/mock-transport.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m src/strands/branches5.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m src/core/transforms.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 86[2mms[22m[39m
+ [32m✓[39m src/strands/branches4.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+ [32m✓[39m src/testing/scripted-source.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 64[2mms[22m[39m
+ [32m✓[39m src/strands/dialect-port.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/testing/fixtures.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 64[2mms[22m[39m
+ [32m✓[39m src/core/warnings.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 64[2mms[22m[39m
+ [32m✓[39m src/strands/guards.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 82[2mms[22m[39m
+ [32m✓[39m src/core/data-names.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/core/events.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/core/translator/tool-common.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/testing/scenarios.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 85[2mms[22m[39m
+ [32m✓[39m src/agentcore/legacy-fixtures.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/strands/coverage.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 85[2mms[22m[39m
+ [32m✓[39m src/strands/branches.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 88[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/branches.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-out.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 78[2mms[22m[39m
+ [32m✓[39m src/core/translator/driver.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+ [32m✓[39m src/strands/branches6.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/strands/branches2.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m src/strands/branches3.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 75[2mms[22m[39m
+ [32m✓[39m src/core/errors.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 66[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract-v119.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32m✓[39m src/core/branches.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/testing/sse-fixture.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/strands/branches7.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/core/observers.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/core/event-guards.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/testing/ids.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 62[2mms[22m[39m
+ [32m✓[39m src/core/ids.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/core/translator/step-tracker.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [44m[1m TS [22m[49m src/ai-sdk/chunks.test-d.ts [2m([22m[2m4 tests[22m[2m)[22m
+ [32m✓[39m [44m[1m TS [22m[49m src/core/events.test-d.ts [2m([22m[2m3 tests[22m[2m)[22m
+
+[2m Test Files [22m [1m[32m64 passed[39m[22m[90m (64)[39m
+[2m      Tests [22m [1m[32m804 passed[39m[22m[90m (804)[39m
+[2mType Errors [22m [2mno errors[22m
+[2m   Start at [22m 11:32:48
+[2m   Duration [22m 16.34s[2m (import 53%, tests 35%, transform 7%, worker 5%, typecheck 1%)[22m
+
+[2m    Isolate [22m [33m63 workers spawned[39m[2m · ~446ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~8.92s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+
+> strands-ai-sdk-adapter@0.1.0 test:coverage
+> vitest run --coverage
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter[39m
+      [2mCoverage enabled with [22m[33mv8[39m
+
+ [32m✓[39m src/testing/oracle.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 486[2mms[22m[39m
+   [32m✓[39m readFinalUIMessage [2m(4)[22m
+     [33m[2m✓[22m[39m accumulates a valid chunk stream into the final message[33m 406[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/oracle.test.ts [2m([22m[2m36 tests[22m[2m)[22m[33m 532[2mms[22m[39m
+ [32m✓[39m src/agentcore/transports.test.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 419[2mms[22m[39m
+   [32m✓[39m createAgentCoreSdkTransport [2m(3)[22m
+     [33m[2m✓[22m[39m sends InvokeAgentRuntimeCommand with SSE accept and session id[33m 321[2mms[22m[39m
+ [32m✓[39m src/core/translator/property.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 192[2mms[22m[39m
+ [32m✓[39m src/agentcore/source.test.ts [2m([22m[2m30 tests[22m[2m)[22m[32m 133[2mms[22m[39m
+ [32m✓[39m src/next/handler.test.ts [2m([22m[2m47 tests[22m[2m)[22m[33m 1928[2mms[22m[39m
+   [32m✓[39m createRouteHandler [2m(31)[22m
+     [33m[2m✓[22m[39m TC-H08 default cap is exactly 10_000_000 bytes[33m 535[2mms[22m[39m
+     [33m[2m✓[22m[39m TC-H16 slow consumer keeps transport pulls bounded[33m 439[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/chunks.test.ts [2m([22m[2m40 tests[22m[2m)[22m[32m 193[2mms[22m[39m
+ [32m✓[39m src/strands/fixtures.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 316[2mms[22m[39m
+ [32m✓[39m src/core/json.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 110[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/edges.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 195[2mms[22m[39m
+ [32m✓[39m src/strands/messages.test.ts [2m([22m[2m32 tests[22m[2m)[22m[32m 85[2mms[22m[39m
+ [32m✓[39m src/agentcore/payload.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 173[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 113[2mms[22m[39m
+ [32m✓[39m src/agentcore/sse.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 92[2mms[22m[39m
+ [32m✓[39m src/strands/events.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 90[2mms[22m[39m
+ [32m✓[39m src/core/accumulate.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 107[2mms[22m[39m
+ [32m✓[39m src/core/translator/tool-tracker.test.ts [2m([22m[2m38 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/strands/approval.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/strands/branches.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 93[2mms[22m[39m
+ [32m✓[39m src/agentcore/normalize.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/request.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 131[2mms[22m[39m
+ [32m✓[39m src/core/transforms.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 38[2mms[22m[39m
+ [32m✓[39m src/strands/coverage.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 105[2mms[22m[39m
+ [32m✓[39m src/testing/scenarios.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m src/strands/guards.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 82[2mms[22m[39m
+ [32m✓[39m src/testing/mock-transport.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 84[2mms[22m[39m
+ [32m✓[39m src/core/bridge.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 83[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-out.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/agentcore/legacy.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 99[2mms[22m[39m
+ [32m✓[39m src/core/translator/driver.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32m✓[39m src/strands/branches3.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-in.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 28[2mms[22m[39m
+ [32m✓[39m src/testing/canonical-events.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/core/errors.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/core/warnings.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/testing/fixtures.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 100[2mms[22m[39m
+ [32m✓[39m src/testing/scripted-source.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 31[2mms[22m[39m
+ [32m✓[39m src/testing/ids.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/core/translator/step-deferral.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 34[2mms[22m[39m
+ [32m✓[39m src/core/translator/transition.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 83[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/branches.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 184[2mms[22m[39m
+ [32m✓[39m src/core/abort.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 94[2mms[22m[39m
+ [32m✓[39m src/strands/branches4.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 90[2mms[22m[39m
+ [32m✓[39m src/compose.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 105[2mms[22m[39m
+ [32m✓[39m src/testing/collect.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 81[2mms[22m[39m
+ [32m✓[39m src/agentcore/legacy-fixtures.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/strands/branches2.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 88[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract-v119.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 33[2mms[22m[39m
+ [32m✓[39m src/strands/branches5.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 73[2mms[22m[39m
+ [32m✓[39m src/strands/branches6.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/branches.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m src/core/branches.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 96[2mms[22m[39m
+ [32m✓[39m src/strands/dialect-port.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 79[2mms[22m[39m
+ [32m✓[39m src/strands/branches7.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 92[2mms[22m[39m
+ [32m✓[39m src/core/data-names.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/testing/sse-fixture.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/core/observers.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 69[2mms[22m[39m
+ [32m✓[39m src/core/event-guards.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/core/translator/tool-common.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/core/ids.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/core/events.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/core/translator/step-tracker.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 7[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m62 passed[39m[22m[90m (62)[39m
+[2m      Tests [22m [1m[32m797 passed[39m[22m[90m (797)[39m
+[2m   Start at [22m 11:33:05
+[2m   Duration [22m 21.30s[2m (import 49%, tests 32%, worker 14%, transform 6%)[22m
+
+[2m    Isolate [22m [33m62 workers spawned[39m[2m · ~490ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~9.63s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   93.86 |    86.06 |    98.1 |   93.89 |                   
+ src               |   53.84 |       50 |      60 |   53.84 |                   
+  compose.ts       |   53.84 |       50 |      60 |   53.84 | 31-32,91-94       
+ src/agentcore     |   94.21 |    88.22 |   97.58 |   94.25 |                   
+  async-queue.ts   |   97.18 |     87.5 |   94.73 |   97.18 | 157,173           
+  ...-transport.ts |   94.44 |    81.81 |     100 |   94.44 | 55,107            
+  ...y-citation.ts |     100 |    86.15 |     100 |     100 | ...23-126,137-166 
+  legacy-guard.ts  |     100 |    97.14 |     100 |     100 | 71                
+  legacy-output.ts |   97.77 |    98.14 |     100 |   97.67 | 17                
+  legacy-wire.ts   |   97.18 |    92.85 |     100 |   97.18 | 165,177           
+  ...e-classify.ts |   95.38 |    89.23 |     100 |   95.38 | 66,154,208        
+  ...alize-pump.ts |     100 |      100 |     100 |     100 |                   
+  normalize.ts     |     100 |    92.85 |     100 |     100 | 109               
+  ...r-terminal.ts |   69.87 |    61.66 |   85.71 |   69.87 | ...38-146,163,171 
+  normalizer.ts    |   95.31 |    88.63 |     100 |   95.31 | 163-165,259-261   
+  payload.ts       |   99.17 |    97.72 |     100 |   99.14 | 291               
+  sdk-transport.ts |   92.18 |    95.23 |    92.3 |   92.18 | 136,146-150,155   
+  source-body.ts   |   93.33 |    66.66 |     100 |   93.33 | ...37-138,141,179 
+  source-stream.ts |   94.64 |    78.57 |     100 |   94.59 | 265,271,274-277   
+  source.ts        |   91.17 |    86.53 |    91.3 |   91.91 | ...72,232-234,338 
+  sse.ts           |     100 |      100 |     100 |     100 |                   
+  transport.ts     |     100 |      100 |     100 |     100 |                   
+ src/ai-sdk        |   94.23 |    85.15 |     100 |    94.2 |                   
+  ...k-builders.ts |   97.22 |    79.16 |     100 |   97.22 | 249,366           
+  ...r-handlers.ts |    95.4 |    91.22 |     100 |    95.4 | 122,225,232-233   
+  ...r-terminal.ts |   95.74 |    94.59 |     100 |   95.74 | 72-73             
+  ...tter-tools.ts |   92.95 |    77.08 |     100 |   92.95 | ...41,251,254,260 
+  chunk-emitter.ts |   97.61 |      100 |     100 |   97.61 | 144               
+  chunks.ts        |     100 |    83.33 |     100 |     100 | 33-36             
+  ...lize-error.ts |     100 |    83.33 |     100 |     100 | 31                
+  ...ason-probe.ts |   88.88 |       75 |     100 |   88.88 | 28                
+  ...s-in-parts.ts |   91.54 |    73.86 |     100 |   91.54 | ...76,130,222-223 
+  ...es-in-tool.ts |   93.05 |     83.9 |     100 |   92.95 | 60-63,129,139     
+  messages-in.ts   |   96.29 |     89.7 |     100 |   96.25 | 180,212-219       
+  ...-out-parts.ts |   93.61 |    83.72 |     100 |   93.61 | 96-98             
+  messages-out.ts  |   86.66 |    71.42 |     100 |   86.66 | ...93,200-213,263 
+  request.ts       |   94.04 |    89.18 |     100 |   94.04 | ...38,141,150,178 
+  response.ts      |     100 |    83.33 |     100 |     100 | 44                
+  stash.ts         |   94.59 |       95 |     100 |   94.59 | 66,99             
+  tool-output.ts   |   95.23 |    92.38 |     100 |   95.06 | 97,169,227,234    
+  turn.ts          |     100 |    80.48 |     100 |     100 | 29-45,63,74       
+ src/core          |   90.82 |    82.48 |   97.26 |   90.89 |                   
+  abort.ts         |   94.28 |      100 |   85.71 |   96.96 | 103               
+  ...te-framing.ts |   95.34 |    80.48 |     100 |   95.34 | 27,122            
+  ...late-split.ts |    97.5 |    91.66 |     100 |   97.43 | 48                
+  ...late-state.ts |     100 |       75 |     100 |     100 | 95,132-137        
+  ...ulate-text.ts |   82.69 |    67.44 |     100 |   82.69 | ...,85,89,104,108 
+  ...late-tools.ts |   73.17 |    59.37 |    92.3 |   73.68 | 122,150-160,169   
+  accumulate.ts    |   97.18 |    97.61 |     100 |   97.14 | 186-187           
+  bridge.ts        |   94.44 |    88.46 |     100 |   94.23 | 77,98,144         
+  data-names.ts    |     100 |      100 |     100 |     100 |                   
+  errors.ts        |      95 |    96.15 |     100 |      95 | 103-106           
+  event-guards.ts  |   80.58 |    80.72 |   97.72 |   80.39 | ...68,195,227,302 
+  events.ts        |     100 |       50 |     100 |     100 | 358               
+  ids.ts           |   55.55 |       80 |   66.66 |   55.55 | 14-16,39          
+  json.ts          |    90.9 |    86.99 |     100 |   90.66 | ...28,343,349,379 
+  observers.ts     |     100 |      100 |     100 |     100 |                   
+  transforms.ts    |   93.75 |    92.85 |   93.75 |   93.75 | 188,211,218-219   
+  warnings.ts      |     100 |      100 |     100 |     100 |                   
+ ...ore/translator |     100 |      100 |     100 |     100 |                   
+  driver.ts        |     100 |      100 |     100 |     100 |                   
+  ...ng-tracker.ts |     100 |      100 |     100 |     100 |                   
+  route.ts         |     100 |      100 |     100 |     100 |                   
+  state.ts         |     100 |      100 |     100 |     100 |                   
+  step-deferral.ts |     100 |      100 |     100 |     100 |                   
+  step-tracker.ts  |     100 |      100 |     100 |     100 |                   
+  text-tracker.ts  |     100 |      100 |     100 |     100 |                   
+  ...al-tracker.ts |     100 |      100 |     100 |     100 |                   
+  tool-common.ts   |     100 |      100 |     100 |     100 |                   
+  ...ut-tracker.ts |     100 |      100 |     100 |     100 |                   
+  ...ut-tracker.ts |     100 |      100 |     100 |     100 |                   
+  transition.ts    |     100 |      100 |     100 |     100 |                   
+ src/next          |   88.82 |    78.22 |   92.64 |   88.85 |                   
+  chat-finish.ts   |   82.95 |       75 |    87.5 |   83.33 | ...63,172-175,231 
+  chat-pipeline.ts |   87.01 |    71.69 |   93.33 |   87.01 | ...96,207,211-214 
+  chat-seeds.ts    |   91.17 |    81.81 |     100 |    90.9 | 27,38,42          
+  chat-stream.ts   |   93.87 |       85 |    92.3 |   93.75 | 46,66,187         
+  chat-types.ts    |     100 |      100 |     100 |     100 |                   
+  route-handler.ts |    92.5 |    78.84 |   94.44 |    92.3 | 39-42,127,136,166 
+ src/strands       |   93.52 |    85.42 |   99.09 |   93.52 |                   
+  approval.ts      |   92.42 |    79.16 |     100 |   92.18 | 57,67,94,189,212  
+  citations.ts     |     100 |    86.04 |     100 |     100 | ...60,191,198-202 
+  ...ol-content.ts |     100 |    95.45 |     100 |     100 | 41                
+  classify.ts      |      95 |    82.45 |   94.11 |      95 | 87,182,232,235    
+  draft.ts         |     100 |      100 |     100 |     100 |                   
+  events-blocks.ts |      88 |    82.35 |     100 |   87.83 | ...91-392,405-406 
+  events-tools.ts  |   91.26 |    82.22 |   93.75 |   91.91 | ...62,271,306,316 
+  ...translator.ts |   95.41 |    87.69 |     100 |   95.41 | ...72-173,227-229 
+  events.ts        |     100 |    82.14 |     100 |     100 | 53,94,101,107,133 
+  guards.ts        |   96.61 |    93.87 |     100 |   96.55 | 154,187           
+  ...-responses.ts |   88.88 |    86.95 |     100 |   88.88 | 15,20             
+  media-events.ts  |   95.65 |     87.5 |     100 |   95.65 | 34                
+  media.ts         |   90.42 |    85.71 |     100 |   90.42 | ...79,272,312,318 
+  ...s-in-parts.ts |     100 |       95 |     100 |     100 | 34,159            
+  messages-in.ts   |   97.64 |       96 |     100 |   97.64 | 146,208           
+  messages-out.ts  |   95.29 |    84.21 |     100 |   95.23 | 99,121,128,240    
+  ...s-validate.ts |      90 |    85.71 |     100 |      90 | 33,49,57          
+  model-events.ts  |   93.05 |    77.27 |     100 |   93.05 | ...12,131-132,201 
+  parse-blocks.ts  |   91.66 |    89.56 |     100 |   91.66 | ...67,173,248,308 
+  ...e-citation.ts |   92.15 |    83.33 |     100 |   92.15 | 29,41,60,72       
+  source.ts        |   98.21 |      100 |     100 |   98.18 | 104               
+  steps.ts         |   96.07 |    80.85 |     100 |   96.07 | 80,107            
+  stop-reason.ts   |     100 |      100 |     100 |     100 |                   
+  text-blocks.ts   |   89.79 |    78.82 |     100 |   89.79 | ...40,243,276,307 
+  ...w-classify.ts |   92.85 |    71.42 |     100 |   92.85 | 19                
+  tool-blocks.ts   |   97.18 |    84.44 |     100 |   97.18 | 241,265           
+  tool-finalize.ts |    92.1 |    77.27 |     100 |    92.1 | 40,141,159        
+  tool-result.ts   |   81.66 |       80 |     100 |   81.66 | ...,61-68,179,184 
+  ...r-handlers.ts |     100 |      100 |     100 |     100 |                   
+  usage.ts         |     100 |      100 |     100 |     100 |                   
+ src/strands-sdk   |      96 |       80 |     100 |   95.83 |                   
+  agent-like.ts    |   95.23 |       75 |     100 |      95 | 108               
+  messages.ts      |     100 |      100 |     100 |     100 |                   
+ src/testing       |   97.38 |    87.27 |   98.27 |   97.35 |                   
+  ...cal-events.ts |     100 |    86.36 |     100 |     100 | 109-146,208-222   
+  collect.ts       |     100 |      100 |     100 |     100 |                   
+  fixtures.ts      |     100 |    86.66 |     100 |     100 | 67,93             
+  ids.ts           |     100 |      100 |     100 |     100 |                   
+  ...-transport.ts |   97.05 |       90 |     100 |   96.96 | 112               
+  oracle.ts        |   92.59 |    78.57 |     100 |   92.59 | 64,116            
+  scenarios.ts     |   96.07 |    94.11 |     100 |      96 | 218-219           
+  ...ted-source.ts |   95.65 |     87.5 |     100 |   95.65 | 69                
+  sse-fixture.ts   |     100 |    85.71 |     100 |     100 | 58-60,65          
+  wire-events.ts   |   94.73 |    77.77 |   94.73 |   94.73 | 180,266           
+-------------------|---------|----------|---------|---------|-------------------
+
+> strands-ai-sdk-adapter@0.1.0 build
+> tsc -b tsconfig.build.json
+
+
+> strands-ai-sdk-adapter@0.1.0 check:warnings
+> node scripts/check-warnings.mjs
+
+check:warnings OK: 27 codes, registry == SPEC §3.5, no unregistered mentions.
+
+> strands-ai-sdk-adapter@0.1.0 check:api
+> api-extractor run && api-extractor run -c api-extractor.core.json && api-extractor run -c api-extractor.ai-sdk.json && api-extractor run -c api-extractor.strands.json && api-extractor run -c api-extractor.strands-sdk.json && api-extractor run -c api-extractor.agentcore.json && api-extractor run -c api-extractor.next.json && api-extractor run -c api-extractor.testing.json
+
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Using configuration from ./api-extractor.json
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+[1mapi-extractor 7.61.2 [36m - https://api-extractor.com/[39m
+[22m
+Analysis will use the bundled TypeScript version 6.0.3
+
+API Extractor completed successfully
+
+> strands-ai-sdk-adapter@0.1.0 test:smoke
+> node scripts/smoke.mjs
+
+smoke: building…
+smoke: packing…
+smoke: tarball strands-ai-sdk-adapter-0.1.0.tgz (483550 bytes, sha256 9757d7b9b829010e7cc6e47ee1efb2e11711772d189f8ff21dc24a971bc2c917)
+smoke: installing tarball into clean consumer…
+smoke: running consumer assertions…
+smoke: typechecking consumer…
+smoke OK: tarball installs, imports, runs, and typechecks in a clean consumer.
+
+> strands-ai-sdk-adapter@0.1.0 check:examples
+> node scripts/check-examples.mjs
+
+
+=== build adapter ===
+
+> strands-ai-sdk-adapter@0.1.0 build
+> tsc -b tsconfig.build.json
+
+
+=== typecheck mock-agentcore ===
+
+> mock-agentcore-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== test mock-agentcore ===
+
+> mock-agentcore-example@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter/examples/mock-agentcore[39m
+
+ [32m✓[39m src/server.test.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 4310[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m
+[2m   Start at [22m 11:34:02
+[2m   Duration [22m 4.70s[2m (tests 97%, transform 2%, import 1%)[22m
+
+
+=== typecheck nextjs-agentcore ===
+
+> nextjs-agentcore-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== typecheck agentcore-entrypoint ===
+
+=== build nextjs-agentcore ===
+
+> nextjs-agentcore-example@0.1.0 build
+> next build
+
+▲ Next.js 16.5.3 (Turbopack)
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/package-lock.json
+
+✓ Running next.config.ts took 249ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 10.0s
+  Running TypeScript ...
+  Finished TypeScript in 5.8s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/3) ...
+✓ Generating static pages using 3 workers (3/3) in 257ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/agent
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+=== typecheck in-process-strands ===
+
+> in-process-strands-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== typecheck custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== test custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter/examples/custom-contract-layer[39m
+
+ [32m✓[39m src/redact.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/citations.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m   Start at [22m 11:34:43
+[2m   Duration [22m 640ms[2m (transform 65%, import 25%, worker 5%, tests 5%)[22m
+
+
+=== demo custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 demo
+> tsx src/demo.ts
+
+transformed events:
+  run-started
+  step-started
+  text-start
+  text-delta
+  text-end
+  data
+  step-finished
+  run-finished
+final message parts:
+  {"type":"step-start"}
+  {"type":"text","text":"Reach me at [redacted-email] or call [redacted-phone]."}
+  {"type":"data","name":"citation","data":{"number":1,"sourceId":"src-1","kind":"url","title":"Example Docs","url":"https://example.com/docs"},"id":"src-1"}
+usage entries recorded: 2
+demo OK
+
+=== readme snippet sync ===
+README snippet sync OK (11 TypeScript blocks match their examples).
+
+=== summary ===
+PASS  build adapter
+PASS  typecheck mock-agentcore
+PASS  test mock-agentcore
+PASS  typecheck nextjs-agentcore
+PASS  typecheck agentcore-entrypoint
+PASS  build nextjs-agentcore
+PASS  typecheck in-process-strands
+PASS  typecheck custom-contract-layer
+PASS  test custom-contract-layer
+PASS  demo custom-contract-layer
+PASS  readme snippet sync

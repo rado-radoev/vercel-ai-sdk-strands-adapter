@@ -1,0 +1,8 @@
+=== five largest src files by raw lines ===
+  65713 total
+   1653 src/next/handler-coverage.test.ts
+   1651 src/next/handler.test.ts
+   1267 src/ai-sdk/chunks.test.ts
+   1207 src/core/coverage-gaps.test.ts
+   1180 src/ai-sdk/oracle.test.ts
+=== ESLint counted-lines cap 300 enforced by G2 (lint exit 0) ===

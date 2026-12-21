@@ -1,0 +1,21 @@
+=== npm run check:warnings ===
+
+> strands-ai-sdk-adapter@0.1.0 check:warnings
+> node scripts/check-warnings.mjs
+
+check:warnings OK: 31 codes, registry == etc/warning-codes.json, every code has an emit site, SPEC cross-check skipped (planning docs absent).
+exit: 0
+=== G27 BITE-PROOF: added bite-probe-code to registry without warnings:update; npm run check:warnings (expect FAIL) ===
+
+> strands-ai-sdk-adapter@0.1.0 check:warnings
+> node scripts/check-warnings.mjs
+
+check:warnings FAILED: registry and etc/warning-codes.json disagree; run `npm run warnings:update` and review the snapshot diff
+check:warnings exit: 1 (nonzero = bite confirmed)
+=== probe reverted; npm run check:warnings (expect PASS) ===
+
+> strands-ai-sdk-adapter@0.1.0 check:warnings
+> node scripts/check-warnings.mjs
+
+check:warnings OK: 31 codes, registry == etc/warning-codes.json, every code has an emit site, SPEC cross-check skipped (planning docs absent).
+check:warnings exit: 0

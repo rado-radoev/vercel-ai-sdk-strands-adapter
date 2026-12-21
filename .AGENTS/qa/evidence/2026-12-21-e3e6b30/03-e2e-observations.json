@@ -1,0 +1,115 @@
+{
+  "observations": [
+    {
+      "scenario": "E1",
+      "facts": {
+        "states": [
+          "Hello from the",
+          "Hello from the mock",
+          "Hello from the mock agent",
+          "Hello from the mock agent."
+        ],
+        "firstTokenMs": 2976
+      }
+    },
+    {
+      "scenario": "E2",
+      "facts": {
+        "reasoning": "Let me think about this."
+      }
+    },
+    {
+      "scenario": "E3",
+      "facts": {
+        "input": "{\n  \"a\": 5,\n  \"b\": 3\n}",
+        "output": "8"
+      }
+    },
+    {
+      "scenario": "E4",
+      "facts": {
+        "toolCards": 2
+      }
+    },
+    {
+      "scenario": "E5",
+      "facts": {
+        "state": "output-error"
+      }
+    },
+    {
+      "scenario": "E6",
+      "facts": {
+        "masked": true,
+        "boomAbsent": true
+      }
+    },
+    {
+      "scenario": "E7a",
+      "facts": {
+        "disconnectLatencyMs": 393
+      }
+    },
+    {
+      "scenario": "E7b",
+      "facts": {
+        "finishReason": "other (ai@6 subset-safe interrupted)"
+      }
+    },
+    {
+      "scenario": "E8",
+      "facts": {
+        "requestCount": 2,
+        "secondTurnMessages": 5
+      }
+    },
+    {
+      "scenario": "E9",
+      "facts": {
+        "trigger": "regenerate-message"
+      }
+    },
+    {
+      "scenario": "E10",
+      "facts": {
+        "masked": true
+      }
+    },
+    {
+      "scenario": "E11",
+      "facts": {
+        "approved": true,
+        "output": "8"
+      }
+    },
+    {
+      "scenario": "E11b",
+      "facts": {
+        "approved": false,
+        "state": "output-denied"
+      }
+    },
+    {
+      "scenario": "E15",
+      "facts": {
+        "approved": true,
+        "output": "8",
+        "grammar": "hook"
+      }
+    },
+    {
+      "scenario": "E15b",
+      "facts": {
+        "approved": false,
+        "state": "output-denied",
+        "grammar": "hook"
+      }
+    },
+    {
+      "scenario": "E12",
+      "facts": {
+        "output": "8"
+      }
+    }
+  ]
+}

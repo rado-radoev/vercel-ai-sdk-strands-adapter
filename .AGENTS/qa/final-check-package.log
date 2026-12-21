@@ -1,0 +1,16 @@
+
+> strands-ai-sdk-adapter@0.1.0 check:package
+> publint --strict && attw --pack .
+
+Running publint v0.3.25 for strands-ai-sdk-adapter...
+Packing files with `npm pack`...
+Linting...
+Errors:
+1. pkg.exports["."].types should be the first in the object as conditions are order-sensitive so it can be resolved by TypeScript.
+2. pkg.exports["./agentcore"].types should be the first in the object as conditions are order-sensitive so it can be resolved by TypeScript.
+3. pkg.exports["./ai-sdk"].types should be the first in the object as conditions are order-sensitive so it can be resolved by TypeScript.
+4. pkg.exports["./core"].types should be the first in the object as conditions are order-sensitive so it can be resolved by TypeScript.
+5. pkg.exports["./next"].types should be the first in the object as conditions are order-sensitive so it can be resolved by TypeScript.
+6. pkg.exports["./strands"].types should be the first in the object as conditions are order-sensitive so it can be resolved by TypeScript.
+7. pkg.exports["./strands-sdk"].types should be the first in the object as conditions are order-sensitive so it can be resolved by TypeScript.
+8. pkg.exports["./testing"].types should be the first in the object as conditions are order-sensitive so it can be resolved by TypeScript.

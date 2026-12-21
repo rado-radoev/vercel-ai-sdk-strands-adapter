@@ -1,0 +1,20 @@
+
+> strands-ai-sdk-adapter@0.1.0 verify
+> npm run format:check && npm run lint && npm run typecheck && npm run test && npm run test:types && npm run test:coverage && npm run build && npm run check:warnings && npm run check:api && npm run test:smoke
+
+
+> strands-ai-sdk-adapter@0.1.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> strands-ai-sdk-adapter@0.1.0 lint
+> eslint .
+
+
+/home/hatch/workspace/strands-ai-sdk-adapter/src/ai-sdk/chunks.ts
+  28:1  error  Function 'translatorOptionsFor' has a complexity of 13. Maximum allowed is 12  complexity
+
+✖ 1 problem (1 error, 0 warnings)
+
