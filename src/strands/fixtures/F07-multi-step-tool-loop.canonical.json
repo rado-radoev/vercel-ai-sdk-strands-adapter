@@ -1,0 +1,179 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "messageId": "msg-1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "tool-input-start",
+    "toolCallId": "tooluse_1",
+    "toolName": "calculator",
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "tool-input-delta",
+    "toolCallId": "tooluse_1",
+    "inputTextDelta": "{\"a\":5,\"b\":3}",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "tool-input-available",
+    "toolCallId": "tooluse_1",
+    "toolName": "calculator",
+    "input": {
+      "a": 5,
+      "b": 3
+    },
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-1",
+    "finishReason": "tool-calls",
+    "usage": {
+      "inputTokens": 10,
+      "outputTokens": 4,
+      "totalTokens": 14,
+      "cacheReadInputTokens": 2,
+      "cacheWriteInputTokens": 1
+    },
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "tool-output-available",
+    "toolCallId": "tooluse_1",
+    "content": [
+      {
+        "type": "text",
+        "text": "8"
+      }
+    ],
+    "toolName": "calculator",
+    "runId": "run-1",
+    "sequence": 6
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-2",
+    "runId": "run-1",
+    "sequence": 7
+  },
+  {
+    "type": "tool-input-start",
+    "toolCallId": "tooluse_2",
+    "toolName": "calculator",
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 8
+  },
+  {
+    "type": "tool-input-delta",
+    "toolCallId": "tooluse_2",
+    "inputTextDelta": "{\"a\":8,\"b\":2}",
+    "runId": "run-1",
+    "sequence": 9
+  },
+  {
+    "type": "tool-input-available",
+    "toolCallId": "tooluse_2",
+    "toolName": "calculator",
+    "input": {
+      "a": 8,
+      "b": 2
+    },
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 10
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-2",
+    "finishReason": "tool-calls",
+    "usage": {
+      "inputTokens": 14,
+      "outputTokens": 6,
+      "totalTokens": 20,
+      "cacheReadInputTokens": 3
+    },
+    "runId": "run-1",
+    "sequence": 11
+  },
+  {
+    "type": "tool-output-available",
+    "toolCallId": "tooluse_2",
+    "content": [
+      {
+        "type": "text",
+        "text": "10"
+      }
+    ],
+    "toolName": "calculator",
+    "runId": "run-1",
+    "sequence": 12
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-3",
+    "runId": "run-1",
+    "sequence": 13
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 14
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-0",
+    "delta": "10",
+    "runId": "run-1",
+    "sequence": 15
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 16
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-3",
+    "finishReason": "stop",
+    "usage": {
+      "inputTokens": 18,
+      "outputTokens": 5,
+      "totalTokens": 23,
+      "cacheReadInputTokens": 4,
+      "cacheWriteInputTokens": 2
+    },
+    "runId": "run-1",
+    "sequence": 17
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "usage": {
+      "inputTokens": 42,
+      "outputTokens": 15,
+      "totalTokens": 57,
+      "cacheReadInputTokens": 9
+    },
+    "runId": "run-1",
+    "sequence": 18
+  }
+]

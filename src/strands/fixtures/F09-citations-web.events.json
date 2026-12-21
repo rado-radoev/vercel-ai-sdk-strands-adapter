@@ -1,0 +1,363 @@
+[
+  {
+    "type": "beforeInvocationEvent"
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "text": "Where is Paris?"
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeModelCallEvent",
+    "projectedInputTokens": 4
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStartEvent",
+      "role": "assistant"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "citationsDelta",
+        "citations": [
+          {
+            "location": {
+              "type": "web",
+              "url": "https://example.com/paris",
+              "domain": "example.com"
+            },
+            "source": "Paris guide",
+            "sourceContent": [
+              {
+                "text": "Paris is in France."
+              }
+            ],
+            "title": "Paris guide"
+          }
+        ],
+        "content": [
+          {
+            "text": "Paris is in France."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "citationsDelta",
+        "citations": [
+          {
+            "location": {
+              "type": "web",
+              "url": "https://example.com/paris",
+              "domain": "example.com"
+            },
+            "source": "Paris guide",
+            "sourceContent": [
+              {
+                "text": "Paris is in France."
+              }
+            ],
+            "title": "Paris guide"
+          }
+        ],
+        "content": [
+          {
+            "text": "Paris is in France."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStopEvent"
+    }
+  },
+  {
+    "type": "contentBlockEvent",
+    "contentBlock": {
+      "citations": {
+        "citations": [
+          {
+            "location": {
+              "type": "web",
+              "url": "https://example.com/paris",
+              "domain": "example.com"
+            },
+            "source": "Paris guide",
+            "sourceContent": [
+              {
+                "text": "Paris is in France."
+              }
+            ],
+            "title": "Paris guide"
+          },
+          {
+            "location": {
+              "type": "web",
+              "url": "https://example.com/paris",
+              "domain": "example.com"
+            },
+            "source": "Paris guide",
+            "sourceContent": [
+              {
+                "text": "Paris is in France."
+              }
+            ],
+            "title": "Paris guide"
+          }
+        ],
+        "content": [
+          {
+            "text": "Paris is in France."
+          },
+          {
+            "text": "Paris is in France."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStopEvent",
+      "stopReason": "endTurn"
+    }
+  },
+  {
+    "type": "modelMessageEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "citations": {
+            "citations": [
+              {
+                "location": {
+                  "type": "web",
+                  "url": "https://example.com/paris",
+                  "domain": "example.com"
+                },
+                "source": "Paris guide",
+                "sourceContent": [
+                  {
+                    "text": "Paris is in France."
+                  }
+                ],
+                "title": "Paris guide"
+              },
+              {
+                "location": {
+                  "type": "web",
+                  "url": "https://example.com/paris",
+                  "domain": "example.com"
+                },
+                "source": "Paris guide",
+                "sourceContent": [
+                  {
+                    "text": "Paris is in France."
+                  }
+                ],
+                "title": "Paris guide"
+              }
+            ],
+            "content": [
+              {
+                "text": "Paris is in France."
+              },
+              {
+                "text": "Paris is in France."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "stopReason": "endTurn"
+  },
+  {
+    "type": "afterModelCallEvent",
+    "attemptCount": 1,
+    "stopData": {
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "citations": {
+              "citations": [
+                {
+                  "location": {
+                    "type": "web",
+                    "url": "https://example.com/paris",
+                    "domain": "example.com"
+                  },
+                  "source": "Paris guide",
+                  "sourceContent": [
+                    {
+                      "text": "Paris is in France."
+                    }
+                  ],
+                  "title": "Paris guide"
+                },
+                {
+                  "location": {
+                    "type": "web",
+                    "url": "https://example.com/paris",
+                    "domain": "example.com"
+                  },
+                  "source": "Paris guide",
+                  "sourceContent": [
+                    {
+                      "text": "Paris is in France."
+                    }
+                  ],
+                  "title": "Paris guide"
+                }
+              ],
+              "content": [
+                {
+                  "text": "Paris is in France."
+                },
+                {
+                  "text": "Paris is in France."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "stopReason": "endTurn"
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "citations": {
+            "citations": [
+              {
+                "location": {
+                  "type": "web",
+                  "url": "https://example.com/paris",
+                  "domain": "example.com"
+                },
+                "source": "Paris guide",
+                "sourceContent": [
+                  {
+                    "text": "Paris is in France."
+                  }
+                ],
+                "title": "Paris guide"
+              },
+              {
+                "location": {
+                  "type": "web",
+                  "url": "https://example.com/paris",
+                  "domain": "example.com"
+                },
+                "source": "Paris guide",
+                "sourceContent": [
+                  {
+                    "text": "Paris is in France."
+                  }
+                ],
+                "title": "Paris guide"
+              }
+            ],
+            "content": [
+              {
+                "text": "Paris is in France."
+              },
+              {
+                "text": "Paris is in France."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "afterInvocationEvent"
+  },
+  {
+    "type": "agentResultEvent",
+    "result": {
+      "type": "agentResult",
+      "stopReason": "endTurn",
+      "lastMessage": {
+        "role": "assistant",
+        "content": [
+          {
+            "citations": {
+              "citations": [
+                {
+                  "location": {
+                    "type": "web",
+                    "url": "https://example.com/paris",
+                    "domain": "example.com"
+                  },
+                  "source": "Paris guide",
+                  "sourceContent": [
+                    {
+                      "text": "Paris is in France."
+                    }
+                  ],
+                  "title": "Paris guide"
+                },
+                {
+                  "location": {
+                    "type": "web",
+                    "url": "https://example.com/paris",
+                    "domain": "example.com"
+                  },
+                  "source": "Paris guide",
+                  "sourceContent": [
+                    {
+                      "text": "Paris is in France."
+                    }
+                  ],
+                  "title": "Paris guide"
+                }
+              ],
+              "content": [
+                {
+                  "text": "Paris is in France."
+                },
+                {
+                  "text": "Paris is in France."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+]

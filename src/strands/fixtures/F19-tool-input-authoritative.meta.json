@@ -1,0 +1,10 @@
+{
+  "provenance": "recorded from a real @strands-agents/sdk@1.29.0 Agent run with a scripted fake Model (src/test-utils/record-scenarios.ts); events serialized via SDK toJSON wire shapes with trackingId stripped; canonical recorded from the dialect and hand-checked against TEST-PLAN \u00a72.2",
+  "recorded": true,
+  "sdkVersion": "1.29.0",
+  "expectedWarnings": ["tool-input-reconciled"],
+  "recordedWarnings": ["tool-input-reconciled"],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "recordingNotes": "Wire tool results arrive wrapped as {toolResult:{...}} (SDK toJSON); the dialect unwraps one level in classifyToolResult, so the recorded canonical carries the real tool output. Hook-rewritten input: the CBE carries the fragment-parsed input {a:5,b:3}; the BeforeToolCall hook rewrite to {a:6,b:3} surfaces as a second tool-input-available + tool-input-reconciled (TEST-PLAN expected a single available carrying the rewritten input). Final tool input is {a:6,b:3} and the output is '9'.",
+  "options": null
+}

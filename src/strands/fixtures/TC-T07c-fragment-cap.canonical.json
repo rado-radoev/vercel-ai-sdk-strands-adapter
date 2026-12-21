@@ -1,0 +1,50 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "messageId": "msg-1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "tool-input-start",
+    "toolCallId": "tooluse_1",
+    "toolName": "calculator",
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "tool-input-error",
+    "toolCallId": "tooluse_1",
+    "toolName": "calculator",
+    "inputText": "",
+    "error": {
+      "name": "ToolInputTooLargeError",
+      "code": "tool-input-too-large",
+      "message": "Tool input for tooluse_1 exceeded the 8-byte cap.",
+      "retryable": false
+    },
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-1",
+    "finishReason": "tool-calls",
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 5
+  }
+]

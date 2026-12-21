@@ -1,0 +1,21 @@
+{
+  "entryPointStrategy": "resolve",
+  "entryPoints": [
+    "src/index.ts",
+    "src/core/index.ts",
+    "src/ai-sdk/index.ts",
+    "src/strands/index.ts",
+    "src/strands-sdk/index.ts",
+    "src/agentcore/index.ts",
+    "src/next/index.ts",
+    "src/testing/index.ts"
+  ],
+  "excludeInternal": true,
+  "excludePrivate": true,
+  "excludeProtected": true,
+  "disableSources": true,
+  "out": ".typedoc-out",
+  "treatWarningsAsErrors": true,
+  "tsconfig": "tsconfig.build.json",
+  "validation": { "invalidLink": true, "notDocumented": true, "notExported": true }
+}

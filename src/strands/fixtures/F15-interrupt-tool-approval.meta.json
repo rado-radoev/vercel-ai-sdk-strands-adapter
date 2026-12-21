@@ -1,0 +1,10 @@
+{
+  "provenance": "recorded from a real @strands-agents/sdk@1.29.0 Agent run with a scripted fake Model (src/test-utils/record-scenarios.ts); events serialized via SDK toJSON wire shapes with trackingId stripped; canonical recorded from the dialect and hand-checked against TEST-PLAN §2.2",
+  "recorded": true,
+  "sdkVersion": "1.29.0",
+  "expectedWarnings": [],
+  "recordedWarnings": [],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN §2.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "recordingNotes": "Real tool-interrupt sequence has no streamed synthetic 'Tool execution interrupted' toolResultEvent (it exists only in history); the approval request still maps from the interruptEvent. ARE.lastMessage is the user message, not the assistant toolUse message.",
+  "options": null
+}

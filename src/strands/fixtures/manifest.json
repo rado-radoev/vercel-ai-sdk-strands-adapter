@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "fixtures": [
+    {
+      "id": "F01",
+      "name": "plain-text",
+      "legs": {
+        "events": "F01-plain-text.events.json",
+        "canonical": "F01-plain-text.canonical.json",
+        "meta": "F01-plain-text.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F02",
+      "name": "reasoning-then-text",
+      "legs": {
+        "events": "F02-reasoning-then-text.events.json",
+        "canonical": "F02-reasoning-then-text.canonical.json",
+        "meta": "F02-reasoning-then-text.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F03",
+      "name": "reasoning-signature-only",
+      "legs": {
+        "events": "F03-reasoning-signature-only.events.json",
+        "canonical": "F03-reasoning-signature-only.canonical.json",
+        "meta": "F03-reasoning-signature-only.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F04",
+      "name": "single-tool-fragmented-json",
+      "legs": {
+        "events": "F04-single-tool-fragmented-json.events.json",
+        "canonical": "F04-single-tool-fragmented-json.canonical.json",
+        "meta": "F04-single-tool-fragmented-json.meta.json"
+      },
+      "variants": [
+        {
+          "id": "F04-tolerant",
+          "programmatic": {
+            "file": "src/ai-sdk/oracle.test.ts",
+            "test": "F04 tolerant-inbound variant reaches the identical chunks and message"
+          }
+        }
+      ],
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F05",
+      "name": "parallel-tools",
+      "legs": {
+        "events": "F05-parallel-tools.events.json",
+        "canonical": "F05-parallel-tools.canonical.json",
+        "meta": "F05-parallel-tools.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F06",
+      "name": "tool-error-result",
+      "legs": {
+        "events": "F06-tool-error-result.events.json",
+        "canonical": "F06-tool-error-result.canonical.json",
+        "meta": "F06-tool-error-result.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F07",
+      "name": "multi-step-tool-loop",
+      "legs": {
+        "events": "F07-multi-step-tool-loop.events.json",
+        "canonical": "F07-multi-step-tool-loop.canonical.json",
+        "meta": "F07-multi-step-tool-loop.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F08",
+      "name": "tool-progress",
+      "legs": {
+        "events": "F08-tool-progress.events.json",
+        "canonical": "F08-tool-progress.canonical.json",
+        "meta": "F08-tool-progress.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F08b",
+      "name": "tool-progress-unattributed",
+      "legs": {
+        "events": "F08b-tool-progress-unattributed.events.json",
+        "canonical": "F08b-tool-progress-unattributed.canonical.json",
+        "meta": "F08b-tool-progress-unattributed.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F09",
+      "name": "citations-web",
+      "legs": {
+        "events": "F09-citations-web.events.json",
+        "canonical": "F09-citations-web.canonical.json",
+        "meta": "F09-citations-web.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F10",
+      "name": "citations-document",
+      "legs": {
+        "events": "F10-citations-document.events.json",
+        "canonical": "F10-citations-document.canonical.json",
+        "meta": "F10-citations-document.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F10b",
+      "name": "citations-document-unresolved",
+      "legs": {
+        "events": "F10b-citations-document-unresolved.events.json",
+        "canonical": "F10b-citations-document-unresolved.canonical.json",
+        "meta": "F10b-citations-document-unresolved.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F11",
+      "name": "data-passthrough",
+      "programmatic": {
+        "file": "src/ai-sdk/chunks.test.ts",
+        "test": "TC-T15 data names validate, sanitize, and flag reserved names"
+      },
+      "oracle": {
+        "programmatic": {
+          "file": "src/ai-sdk/chunks.test.ts",
+          "test": "TC-T15 data names validate, sanitize, and flag reserved names"
+        }
+      }
+    },
+    {
+      "id": "F12",
+      "name": "mid-stream-model-error",
+      "legs": {
+        "events": "F12-mid-stream-model-error.events.json",
+        "canonical": "F12-mid-stream-model-error.canonical.json",
+        "meta": "F12-mid-stream-model-error.meta.json"
+      },
+      "variants": [
+        {
+          "id": "F12-tool",
+          "programmatic": {
+            "file": "src/ai-sdk/oracle.test.ts",
+            "test": "F12 error during tool execution emits finish-step(error) before the error"
+          }
+        }
+      ],
+      "oracle": {
+        "expectError": true
+      }
+    },
+    {
+      "id": "F13",
+      "name": "max-tokens-partial",
+      "legs": {
+        "events": "F13-max-tokens-partial.events.json",
+        "canonical": "F13-max-tokens-partial.canonical.json",
+        "meta": "F13-max-tokens-partial.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F13b",
+      "name": "max-tokens-suffix",
+      "legs": {
+        "events": "F13b-max-tokens-suffix.events.json",
+        "canonical": "F13b-max-tokens-suffix.canonical.json",
+        "meta": "F13b-max-tokens-suffix.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F14",
+      "name": "cancellation",
+      "legs": {
+        "events": "F14-cancellation.events.json",
+        "canonical": "F14-cancellation.canonical.json",
+        "meta": "F14-cancellation.meta.json"
+      },
+      "variants": [
+        {
+          "id": "F14-tool",
+          "programmatic": {
+            "file": "src/ai-sdk/oracle.test.ts",
+            "test": "F14 abort during tool execution emits no finish-step"
+          }
+        }
+      ],
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F15",
+      "name": "interrupt-tool-approval",
+      "legs": {
+        "events": "F15-interrupt-tool-approval.events.json",
+        "canonical": "F15-interrupt-tool-approval.canonical.json",
+        "meta": "F15-interrupt-tool-approval.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F15c",
+      "name": "interrupt-hook-approval",
+      "legs": {
+        "events": "F15c-interrupt-hook-approval.events.json",
+        "canonical": "F15c-interrupt-hook-approval.canonical.json",
+        "meta": "F15c-interrupt-hook-approval.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F15b",
+      "name": "interrupt-no-input",
+      "legs": {
+        "events": "F15b-interrupt-no-input.events.json",
+        "canonical": "F15b-interrupt-no-input.canonical.json",
+        "meta": "F15b-interrupt-no-input.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F16",
+      "name": "structured-output",
+      "legs": {
+        "events": "F16-structured-output.events.json",
+        "canonical": "F16-structured-output.canonical.json",
+        "meta": "F16-structured-output.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F17",
+      "name": "unknown-future-event",
+      "legs": {
+        "events": "F17-unknown-future-event.events.json",
+        "canonical": "F17-unknown-future-event.canonical.json",
+        "meta": "F17-unknown-future-event.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F18",
+      "name": "duplicate-suppression",
+      "legs": {
+        "events": "F18-duplicate-suppression.events.json",
+        "canonical": "F18-duplicate-suppression.canonical.json",
+        "meta": "F18-duplicate-suppression.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F18b",
+      "name": "assembled-mismatch",
+      "legs": {
+        "events": "F18b-assembled-mismatch.events.json",
+        "canonical": "F18b-assembled-mismatch.canonical.json",
+        "meta": "F18b-assembled-mismatch.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F18c",
+      "name": "block-only-text",
+      "legs": {
+        "events": "F18c-block-only-text.events.json",
+        "canonical": "F18c-block-only-text.canonical.json",
+        "meta": "F18c-block-only-text.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F19",
+      "name": "tool-input-authoritative",
+      "legs": {
+        "events": "F19-tool-input-authoritative.events.json",
+        "canonical": "F19-tool-input-authoritative.canonical.json",
+        "meta": "F19-tool-input-authoritative.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F20",
+      "name": "retry-restream",
+      "legs": {
+        "events": "F20-retry-restream.events.json",
+        "canonical": "F20-retry-restream.canonical.json",
+        "meta": "F20-retry-restream.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F21",
+      "name": "redaction",
+      "legs": {
+        "events": "F21-redaction.events.json",
+        "canonical": "F21-redaction.canonical.json",
+        "meta": "F21-redaction.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F21b",
+      "name": "input-redaction",
+      "legs": {
+        "events": "F21b-input-redaction.events.json",
+        "canonical": "F21b-input-redaction.canonical.json",
+        "meta": "F21b-input-redaction.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F22",
+      "name": "empty-and-whitespace",
+      "legs": {
+        "events": "F22-empty-and-whitespace.events.json",
+        "canonical": "F22-empty-and-whitespace.canonical.json",
+        "meta": "F22-empty-and-whitespace.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F23",
+      "name": "usage-absent",
+      "legs": {
+        "events": "F23-usage-absent.events.json",
+        "canonical": "F23-usage-absent.canonical.json",
+        "meta": "F23-usage-absent.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F28",
+      "name": "content-block-index-present",
+      "legs": {
+        "events": "F28-content-block-index-present.events.json",
+        "canonical": "F28-content-block-index-present.canonical.json",
+        "meta": "F28-content-block-index-present.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F29",
+      "name": "multi-turn-history",
+      "programmatic": {
+        "file": "src/strands/f29-multi-turn.test.ts",
+        "test": "run 2 history carries run 1's tool pair exactly once; fresh id; no leaked state"
+      },
+      "oracle": {
+        "programmatic": {
+          "file": "src/strands/f29-multi-turn.test.ts",
+          "test": "run 2 history carries run 1's tool pair exactly once; fresh id; no leaked state"
+        }
+      }
+    },
+    {
+      "id": "F30",
+      "name": "lifecycle-only",
+      "legs": {
+        "events": "F30-lifecycle-only.events.json",
+        "canonical": "F30-lifecycle-only.canonical.json",
+        "meta": "F30-lifecycle-only.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F35",
+      "name": "checkpoint-pause",
+      "legs": {
+        "events": "F35-checkpoint-pause.events.json",
+        "canonical": "F35-checkpoint-pause.canonical.json",
+        "meta": "F35-checkpoint-pause.meta.json"
+      },
+      "variants": [
+        {
+          "id": "F35-malformed",
+          "programmatic": {
+            "file": "src/strands/events.test.ts",
+            "test": "malformed checkpoint payload warns unknown-event and still finishes interrupted"
+          }
+        }
+      ],
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "F36",
+      "name": "s3-media-locations",
+      "legs": {
+        "events": "F36-s3-media-locations.events.json",
+        "canonical": "F36-s3-media-locations.canonical.json",
+        "meta": "F36-s3-media-locations.meta.json"
+      },
+      "variants": [
+        {
+          "id": "F36-round-trip",
+          "programmatic": {
+            "file": "src/strands/messages.test.ts",
+            "test": "round-trips Strands S3 tool result \u2192 canonical \u2192 UI descriptor \u2192 canonical \u2192 Strands"
+          }
+        }
+      ],
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "TC-S07b",
+      "name": "content-free-retry",
+      "legs": {
+        "events": "TC-S07b-content-free-retry.events.json",
+        "canonical": "TC-S07b-content-free-retry.canonical.json",
+        "meta": "TC-S07b-content-free-retry.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "TC-T07b",
+      "name": "unparseable-fragments",
+      "legs": {
+        "events": "TC-T07b-unparseable-fragments.events.json",
+        "canonical": "TC-T07b-unparseable-fragments.canonical.json",
+        "meta": "TC-T07b-unparseable-fragments.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    },
+    {
+      "id": "TC-T07c",
+      "name": "fragment-cap",
+      "legs": {
+        "events": "TC-T07c-fragment-cap.events.json",
+        "canonical": "TC-T07c-fragment-cap.canonical.json",
+        "meta": "TC-T07c-fragment-cap.meta.json"
+      },
+      "oracle": {
+        "expectError": false
+      }
+    }
+  ]
+}

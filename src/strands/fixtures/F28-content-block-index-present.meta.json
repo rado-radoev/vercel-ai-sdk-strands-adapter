@@ -1,0 +1,9 @@
+{
+  "provenance": "hand-authored: contentBlockIndex is always undefined in SDK 1.29.0 (R2 \u00a73.2), so the field-present input cannot be recorded; canonical recorded from the dialect and hand-checked against TEST-PLAN expectations",
+  "recorded": false,
+  "sdkVersion": null,
+  "expectedWarnings": [],
+  "recordedWarnings": [],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "options": null
+}

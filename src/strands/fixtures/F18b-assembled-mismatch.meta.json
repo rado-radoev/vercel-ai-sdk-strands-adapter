@@ -1,0 +1,9 @@
+{
+  "provenance": "hand-authored adversarial: assembled CBE text differs from concatenated deltas \u2014 impossible through the SDK stream assembler, which derives CBE from the deltas; canonical recorded from the dialect and hand-checked against TEST-PLAN expectations",
+  "recorded": false,
+  "sdkVersion": null,
+  "expectedWarnings": ["assembled-text-mismatch"],
+  "recordedWarnings": ["assembled-text-mismatch"],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "options": null
+}

@@ -1,0 +1,100 @@
+[
+  { "type": "beforeModelCallEvent" },
+  {
+    "event": { "role": "assistant", "type": "modelMessageStartEvent" },
+    "type": "modelStreamUpdateEvent"
+  },
+  {
+    "event": {
+      "start": { "name": "render", "toolUseId": "tooluse_1", "type": "toolUseStart" },
+      "type": "modelContentBlockStartEvent"
+    },
+    "type": "modelStreamUpdateEvent"
+  },
+  {
+    "event": {
+      "delta": { "input": "{}", "type": "toolUseInputDelta" },
+      "type": "modelContentBlockDeltaEvent"
+    },
+    "type": "modelStreamUpdateEvent"
+  },
+  { "event": { "type": "modelContentBlockStopEvent" }, "type": "modelStreamUpdateEvent" },
+  {
+    "contentBlock": { "toolUse": { "input": {}, "name": "render", "toolUseId": "tooluse_1" } },
+    "type": "contentBlockEvent"
+  },
+  {
+    "event": { "stopReason": "toolUse", "type": "modelMessageStopEvent" },
+    "type": "modelStreamUpdateEvent"
+  },
+  {
+    "message": {
+      "content": [{ "toolUse": { "input": {}, "name": "render", "toolUseId": "tooluse_1" } }],
+      "role": "assistant"
+    },
+    "type": "modelMessageEvent"
+  },
+  { "type": "afterModelCallEvent" },
+  {
+    "result": {
+      "content": [
+        {
+          "document": {
+            "format": "docx",
+            "name": "report.docx",
+            "source": {
+              "location": { "bucket": "docs", "key": "report.docx", "region": "eu-west-1" }
+            }
+          }
+        },
+        {
+          "document": {
+            "format": "csv",
+            "name": "data.csv",
+            "source": { "location": { "bucket": "docs", "key": "data.csv" } }
+          }
+        }
+      ],
+      "status": "success",
+      "toolUseId": "tooluse_1"
+    },
+    "type": "toolResultEvent"
+  },
+  { "type": "beforeModelCallEvent" },
+  {
+    "event": { "role": "assistant", "type": "modelMessageStartEvent" },
+    "type": "modelStreamUpdateEvent"
+  },
+  {
+    "contentBlock": {
+      "image": {
+        "format": "png",
+        "source": { "location": { "bucket": "imgs", "key": "chart.png" } }
+      }
+    },
+    "type": "contentBlockEvent"
+  },
+  {
+    "event": { "stopReason": "endTurn", "type": "modelMessageStopEvent" },
+    "type": "modelStreamUpdateEvent"
+  },
+  {
+    "message": {
+      "content": [
+        {
+          "image": {
+            "format": "png",
+            "source": { "location": { "bucket": "imgs", "key": "chart.png" } }
+          }
+        }
+      ],
+      "role": "assistant"
+    },
+    "type": "modelMessageEvent"
+  },
+  { "type": "afterModelCallEvent" },
+  {
+    "result": { "lastMessage": { "content": [], "role": "assistant" }, "stopReason": "endTurn" },
+    "type": "agentResultEvent"
+  }
+]

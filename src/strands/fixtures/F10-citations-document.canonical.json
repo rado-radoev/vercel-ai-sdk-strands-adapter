@@ -1,0 +1,72 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "messageId": "msg-1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "source",
+    "sourceId": "citation-0-10",
+    "source": {
+      "kind": "document",
+      "title": "Report",
+      "mediaType": "application/pdf",
+      "filename": "report.pdf"
+    },
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-0",
+    "delta": "Revenue grew.",
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-0",
+    "citations": [
+      {
+        "sourceId": "citation-0-10",
+        "title": "Report",
+        "location": {
+          "kind": "document",
+          "documentIndex": 0,
+          "start": 10,
+          "end": 40
+        },
+        "citedText": ["Revenue grew."]
+      }
+    ],
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-1",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 6
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 7
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "type": "beforeInvocationEvent"
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "text": "Write a long answer"
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeModelCallEvent",
+    "projectedInputTokens": 5
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStartEvent",
+      "role": "assistant"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "textDelta",
+        "text": "Partial ans"
+      }
+    }
+  },
+  {
+    "type": "afterModelCallEvent",
+    "attemptCount": 1,
+    "error": {
+      "message": "max tokens reached"
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "text": "Partial ans"
+        }
+      ]
+    }
+  },
+  {
+    "type": "afterInvocationEvent"
+  },
+  {
+    "__throw": {
+      "name": "MaxTokensError",
+      "message": "max tokens reached",
+      "partialMessage": {
+        "role": "assistant",
+        "content": [
+          {
+            "text": "Partial ans"
+          }
+        ]
+      }
+    }
+  }
+]

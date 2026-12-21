@@ -1,0 +1,34 @@
+[
+  { "type": "beforeModelCallEvent" },
+  {
+    "event": { "role": "assistant", "type": "modelMessageStartEvent" },
+    "type": "modelStreamUpdateEvent"
+  },
+  { "event": { "type": "modelContentBlockStartEvent" }, "type": "modelStreamUpdateEvent" },
+  {
+    "event": {
+      "delta": { "text": "Working on it", "type": "textDelta" },
+      "type": "modelContentBlockDeltaEvent"
+    },
+    "type": "modelStreamUpdateEvent"
+  },
+  { "event": { "type": "modelContentBlockStopEvent" }, "type": "modelStreamUpdateEvent" },
+  { "contentBlock": { "text": "Working on it" }, "type": "contentBlockEvent" },
+  {
+    "event": { "stopReason": "checkpoint", "type": "modelMessageStopEvent" },
+    "type": "modelStreamUpdateEvent"
+  },
+  {
+    "message": { "content": [{ "text": "Working on it" }], "role": "assistant" },
+    "type": "modelMessageEvent"
+  },
+  { "type": "afterModelCallEvent" },
+  {
+    "result": {
+      "checkpoint": { "cycleIndex": 1, "position": "afterModel" },
+      "lastMessage": { "content": [{ "text": "Working on it" }], "role": "assistant" },
+      "stopReason": "checkpoint"
+    },
+    "type": "agentResultEvent"
+  }
+]

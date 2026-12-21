@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "composite": false,
+    "declaration": false,
+    "declarationMap": false,
+    "isolatedDeclarations": false,
+    "noEmit": true,
+    "skipLibCheck": false,
+    "sourceMap": false
+  },
+  "exclude": [
+    "src/**/*.test.ts",
+    "src/**/*.test-d.ts",
+    "src/test-utils/**",
+    "dist",
+    "node_modules"
+  ],
+  "extends": "./tsconfig.build.json",
+  "include": ["src/**/*.ts"]
+}

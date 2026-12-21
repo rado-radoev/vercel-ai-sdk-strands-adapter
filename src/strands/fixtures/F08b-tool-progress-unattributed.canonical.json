@@ -1,0 +1,146 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "messageId": "msg-1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "tool-input-start",
+    "toolCallId": "tooluse_1",
+    "toolName": "weather",
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "tool-input-delta",
+    "toolCallId": "tooluse_1",
+    "inputTextDelta": "{\"city\":\"SF\"}",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "tool-input-available",
+    "toolCallId": "tooluse_1",
+    "toolName": "weather",
+    "input": {
+      "city": "SF"
+    },
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "tool-input-start",
+    "toolCallId": "tooluse_2",
+    "toolName": "time",
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "tool-input-delta",
+    "toolCallId": "tooluse_2",
+    "inputTextDelta": "{\"tz\":\"PT\"}",
+    "runId": "run-1",
+    "sequence": 6
+  },
+  {
+    "type": "tool-input-available",
+    "toolCallId": "tooluse_2",
+    "toolName": "time",
+    "input": {
+      "tz": "PT"
+    },
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 7
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-1",
+    "finishReason": "tool-calls",
+    "runId": "run-1",
+    "sequence": 8
+  },
+  {
+    "type": "tool-progress",
+    "data": {
+      "progress": 50
+    },
+    "runId": "run-1",
+    "sequence": 9
+  },
+  {
+    "type": "tool-output-available",
+    "toolCallId": "tooluse_1",
+    "content": [
+      {
+        "type": "text",
+        "text": "sunny"
+      }
+    ],
+    "toolName": "weather",
+    "runId": "run-1",
+    "sequence": 10
+  },
+  {
+    "type": "tool-output-available",
+    "toolCallId": "tooluse_2",
+    "content": [
+      {
+        "type": "text",
+        "text": "noon"
+      }
+    ],
+    "toolName": "time",
+    "runId": "run-1",
+    "sequence": 11
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-2",
+    "runId": "run-1",
+    "sequence": 12
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 13
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-0",
+    "delta": "Sunny at noon.",
+    "runId": "run-1",
+    "sequence": 14
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-0",
+    "runId": "run-1",
+    "sequence": 15
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-2",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 16
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 17
+  }
+]

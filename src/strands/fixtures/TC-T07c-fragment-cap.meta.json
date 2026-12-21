@@ -1,0 +1,11 @@
+{
+  "provenance": "hand-authored adversarial: fragment-cap breach is an adapter-side limit case; input is sized against the cap option, not an SDK behavior; canonical recorded from the dialect and hand-checked against TEST-PLAN expectations",
+  "recorded": false,
+  "sdkVersion": null,
+  "expectedWarnings": ["tool-input-truncated"],
+  "recordedWarnings": ["tool-input-truncated"],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "options": {
+    "maxToolInputBytes": 8
+  }
+}

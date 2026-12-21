@@ -1,0 +1,73 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "messageId": "msg-1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-1",
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-1",
+    "delta": "   ",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-1",
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "text-start",
+    "blockId": "text-2",
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-2",
+    "delta": "a",
+    "runId": "run-1",
+    "sequence": 6
+  },
+  {
+    "type": "text-delta",
+    "blockId": "text-2",
+    "delta": "b",
+    "runId": "run-1",
+    "sequence": 7
+  },
+  {
+    "type": "text-end",
+    "blockId": "text-2",
+    "runId": "run-1",
+    "sequence": 8
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-1",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 9
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "stop",
+    "runId": "run-1",
+    "sequence": 10
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "provenance": "hand-authored adversarial: block-only text with no preceding deltas \u2014 the SDK assembler derives CBE text from deltas, so text without deltas cannot occur; canonical recorded from the dialect and hand-checked against TEST-PLAN expectations",
+  "recorded": false,
+  "sdkVersion": null,
+  "expectedWarnings": [],
+  "recordedWarnings": [],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "options": null
+}

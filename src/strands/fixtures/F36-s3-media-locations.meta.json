@@ -1,0 +1,9 @@
+{
+  "provenance": "hand-authored: S3 media blocks require a custom Tool returning DocumentBlock/ImageBlock with S3 sources; FunctionTool JSON wrapping cannot produce them and the fixture is outside the QA2-D42 core re-record set; canonical recorded from the dialect and hand-checked against TEST-PLAN expectations",
+  "recorded": false,
+  "sdkVersion": null,
+  "expectedWarnings": [],
+  "recordedWarnings": [],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "options": null
+}

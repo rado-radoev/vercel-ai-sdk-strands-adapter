@@ -1,0 +1,65 @@
+[
+  {
+    "type": "run-started",
+    "protocolVersion": "1",
+    "messageId": "msg-1",
+    "runId": "run-1",
+    "sequence": 0
+  },
+  {
+    "type": "step-started",
+    "stepId": "step-1",
+    "runId": "run-1",
+    "sequence": 1
+  },
+  {
+    "type": "tool-input-start",
+    "toolCallId": "tooluse_1",
+    "toolName": "calculator",
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 2
+  },
+  {
+    "type": "tool-input-delta",
+    "toolCallId": "tooluse_1",
+    "inputTextDelta": "{\"a\":5,\"b\":3}",
+    "runId": "run-1",
+    "sequence": 3
+  },
+  {
+    "type": "tool-input-available",
+    "toolCallId": "tooluse_1",
+    "toolName": "calculator",
+    "input": {
+      "a": 5,
+      "b": 3
+    },
+    "providerExecuted": true,
+    "runId": "run-1",
+    "sequence": 4
+  },
+  {
+    "type": "step-finished",
+    "stepId": "step-1",
+    "finishReason": "tool-calls",
+    "runId": "run-1",
+    "sequence": 5
+  },
+  {
+    "type": "tool-approval-requested",
+    "approvalId": "tool:tooluse_1:approval",
+    "toolCallId": "tooluse_1",
+    "interruptId": "tool:tooluse_1:approval",
+    "name": "approval",
+    "reason": "needs approval",
+    "runId": "run-1",
+    "sequence": 6
+  },
+  {
+    "type": "run-finished",
+    "finishReason": "interrupted",
+    "runId": "run-1",
+    "sequence": 7
+  }
+]

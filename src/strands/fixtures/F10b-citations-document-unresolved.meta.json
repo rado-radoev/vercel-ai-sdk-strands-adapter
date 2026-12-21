@@ -1,0 +1,9 @@
+{
+  "provenance": "recorded from a real @strands-agents/sdk@1.29.0 Agent run with a scripted fake Model (src/test-utils/record-scenarios.ts); events serialized via SDK toJSON wire shapes with trackingId stripped; canonical recorded from the dialect and hand-checked against TEST-PLAN §2.2",
+  "recorded": true,
+  "sdkVersion": "1.29.0",
+  "expectedWarnings": ["citation-document-unresolved"],
+  "recordedWarnings": ["citation-document-unresolved"],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN §2.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "options": null
+}

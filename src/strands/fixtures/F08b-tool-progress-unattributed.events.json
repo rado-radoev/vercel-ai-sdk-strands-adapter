@@ -1,0 +1,482 @@
+[
+  {
+    "type": "beforeInvocationEvent"
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "text": "Weather and time?"
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeModelCallEvent",
+    "projectedInputTokens": 134
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStartEvent",
+      "role": "assistant"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent",
+      "start": {
+        "type": "toolUseStart",
+        "name": "weather",
+        "toolUseId": "tooluse_1"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "toolUseInputDelta",
+        "input": "{\"city\":\"SF\"}"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStopEvent"
+    }
+  },
+  {
+    "type": "contentBlockEvent",
+    "contentBlock": {
+      "toolUse": {
+        "name": "weather",
+        "toolUseId": "tooluse_1",
+        "input": {
+          "city": "SF"
+        }
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent",
+      "start": {
+        "type": "toolUseStart",
+        "name": "time",
+        "toolUseId": "tooluse_2"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "toolUseInputDelta",
+        "input": "{\"tz\":\"PT\"}"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStopEvent"
+    }
+  },
+  {
+    "type": "contentBlockEvent",
+    "contentBlock": {
+      "toolUse": {
+        "name": "time",
+        "toolUseId": "tooluse_2",
+        "input": {
+          "tz": "PT"
+        }
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStopEvent",
+      "stopReason": "toolUse"
+    }
+  },
+  {
+    "type": "modelMessageEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "toolUse": {
+            "name": "weather",
+            "toolUseId": "tooluse_1",
+            "input": {
+              "city": "SF"
+            }
+          }
+        },
+        {
+          "toolUse": {
+            "name": "time",
+            "toolUseId": "tooluse_2",
+            "input": {
+              "tz": "PT"
+            }
+          }
+        }
+      ]
+    },
+    "stopReason": "toolUse"
+  },
+  {
+    "type": "afterModelCallEvent",
+    "attemptCount": 1,
+    "stopData": {
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "toolUse": {
+              "name": "weather",
+              "toolUseId": "tooluse_1",
+              "input": {
+                "city": "SF"
+              }
+            }
+          },
+          {
+            "toolUse": {
+              "name": "time",
+              "toolUseId": "tooluse_2",
+              "input": {
+                "tz": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "stopReason": "toolUse"
+    }
+  },
+  {
+    "type": "beforeToolsEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "toolUse": {
+            "name": "weather",
+            "toolUseId": "tooluse_1",
+            "input": {
+              "city": "SF"
+            }
+          }
+        },
+        {
+          "toolUse": {
+            "name": "time",
+            "toolUseId": "tooluse_2",
+            "input": {
+              "tz": "PT"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeToolCallEvent",
+    "toolUse": {
+      "name": "weather",
+      "toolUseId": "tooluse_1",
+      "input": {
+        "city": "SF"
+      }
+    }
+  },
+  {
+    "type": "beforeToolCallEvent",
+    "toolUse": {
+      "name": "time",
+      "toolUseId": "tooluse_2",
+      "input": {
+        "tz": "PT"
+      }
+    }
+  },
+  {
+    "type": "toolStreamUpdateEvent",
+    "event": {
+      "type": "toolStreamEvent",
+      "data": {
+        "progress": 50
+      }
+    }
+  },
+  {
+    "type": "afterToolCallEvent",
+    "toolUse": {
+      "name": "weather",
+      "toolUseId": "tooluse_1",
+      "input": {
+        "city": "SF"
+      }
+    },
+    "result": {
+      "toolResult": {
+        "toolUseId": "tooluse_1",
+        "status": "success",
+        "content": [
+          {
+            "text": "sunny"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "toolResultEvent",
+    "result": {
+      "toolResult": {
+        "toolUseId": "tooluse_1",
+        "status": "success",
+        "content": [
+          {
+            "text": "sunny"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "afterToolCallEvent",
+    "toolUse": {
+      "name": "time",
+      "toolUseId": "tooluse_2",
+      "input": {
+        "tz": "PT"
+      }
+    },
+    "result": {
+      "toolResult": {
+        "toolUseId": "tooluse_2",
+        "status": "success",
+        "content": [
+          {
+            "text": "noon"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "toolResultEvent",
+    "result": {
+      "toolResult": {
+        "toolUseId": "tooluse_2",
+        "status": "success",
+        "content": [
+          {
+            "text": "noon"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "afterToolsEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "toolResult": {
+            "toolUseId": "tooluse_1",
+            "status": "success",
+            "content": [
+              {
+                "text": "sunny"
+              }
+            ]
+          }
+        },
+        {
+          "toolResult": {
+            "toolUseId": "tooluse_2",
+            "status": "success",
+            "content": [
+              {
+                "text": "noon"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "toolUse": {
+            "name": "weather",
+            "toolUseId": "tooluse_1",
+            "input": {
+              "city": "SF"
+            }
+          }
+        },
+        {
+          "toolUse": {
+            "name": "time",
+            "toolUseId": "tooluse_2",
+            "input": {
+              "tz": "PT"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "toolResult": {
+            "toolUseId": "tooluse_1",
+            "status": "success",
+            "content": [
+              {
+                "text": "sunny"
+              }
+            ]
+          }
+        },
+        {
+          "toolResult": {
+            "toolUseId": "tooluse_2",
+            "status": "success",
+            "content": [
+              {
+                "text": "noon"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeModelCallEvent",
+    "projectedInputTokens": 153
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStartEvent",
+      "role": "assistant"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "textDelta",
+        "text": "Sunny at noon."
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStopEvent"
+    }
+  },
+  {
+    "type": "contentBlockEvent",
+    "contentBlock": {
+      "text": "Sunny at noon."
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStopEvent",
+      "stopReason": "endTurn"
+    }
+  },
+  {
+    "type": "modelMessageEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "text": "Sunny at noon."
+        }
+      ]
+    },
+    "stopReason": "endTurn"
+  },
+  {
+    "type": "afterModelCallEvent",
+    "attemptCount": 1,
+    "stopData": {
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "text": "Sunny at noon."
+          }
+        ]
+      },
+      "stopReason": "endTurn"
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "text": "Sunny at noon."
+        }
+      ]
+    }
+  },
+  {
+    "type": "afterInvocationEvent"
+  },
+  {
+    "type": "agentResultEvent",
+    "result": {
+      "type": "agentResult",
+      "stopReason": "endTurn",
+      "lastMessage": {
+        "role": "assistant",
+        "content": [
+          {
+            "text": "Sunny at noon."
+          }
+        ]
+      }
+    }
+  }
+]

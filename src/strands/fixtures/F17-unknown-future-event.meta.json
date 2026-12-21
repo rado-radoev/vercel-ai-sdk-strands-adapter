@@ -1,0 +1,9 @@
+{
+  "provenance": "hand-authored adversarial: invented future event type and unknown content block \u2014 a real SDK never emits these; canonical recorded from the dialect and hand-checked against TEST-PLAN expectations",
+  "recorded": false,
+  "sdkVersion": null,
+  "expectedWarnings": ["unknown-event", "unknown-event"],
+  "recordedWarnings": ["unknown-event", "unknown-event"],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "options": null
+}

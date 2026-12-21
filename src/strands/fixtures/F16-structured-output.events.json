@@ -1,0 +1,277 @@
+[
+  {
+    "type": "beforeInvocationEvent"
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "text": "Weather in San Diego?"
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeModelCallEvent",
+    "projectedInputTokens": 164
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStartEvent",
+      "role": "assistant"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent",
+      "start": {
+        "type": "toolUseStart",
+        "name": "strands_structured_output",
+        "toolUseId": "tooluse_1"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "toolUseInputDelta",
+        "input": "{\"city\":\"San Diego\",\"temp\":72}"
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStopEvent"
+    }
+  },
+  {
+    "type": "contentBlockEvent",
+    "contentBlock": {
+      "toolUse": {
+        "name": "strands_structured_output",
+        "toolUseId": "tooluse_1",
+        "input": {
+          "city": "San Diego",
+          "temp": 72
+        }
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStopEvent",
+      "stopReason": "toolUse"
+    }
+  },
+  {
+    "type": "modelMessageEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "toolUse": {
+            "name": "strands_structured_output",
+            "toolUseId": "tooluse_1",
+            "input": {
+              "city": "San Diego",
+              "temp": 72
+            }
+          }
+        }
+      ]
+    },
+    "stopReason": "toolUse"
+  },
+  {
+    "type": "afterModelCallEvent",
+    "attemptCount": 1,
+    "stopData": {
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "toolUse": {
+              "name": "strands_structured_output",
+              "toolUseId": "tooluse_1",
+              "input": {
+                "city": "San Diego",
+                "temp": 72
+              }
+            }
+          }
+        ]
+      },
+      "stopReason": "toolUse"
+    }
+  },
+  {
+    "type": "beforeToolsEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "toolUse": {
+            "name": "strands_structured_output",
+            "toolUseId": "tooluse_1",
+            "input": {
+              "city": "San Diego",
+              "temp": 72
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeToolCallEvent",
+    "toolUse": {
+      "name": "strands_structured_output",
+      "toolUseId": "tooluse_1",
+      "input": {
+        "city": "San Diego",
+        "temp": 72
+      }
+    }
+  },
+  {
+    "type": "afterToolCallEvent",
+    "toolUse": {
+      "name": "strands_structured_output",
+      "toolUseId": "tooluse_1",
+      "input": {
+        "city": "San Diego",
+        "temp": 72
+      }
+    },
+    "result": {
+      "toolResult": {
+        "toolUseId": "tooluse_1",
+        "status": "success",
+        "content": [
+          {
+            "json": {
+              "city": "San Diego",
+              "temp": 72
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "toolResultEvent",
+    "result": {
+      "toolResult": {
+        "toolUseId": "tooluse_1",
+        "status": "success",
+        "content": [
+          {
+            "json": {
+              "city": "San Diego",
+              "temp": 72
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "afterToolsEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "toolResult": {
+            "toolUseId": "tooluse_1",
+            "status": "success",
+            "content": [
+              {
+                "json": {
+                  "city": "San Diego",
+                  "temp": 72
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "toolUse": {
+            "name": "strands_structured_output",
+            "toolUseId": "tooluse_1",
+            "input": {
+              "city": "San Diego",
+              "temp": 72
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "toolResult": {
+            "toolUseId": "tooluse_1",
+            "status": "success",
+            "content": [
+              {
+                "json": {
+                  "city": "San Diego",
+                  "temp": 72
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "afterInvocationEvent"
+  },
+  {
+    "type": "agentResultEvent",
+    "result": {
+      "type": "agentResult",
+      "stopReason": "toolUse",
+      "lastMessage": {
+        "role": "assistant",
+        "content": [
+          {
+            "toolUse": {
+              "name": "strands_structured_output",
+              "toolUseId": "tooluse_1",
+              "input": {
+                "city": "San Diego",
+                "temp": 72
+              }
+            }
+          }
+        ]
+      },
+      "structuredOutput": {
+        "city": "San Diego",
+        "temp": 72
+      }
+    }
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "type": "beforeInvocationEvent"
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "text": "Summarize the report"
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeModelCallEvent",
+    "projectedInputTokens": 5
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStartEvent",
+      "role": "assistant"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "citationsDelta",
+        "citations": [
+          {
+            "location": {
+              "type": "documentChar",
+              "documentIndex": 0,
+              "start": 10,
+              "end": 40
+            },
+            "source": "Report",
+            "sourceContent": [
+              {
+                "text": "Revenue grew."
+              }
+            ],
+            "title": "Report"
+          }
+        ],
+        "content": [
+          {
+            "text": "Revenue grew."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStopEvent"
+    }
+  },
+  {
+    "type": "contentBlockEvent",
+    "contentBlock": {
+      "citations": {
+        "citations": [
+          {
+            "location": {
+              "type": "documentChar",
+              "documentIndex": 0,
+              "start": 10,
+              "end": 40
+            },
+            "source": "Report",
+            "sourceContent": [
+              {
+                "text": "Revenue grew."
+              }
+            ],
+            "title": "Report"
+          }
+        ],
+        "content": [
+          {
+            "text": "Revenue grew."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStopEvent",
+      "stopReason": "endTurn"
+    }
+  },
+  {
+    "type": "modelMessageEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "citations": {
+            "citations": [
+              {
+                "location": {
+                  "type": "documentChar",
+                  "documentIndex": 0,
+                  "start": 10,
+                  "end": 40
+                },
+                "source": "Report",
+                "sourceContent": [
+                  {
+                    "text": "Revenue grew."
+                  }
+                ],
+                "title": "Report"
+              }
+            ],
+            "content": [
+              {
+                "text": "Revenue grew."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "stopReason": "endTurn"
+  },
+  {
+    "type": "afterModelCallEvent",
+    "attemptCount": 1,
+    "stopData": {
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "citations": {
+              "citations": [
+                {
+                  "location": {
+                    "type": "documentChar",
+                    "documentIndex": 0,
+                    "start": 10,
+                    "end": 40
+                  },
+                  "source": "Report",
+                  "sourceContent": [
+                    {
+                      "text": "Revenue grew."
+                    }
+                  ],
+                  "title": "Report"
+                }
+              ],
+              "content": [
+                {
+                  "text": "Revenue grew."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "stopReason": "endTurn"
+    }
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "assistant",
+      "content": [
+        {
+          "citations": {
+            "citations": [
+              {
+                "location": {
+                  "type": "documentChar",
+                  "documentIndex": 0,
+                  "start": 10,
+                  "end": 40
+                },
+                "source": "Report",
+                "sourceContent": [
+                  {
+                    "text": "Revenue grew."
+                  }
+                ],
+                "title": "Report"
+              }
+            ],
+            "content": [
+              {
+                "text": "Revenue grew."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "afterInvocationEvent"
+  },
+  {
+    "type": "agentResultEvent",
+    "result": {
+      "type": "agentResult",
+      "stopReason": "endTurn",
+      "lastMessage": {
+        "role": "assistant",
+        "content": [
+          {
+            "citations": {
+              "citations": [
+                {
+                  "location": {
+                    "type": "documentChar",
+                    "documentIndex": 0,
+                    "start": 10,
+                    "end": 40
+                  },
+                  "source": "Report",
+                  "sourceContent": [
+                    {
+                      "text": "Revenue grew."
+                    }
+                  ],
+                  "title": "Report"
+                }
+              ],
+              "content": [
+                {
+                  "text": "Revenue grew."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "type": "beforeInvocationEvent"
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "text": "Write an answer"
+        }
+      ]
+    }
+  },
+  {
+    "type": "beforeModelCallEvent",
+    "projectedInputTokens": 4
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelMessageStartEvent",
+      "role": "assistant"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockStartEvent"
+    }
+  },
+  {
+    "type": "modelStreamUpdateEvent",
+    "event": {
+      "type": "modelContentBlockDeltaEvent",
+      "delta": {
+        "type": "textDelta",
+        "text": "Partial ans"
+      }
+    }
+  },
+  {
+    "type": "afterModelCallEvent",
+    "attemptCount": 1,
+    "error": {
+      "message": "model exploded"
+    }
+  },
+  {
+    "type": "afterInvocationEvent"
+  },
+  {
+    "__throw": {
+      "name": "ModelError",
+      "message": "model exploded"
+    }
+  }
+]

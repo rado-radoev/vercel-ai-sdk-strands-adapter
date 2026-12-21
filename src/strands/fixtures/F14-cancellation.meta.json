@@ -1,0 +1,10 @@
+{
+  "provenance": "recorded from a real @strands-agents/sdk@1.29.0 Agent run with a scripted fake Model (src/test-utils/record-scenarios.ts); events serialized via SDK toJSON wire shapes with trackingId stripped; canonical recorded from the dialect and hand-checked against TEST-PLAN §2.2",
+  "recorded": true,
+  "sdkVersion": "1.29.0",
+  "expectedWarnings": [],
+  "recordedWarnings": [],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN §2.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "recordingNotes": "Real cancel sequence carries afterModelCallEvent{error:'Agent invocation cancelled'} before ARE(cancelled); the dialect closes the open text block on that path without text-truncated, so the TEST-PLAN F14 warning premise (force-close at ARE) is not reproduced by SDK 1.29.0.",
+  "options": null
+}

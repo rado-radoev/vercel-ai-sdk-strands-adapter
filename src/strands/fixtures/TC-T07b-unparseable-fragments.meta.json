@@ -1,0 +1,9 @@
+{
+  "provenance": "hand-authored adversarial: tool fragments that never parse \u2014 the SDK assembler rejects unparseable tool input at block stop instead of streaming it; canonical recorded from the dialect and hand-checked against TEST-PLAN expectations",
+  "recorded": false,
+  "sdkVersion": null,
+  "expectedWarnings": ["tool-input-unparseable"],
+  "recordedWarnings": ["tool-input-unparseable"],
+  "warningsReviewerNote": "expectedWarnings hand-derived from TEST-PLAN \u00a72.2 and hand-checked against the recorded warnings; equality verified by review, not copied from the recording",
+  "options": null
+}

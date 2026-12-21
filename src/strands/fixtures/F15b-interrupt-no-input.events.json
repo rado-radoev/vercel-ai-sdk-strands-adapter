@@ -1,0 +1,43 @@
+[
+  {
+    "type": "beforeInvocationEvent"
+  },
+  {
+    "type": "messageAddedEvent",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "text": "Think first"
+        }
+      ]
+    }
+  },
+  {
+    "type": "interruptEvent",
+    "interrupt": {
+      "id": "hook:beforeModelCall:approval",
+      "name": "approval",
+      "reason": "confirm?",
+      "source": "hook"
+    }
+  },
+  {
+    "type": "afterInvocationEvent"
+  },
+  {
+    "type": "agentResultEvent",
+    "result": {
+      "type": "agentResult",
+      "stopReason": "interrupt",
+      "lastMessage": {
+        "role": "user",
+        "content": [
+          {
+            "text": "Think first"
+          }
+        ]
+      }
+    }
+  }
+]
