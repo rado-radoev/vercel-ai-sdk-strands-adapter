@@ -1,0 +1,98 @@
+
+> strands-ai-sdk-adapter@0.1.0 test:e2e
+> node e2e/run.mjs
+
+[e2e:pack] building adapter and packing tarball
+
+> strands-ai-sdk-adapter@0.1.0 build
+> tsc -b tsconfig.build.json
+
+[e2e:pack] tarball: strands-ai-sdk-adapter-0.1.0.tgz
+[e2e:app] copying Next.js example and installing tarball
+
+added 190 packages in 22s
+[e2e:mock] starting mock AgentCore on 18080
+mock-agentcore listening at http://127.0.0.1:18080 (POST /invocations, GET /ping)
+[e2e:app] building Next.js example
+
+> nextjs-agentcore-example@0.1.0 build
+> next build
+
+▲ Next.js 16.5.3 (Turbopack)
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter/e2e/.app/package-lock.json
+
+✓ Running next.config.ts took 411ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 13.0s
+  Running TypeScript ...
+  Finished TypeScript in 5.4s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/3) ...
+✓ Generating static pages using 3 workers (3/3) in 239ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/agent
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+[e2e:app] starting Next on 13000
+▲ Next.js 16.5.3
+- Local:         http://localhost:13000
+- Network:       http://198.19.0.2:13000
+✓ Ready in 238ms
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter/package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter/e2e/.app/package-lock.json
+
+✓ Running next.config.ts took 47ms
+[e2e:playwright] running E1-E12
+npm warn exec The following package was not found and will be installed: playwright@1.66.1
+Error: Cannot find package '@playwright/test' imported from /home/hatch/workspace/strands-ai-sdk-adapter/e2e/playwright.config.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:331:9)
+    at packageResolve (node:internal/modules/esm/resolve:784:25)
+    at moduleResolve (node:internal/modules/esm/resolve:873:18)
+    at defaultResolve (node:internal/modules/esm/resolve:1006:11)
+    at ModuleLoader.#cachedDefaultResolve (node:internal/modules/esm/loader:705:20)
+    at ModuleLoader.#resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:906:19)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:751:16)
+    at ModuleLoader.#resolve (node:internal/modules/esm/loader:687:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:381:17)
+    at new ModuleJob (node:internal/modules/esm/module_job:360:26)
+    at ModuleLoader.#getOrCreateModuleJobAfterResolve (node:internal/modules/esm/loader:576:11)
+    at afterResolve (node:internal/modules/esm/loader:611:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:617:12)
+    at node:internal/modules/esm/loader:636:32
+    at TracingChannel.tracePromise (node:diagnostics_channel:370:14)
+    at ModuleLoader.import (node:internal/modules/esm/loader:632:21)
+    at defaultImportModuleDynamicallyForScript (node:internal/modules/esm/utils:240:31)
+    at importModuleDynamicallyCallback (node:internal/modules/esm/utils:264:12)
+    at eval (eval at esmImport (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1188:29), <anonymous>:1:1)
+    at esmImport (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1188:29)
+    at requireOrImport (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1192:18)
+    at loadUserConfig (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1398:52)
+    at loadConfig (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1405:28)
+    at Object.loadConfigFromFile (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1634:10)
+    at runTests (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/cli/testActions.js:44:18)
+    at _Command.<anonymous> (/home/hatch/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/program.js:55:7) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}

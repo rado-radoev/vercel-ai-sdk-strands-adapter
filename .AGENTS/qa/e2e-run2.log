@@ -1,0 +1,371 @@
+
+> strands-ai-sdk-adapter@0.1.0 test:e2e
+> node e2e/run.mjs
+
+[e2e:pack] building adapter and packing tarball
+
+> strands-ai-sdk-adapter@0.1.0 build
+> tsc -b tsconfig.build.json
+
+[e2e:pack] tarball: strands-ai-sdk-adapter-0.1.0.tgz
+[e2e:app] copying Next.js example and installing tarball
+
+added 190 packages in 15s
+[e2e:mock] starting mock AgentCore on 18080
+mock-agentcore listening at http://127.0.0.1:18080 (POST /invocations, GET /ping)
+[e2e:app] building Next.js example
+
+> nextjs-agentcore-example@0.1.0 build
+> next build
+
+▲ Next.js 16.5.3 (Turbopack)
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter/e2e/.app/package-lock.json
+
+✓ Running next.config.ts took 158ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 13.2s
+  Running TypeScript ...
+  Finished TypeScript in 5.5s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/3) ...
+✓ Generating static pages using 3 workers (3/3) in 311ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/agent
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+[e2e:app] starting Next on 13000
+▲ Next.js 16.5.3
+- Local:         http://localhost:13000
+- Network:       http://198.19.0.2:13000
+✓ Ready in 208ms
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter/package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter/e2e/.app/package-lock.json
+
+✓ Running next.config.ts took 74ms
+[e2e:playwright] installing e2e dependencies
+
+added 3 packages in 2s
+[e2e:playwright] ensuring Chromium is installed
+[e2e:playwright] running E1-E12
+
+Running 13 tests using 1 worker
+
+  ✘   1 chat.spec.ts:51:1 › E1 text stream renders incrementally (1.8s)
+  ✓   2 chat.spec.ts:69:1 › E2 reasoning renders in a details part (1.6s)
+  ✘   3 chat.spec.ts:80:1 › E3 tool call streams input then output (15.8s)
+  ✘   4 chat.spec.ts:97:1 › E4 parallel tools resolve out of order (16.6s)
+  ✘   5 chat.spec.ts:111:1 › E5 tool error renders and the agent recovers (15.8s)
+  ✓   6 chat.spec.ts:124:1 › E6 mid-stream error is masked in the UI (954ms)
+  ✓   7 chat.spec.ts:135:1 › E7a client stop disconnects the mock within 1s (2.9s)
+  ✘   8 chat.spec.ts:157:1 › E7b server cancel finishes as interrupted (16.0s)
+  ✘   9 chat.spec.ts:168:1 › E8 multi-turn history reaches the mock intact (15.7s)
+  ✓  10 chat.spec.ts:195:1 › E9 regenerate replaces the assistant message (2.4s)
+  ✓  11 chat.spec.ts:215:1 › E10 pre-stream 424 surfaces as a masked error (808ms)
+  ✘  12 chat.spec.ts:225:1 › E11 approval flow executes the tool after approval (16.5s)
+  ✓  13 chat.spec.ts:245:1 › E12 legacy wire events render like native ones (1.1s)
+
+
+  1) chat.spec.ts:51:1 › E1 text stream renders incrementally ──────────────────────────────────────
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 3
+    Received:    1
+
+      59 |   );
+      60 |   const firstTokenMs = Date.now() - startedAt;
+    > 61 |   expect(states.length).toBeGreaterThanOrEqual(3);
+         |                         ^
+      62 |   expect(states.at(-1)).toBe("Hello from the mock agent.");
+      63 |   await expect(page.getByTestId("finish-reason")).toHaveText("stop");
+      64 |   expect(errors).toEqual([]);
+        at /home/hatch/workspace/strands-ai-sdk-adapter/e2e/chat.spec.ts:61:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/chat-E1-text-stream-renders-incrementally/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/chat-E1-text-stream-renders-incrementally/error-context.md
+
+    Error Context: test-results/chat-E1-text-stream-renders-incrementally/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/chat-E1-text-stream-renders-incrementally/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/chat-E1-text-stream-renders-incrementally/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) chat.spec.ts:80:1 › E3 tool call streams input then output ────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByTestId('tool-output')
+    Expected: "8"
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" getByTestId('tool-output') with timeout 15000ms
+      - waiting for getByTestId('tool-output')
+
+
+      84 |   await expect(card).toBeVisible();
+      85 |   await expect(card).toHaveAttribute("data-tool-name", "calculator");
+    > 86 |   await expect(page.getByTestId("tool-output")).toHaveText("8");
+         |                                                 ^
+      87 |   await expect(card).toHaveAttribute("data-state", "output-available");
+      88 |   await expect(assistantText(page).last()).toHaveText("The answer is 8.");
+      89 |   await waitForStatus(page, "ready");
+        at /home/hatch/workspace/strands-ai-sdk-adapter/e2e/chat.spec.ts:86:49
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/chat-E3-tool-call-streams-input-then-output/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/chat-E3-tool-call-streams-input-then-output/error-context.md
+
+    Error Context: test-results/chat-E3-tool-call-streams-input-then-output/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/chat-E3-tool-call-streams-input-then-output/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/chat-E3-tool-call-streams-input-then-output/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) chat.spec.ts:97:1 › E4 parallel tools resolve out of order ────────────────────────────────────
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-testid="tool-card"][data-state="output-available"]')
+    Expected: 2
+    Received: 0
+    Timeout:  15000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-testid="tool-card"][data-state="output-available"]') with timeout 15000ms
+      - waiting for locator('[data-testid="tool-card"][data-state="output-available"]')
+        34 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      101 |   await expect(
+      102 |     page.locator('[data-testid="tool-card"][data-state="output-available"]'),
+    > 103 |   ).toHaveCount(2);
+          |     ^
+      104 |   await expect(assistantText(page).last()).toContainText("12:00 PM");
+      105 |   await waitForStatus(page, "ready");
+      106 |   expect(errors).toEqual([]);
+        at /home/hatch/workspace/strands-ai-sdk-adapter/e2e/chat.spec.ts:103:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/chat-E4-parallel-tools-resolve-out-of-order/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/chat-E4-parallel-tools-resolve-out-of-order/error-context.md
+
+    Error Context: test-results/chat-E4-parallel-tools-resolve-out-of-order/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/chat-E4-parallel-tools-resolve-out-of-order/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/chat-E4-parallel-tools-resolve-out-of-order/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) chat.spec.ts:111:1 › E5 tool error renders and the agent recovers ─────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('tool-card')
+    Expected: "output-error"
+    Received: "input-available"
+    Timeout:  15000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('tool-card') with timeout 15000ms
+      - waiting for getByTestId('tool-card')
+        - locator resolved to <div data-testid="tool-card" data-tool-name="calculator" data-state="input-streaming" data-tool-call-id="tooluse_1">…</div>
+        - unexpected value "input-streaming"
+        30 × locator resolved to <div data-testid="tool-card" data-tool-name="calculator" data-state="input-available" data-tool-call-id="tooluse_1">…</div>
+           - unexpected value "input-available"
+
+
+      113 |   await sendMessage(page, "add 5+3");
+      114 |   const card = page.getByTestId("tool-card");
+    > 115 |   await expect(card).toHaveAttribute("data-state", "output-error");
+          |                      ^
+      116 |   await expect(page.getByTestId("tool-output")).toContainText("tool exploded");
+      117 |   await expect(assistantText(page).last()).toContainText("answer directly: 8");
+      118 |   await waitForStatus(page, "ready");
+        at /home/hatch/workspace/strands-ai-sdk-adapter/e2e/chat.spec.ts:115:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/chat-E5-tool-error-renders-and-the-agent-recovers/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/chat-E5-tool-error-renders-and-the-agent-recovers/error-context.md
+
+    Error Context: test-results/chat-E5-tool-error-renders-and-the-agent-recovers/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/chat-E5-tool-error-renders-and-the-agent-recovers/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/chat-E5-tool-error-renders-and-the-agent-recovers/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) chat.spec.ts:157:1 › E7b server cancel finishes as interrupted ────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('finish-reason')
+    Expected: "interrupted"
+    Received: "other"
+    Timeout:  15000ms
+
+    Call log:
+      - Expect "toHaveText" getByTestId('finish-reason') with timeout 15000ms
+      - waiting for getByTestId('finish-reason')
+        - locator resolved to <p data-testid="finish-reason"></p>
+        - unexpected value ""
+        33 × locator resolved to <p data-testid="finish-reason">other</p>
+           - unexpected value "other"
+
+
+      159 |   await sendMessage(page, "cancel me");
+      160 |   await expect(assistantText(page).first()).toContainText("Working");
+    > 161 |   await expect(page.getByTestId("finish-reason")).toHaveText("interrupted");
+          |                                                   ^
+      162 |   await waitForStatus(page, "ready");
+      163 |   expect(errors).toEqual([]);
+      164 |   await screenshot(page, "E7b-server-cancel");
+        at /home/hatch/workspace/strands-ai-sdk-adapter/e2e/chat.spec.ts:161:51
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/chat-E7b-server-cancel-finishes-as-interrupted/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/chat-E7b-server-cancel-finishes-as-interrupted/error-context.md
+
+    Error Context: test-results/chat-E7b-server-cancel-finishes-as-interrupted/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/chat-E7b-server-cancel-finishes-as-interrupted/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/chat-E7b-server-cancel-finishes-as-interrupted/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) chat.spec.ts:168:1 › E8 multi-turn history reaches the mock intact ────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByTestId('tool-output')
+    Expected: "8"
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" getByTestId('tool-output') with timeout 15000ms
+      - waiting for getByTestId('tool-output')
+
+
+      169 |   const errors = await openScenario(page, "tool");
+      170 |   await sendMessage(page, "What is 5+3?");
+    > 171 |   await expect(page.getByTestId("tool-output")).toHaveText("8");
+          |                                                 ^
+      172 |   await waitForStatus(page, "ready");
+      173 |   await sendMessage(page, "Now 10+20?");
+      174 |   await expect(assistantText(page).last()).toHaveText("The answer is 30.");
+        at /home/hatch/workspace/strands-ai-sdk-adapter/e2e/chat.spec.ts:171:49
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/chat-E8-multi-turn-history-reaches-the-mock-intact/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/chat-E8-multi-turn-history-reaches-the-mock-intact/error-context.md
+
+    Error Context: test-results/chat-E8-multi-turn-history-reaches-the-mock-intact/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/chat-E8-multi-turn-history-reaches-the-mock-intact/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/chat-E8-multi-turn-history-reaches-the-mock-intact/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) chat.spec.ts:225:1 › E11 approval flow executes the tool after approval ───────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('tool-card')
+    Expected: "output-available"
+    Received: "approval-responded"
+    Timeout:  15000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('tool-card') with timeout 15000ms
+      - waiting for getByTestId('tool-card')
+        34 × locator resolved to <div data-testid="tool-card" data-tool-name="calculator" data-tool-call-id="tooluse_1" data-state="approval-responded">…</div>
+           - unexpected value "approval-responded"
+
+
+      230 |   await expect(page.getByTestId("approve-button")).toBeVisible();
+      231 |   await page.getByTestId("approve-button").click();
+    > 232 |   await expect(card).toHaveAttribute("data-state", "output-available");
+          |                      ^
+      233 |   await expect(page.getByTestId("tool-output")).toHaveText("8");
+      234 |   await expect(assistantText(page).last()).toHaveText("The answer is 8.");
+      235 |   await waitForStatus(page, "ready");
+        at /home/hatch/workspace/strands-ai-sdk-adapter/e2e/chat.spec.ts:232:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/chat-E11-approval-flow-executes-the-tool-after-approval/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/chat-E11-approval-flow-executes-the-tool-after-approval/error-context.md
+
+    Error Context: test-results/chat-E11-approval-flow-executes-the-tool-after-approval/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/chat-E11-approval-flow-executes-the-tool-after-approval/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/chat-E11-approval-flow-executes-the-tool-after-approval/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7 failed
+    chat.spec.ts:51:1 › E1 text stream renders incrementally ───────────────────────────────────────
+    chat.spec.ts:80:1 › E3 tool call streams input then output ─────────────────────────────────────
+    chat.spec.ts:97:1 › E4 parallel tools resolve out of order ─────────────────────────────────────
+    chat.spec.ts:111:1 › E5 tool error renders and the agent recovers ──────────────────────────────
+    chat.spec.ts:157:1 › E7b server cancel finishes as interrupted ─────────────────────────────────
+    chat.spec.ts:168:1 › E8 multi-turn history reaches the mock intact ─────────────────────────────
+    chat.spec.ts:225:1 › E11 approval flow executes the tool after approval ────────────────────────
+  6 passed (1.9m)

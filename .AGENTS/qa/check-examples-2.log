@@ -1,0 +1,175 @@
+
+> strands-ai-sdk-adapter@0.1.0 check:examples
+> node scripts/check-examples.mjs
+
+
+=== build adapter ===
+
+> strands-ai-sdk-adapter@0.1.0 build
+> tsc -b tsconfig.build.json
+
+
+=== typecheck mock-agentcore ===
+
+> mock-agentcore-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== test mock-agentcore ===
+
+> mock-agentcore-example@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter/examples/mock-agentcore[39m
+
+ [32m✓[39m src/server.test.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 4314[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m
+[2m   Start at [22m 11:00:17
+[2m   Duration [22m 4.78s[2m (tests 95%, transform 4%, import 1%)[22m
+
+
+=== typecheck nextjs-agentcore ===
+
+> nextjs-agentcore-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== typecheck agentcore-entrypoint ===
+agentcore-entrypoint/index.ts(81,19): error TS2379: Argument of type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message' is not assignable to parameter of type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'content' are incompatible.
+    Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock[]' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock[]'.
+      Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock'.
+        Type 'ToolResultBlock' is not assignable to type 'ContentBlock'.
+          Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ToolResultBlock' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ToolResultBlock' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+            Types of property 'content' are incompatible.
+              Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ToolResultContent[]' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ToolResultContent[]'.
+                Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ToolResultContent' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ToolResultContent'.
+                  Type 'ImageBlock' is not assignable to type 'ToolResultContent'.
+                    Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/media", { with: { "resolution-mode": "import" } }).ImageBlock' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/media", { with: { "resolution-mode": "import" } }).ImageBlock' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+                      Types have separate declarations of a private property '_convertSource'.
+agentcore-entrypoint/index.ts(84,9): error TS2322: Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message[]' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message[]'.
+  Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+    Types of property 'content' are incompatible.
+      Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock[]' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock[]'.
+        Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock'.
+          Type 'AudioBlock' is not assignable to type 'ContentBlock'.
+            Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/media", { with: { "resolution-mode": "import" } }).AudioBlock' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/media", { with: { "resolution-mode": "import" } }).AudioBlock'.
+              Types have separate declarations of a private property '_convertSource'.
+agentcore-entrypoint/index.ts(85,9): error TS2322: Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message[]' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message[]'.
+  Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).Message' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+    Types of property 'content' are incompatible.
+      Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock[]' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock[]'.
+        Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/messages", { with: { "resolution-mode": "import" } }).ContentBlock'.
+          Type 'AudioBlock' is not assignable to type 'ContentBlock'.
+            Type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/node_modules/@strands-agents/sdk/dist/src/types/media", { with: { "resolution-mode": "import" } }).AudioBlock' is not assignable to type 'import("/home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/node_modules/@strands-agents/sdk/dist/src/types/media", { with: { "resolution-mode": "import" } }).AudioBlock'.
+              Types have separate declarations of a private property '_convertSource'.
+
+=== build nextjs-agentcore ===
+
+> nextjs-agentcore-example@0.1.0 build
+> next build
+
+▲ Next.js 16.5.3 (Turbopack)
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter/examples/nextjs-agentcore/package-lock.json
+
+✓ Running next.config.ts took 148ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 14.6s
+  Running TypeScript ...
+
+  We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+  	- include was updated to add '.next/dev/types/**/*.ts'
+
+  Finished TypeScript in 5.4s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/3) ...
+✓ Generating static pages using 3 workers (3/3) in 380ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/agent
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+=== typecheck in-process-strands ===
+
+> in-process-strands-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== typecheck custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 typecheck
+> tsc --noEmit
+
+
+=== test custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter/examples/custom-contract-layer[39m
+
+ [32m✓[39m src/redact.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/citations.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m   Start at [22m 11:01:02
+[2m   Duration [22m 719ms[2m (transform 77%, import 17%, tests 3%, worker 3%)[22m
+
+
+=== demo custom-contract-layer ===
+
+> custom-contract-layer-example@0.1.0 demo
+> tsx src/demo.ts
+
+transformed events:
+  run-started
+  step-started
+  text-start
+  text-delta
+  text-end
+  data
+  step-finished
+  run-finished
+final message parts:
+  {"type":"step-start"}
+  {"type":"text","text":"Reach me at [redacted-email] or call [redacted-phone]."}
+  {"type":"data","name":"citation","data":{"number":1,"sourceId":"src-1","kind":"url","title":"Example Docs","url":"https://example.com/docs"},"id":"src-1"}
+usage entries recorded: 2
+demo OK
+
+=== readme snippet sync ===
+README snippet sync check FAILED:
+  - README.md:32: block differs from examples/nextjs-agentcore/app/api/agent/route.ts#route-handler
+
+=== summary ===
+PASS  build adapter
+PASS  typecheck mock-agentcore
+PASS  test mock-agentcore
+PASS  typecheck nextjs-agentcore
+FAIL  typecheck agentcore-entrypoint
+PASS  build nextjs-agentcore
+PASS  typecheck in-process-strands
+PASS  typecheck custom-contract-layer
+PASS  test custom-contract-layer
+PASS  demo custom-contract-layer
+FAIL  readme snippet sync

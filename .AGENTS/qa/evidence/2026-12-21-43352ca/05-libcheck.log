@@ -1,0 +1,26 @@
+=== npm run check:libcheck ===
+
+> strands-ai-sdk-adapter@0.1.0 check:libcheck
+> node scripts/check-libcheck.mjs
+
+check:libcheck: 0 diagnostics total, 0 in dist/src, 0 in dependencies (reported, not fatal)
+check:libcheck OK
+exit: 0
+=== G5 BITE-PROOF: injected DoesNotExist into dist/index.d.ts; npm run check:libcheck (expect FAIL) ===
+
+> strands-ai-sdk-adapter@0.1.0 check:libcheck
+> node scripts/check-libcheck.mjs
+
+check:libcheck: 1 diagnostics total, 1 in dist/src, 0 in dependencies (reported, not fatal)
+dist/index.d.ts(30,33): error TS2304: Cannot find name 'DoesNotExist'.
+
+check:libcheck FAILED: diagnostics in this package's declarations
+check:libcheck exit: 1 (nonzero = bite confirmed)
+=== restored via npm run build; npm run check:libcheck (expect PASS) ===
+
+> strands-ai-sdk-adapter@0.1.0 check:libcheck
+> node scripts/check-libcheck.mjs
+
+check:libcheck: 0 diagnostics total, 0 in dist/src, 0 in dependencies (reported, not fatal)
+check:libcheck OK
+check:libcheck exit: 0

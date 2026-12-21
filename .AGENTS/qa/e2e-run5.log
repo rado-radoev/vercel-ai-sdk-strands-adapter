@@ -1,0 +1,83 @@
+
+> strands-ai-sdk-adapter@0.1.0 test:e2e
+> node e2e/run.mjs
+
+[e2e:pack] building adapter and packing tarball
+
+> strands-ai-sdk-adapter@0.1.0 build
+> tsc -b tsconfig.build.json
+
+[e2e:pack] tarball: strands-ai-sdk-adapter-0.1.0.tgz
+[e2e:app] copying Next.js example and installing tarball
+
+added 190 packages in 23s
+[e2e:mock] starting mock AgentCore on 18080
+mock-agentcore listening at http://127.0.0.1:18080 (POST /invocations, GET /ping)
+[e2e:app] building Next.js example
+
+> nextjs-agentcore-example@0.1.0 build
+> next build
+
+▲ Next.js 16.5.3 (Turbopack)
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter/e2e/.app/package-lock.json
+   * /home/hatch/workspace/strands-ai-sdk-adapter/e2e/package-lock.json
+
+✓ Running next.config.ts took 390ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 13.3s
+  Running TypeScript ...
+  Finished TypeScript in 5.9s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/3) ...
+✓ Generating static pages using 3 workers (3/3) in 216ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/agent
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+[e2e:app] starting Next on 13000
+▲ Next.js 16.5.3
+- Local:         http://localhost:13000
+- Network:       http://198.19.0.2:13000
+✓ Ready in 165ms
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/hatch/workspace/strands-ai-sdk-adapter/package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * /home/hatch/workspace/strands-ai-sdk-adapter/e2e/.app/package-lock.json
+   * /home/hatch/workspace/strands-ai-sdk-adapter/e2e/package-lock.json
+
+✓ Running next.config.ts took 45ms
+[e2e:playwright] ensuring Chromium is installed
+[e2e:playwright] running E1-E12
+
+Running 13 tests using 1 worker
+
+  ✓   1 chat.spec.ts:51:1 › E1 text stream renders incrementally (3.7s)
+  ✓   2 chat.spec.ts:69:1 › E2 reasoning renders in a details part (1.4s)
+  ✓   3 chat.spec.ts:80:1 › E3 tool call streams input then output (1.8s)
+  ✓   4 chat.spec.ts:97:1 › E4 parallel tools resolve out of order (2.1s)
+  ✓   5 chat.spec.ts:111:1 › E5 tool error renders and the agent recovers (1.7s)
+  ✓   6 chat.spec.ts:124:1 › E6 mid-stream error is masked in the UI (885ms)
+  ✓   7 chat.spec.ts:135:1 › E7a client stop disconnects the mock within 1s (2.8s)
+  ✓   8 chat.spec.ts:157:1 › E7b server cancel finishes as interrupted (999ms)
+  ✓   9 chat.spec.ts:171:1 › E8 multi-turn history reaches the mock intact (3.2s)
+  ✓  10 chat.spec.ts:198:1 › E9 regenerate replaces the assistant message (6.0s)
+  ✓  11 chat.spec.ts:218:1 › E10 pre-stream 424 surfaces as a masked error (563ms)
+  ✓  12 chat.spec.ts:228:1 › E11 approval flow executes the tool after approval (2.1s)
+  ✓  13 chat.spec.ts:248:1 › E12 legacy wire events render like native ones (794ms)
+
+  13 passed (29.7s)

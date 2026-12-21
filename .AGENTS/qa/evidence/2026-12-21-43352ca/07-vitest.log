@@ -1,0 +1,142 @@
+=== npm run test ===
+
+> strands-ai-sdk-adapter@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter-b7[39m
+
+ [32m✓[39m src/strands/fixtures.test.ts [2m([22m[2m104 tests[22m[2m)[22m[33m 3317[2mms[22m[39m
+   [32m✓[39m AgentCore fixture legs (TEST-PLAN §2.2/§2.4) [2m(12)[22m
+     [33m[2m✓[22m[39m F27 F24 SSE bytes parse identically at every split offset[33m 2805[2mms[22m[39m
+ [32m✓[39m src/test-utils/record-fixtures.test.ts [2m([22m[2m28 tests[22m[2m)[22m[33m 2844[2mms[22m[39m
+   [32m✓[39m QA2-D42 recorded fixtures match real SDK runs [2m(27)[22m
+     [33m[2m✓[22m[39m F20 F20-retry-restream re-records identically[33m 400[2mms[22m[39m
+     [33m[2m✓[22m[39m TC-S07b TC-S07b-content-free-retry re-records identically[33m 1772[2mms[22m[39m
+ [32m✓[39m src/agentcore/sse.test.ts [2m([22m[2m22 tests[22m[2m)[22m[33m 3615[2mms[22m[39m
+   [32m✓[39m parseSseStream [2m(22)[22m
+     [33m[2m✓[22m[39m P3: F24 fixture bytes parse identically at every single byte offset[33m 3123[2mms[22m[39m
+     [33m[2m✓[22m[39m P3: generated frames with random chunkings preserve frames[33m 381[2mms[22m[39m
+ [32m✓[39m src/core/translator/property.test.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 4471[2mms[22m[39m
+   [32m✓[39m P4: id-pairing invariant over random event soup [2m(2)[22m
+     [33m[2m✓[22m[39m P4: canonical soup intents always pair, terminate exactly once, and close every block[33m 422[2mms[22m[39m
+     [33m[2m✓[22m[39m P4: Strands soup passes both oracles with terminateOnError and one terminal outcome[33m 3994[2mms[22m[39m
+ [32m✓[39m src/core/properties-p2-p5-p6.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 11580[2mms[22m[39m
+   [32m✓[39m P2: tool-JSON split invariance [2m(1)[22m
+     [33m[2m✓[22m[39m P2: fragments forward verbatim and the parsed input equals the original value[33m 2721[2mms[22m[39m
+   [32m✓[39m P5: tool-id non-contamination [2m(2)[22m
+     [33m[2m✓[22m[39m P5: interleaved canonical fragments and shuffled outputs stay with their own call[33m 4317[2mms[22m[39m
+     [33m[2m✓[22m[39m P5: Strands sequential tool blocks with shuffled results attach outputs to their own call[33m 3506[2mms[22m[39m
+   [32m✓[39m P6: duplicate-suppression [2m(2)[22m
+     [33m[2m✓[22m[39m P6: deltas plus assembled block plus assembled message render the text exactly once[33m 497[2mms[22m[39m
+     [33m[2m✓[22m[39m P6: block-only text (assembled block and message, no deltas) renders exactly once[33m 495[2mms[22m[39m
+ [32m✓[39m src/core/properties-p7-p11.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 2209[2mms[22m[39m
+   [32m✓[39m P7: abort totality [2m(2)[22m
+     [33m[2m✓[22m[39m P7: abort at any event index terminates, runs upstream finally once, and emits no error[33m 602[2mms[22m[39m
+     [33m[2m✓[22m[39m P7: abort during a hanging upstream pull still settles as aborted[33m 1106[2mms[22m[39m
+   [32m✓[39m P11: redaction accumulation [2m(1)[22m
+     [33m[2m✓[22m[39m P11: accumulated text never contains the redacted span and other blocks are unchanged[33m 498[2mms[22m[39m
+ [32m✓[39m src/agentcore/payload.test.ts [2m([22m[2m35 tests[22m[2m)[22m[33m 3196[2mms[22m[39m
+   [32m✓[39m buildAgentCorePayload B4 regressions (ADR-038/044, QA2-D50) [2m(7)[22m
+     [33m[2m✓[22m[39m oversized payloads throw AdapterInputError[33m 2916[2mms[22m[39m
+ [32m✓[39m src/strands/messages.test.ts [2m([22m[2m36 tests[22m[2m)[22m[33m 1003[2mms[22m[39m
+   [32m✓[39m P1: message round-trips (lossless subset) [2m(5)[22m
+     [33m[2m✓[22m[39m P1: canonical → Strands → canonical is the identity on the lossless subset[33m 435[2mms[22m[39m
+     [33m[2m✓[22m[39m P1: canonical → UI → canonical is the identity on the lossless subset[33m 482[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/fixture-oracle.test.ts [2m([22m[2m98 tests[22m[2m)[22m[33m 1075[2mms[22m[39m
+ [32m✓[39m src/next/handler.test.ts [2m([22m[2m58 tests[22m[2m)[22m[33m 1791[2mms[22m[39m
+   [32m✓[39m createRouteHandler [2m(31)[22m
+     [33m[2m✓[22m[39m TC-H08 default cap is exactly 10_000_000 bytes[33m 414[2mms[22m[39m
+     [33m[2m✓[22m[39m TC-H16 slow consumer keeps transport pulls bounded[33m 401[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/oracle.test.ts [2m([22m[2m56 tests[22m[2m)[22m[33m 896[2mms[22m[39m
+ [32m✓[39m src/next/handler-coverage.test.ts [2m([22m[2m72 tests[22m[2m)[22m[33m 641[2mms[22m[39m
+ [32m✓[39m src/agentcore/session-id-property.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 309[2mms[22m[39m
+ [32m✓[39m src/testing/oracle.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 419[2mms[22m[39m
+   [32m✓[39m readFinalUIMessage [2m(4)[22m
+     [33m[2m✓[22m[39m accumulates a valid chunk stream into the final message[33m 405[2mms[22m[39m
+ [32m✓[39m src/core/coverage-gaps.test.ts [2m([22m[2m52 tests[22m[2m)[22m[33m 418[2mms[22m[39m
+ [32m✓[39m src/core/transforms.test.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 308[2mms[22m[39m
+ [32m✓[39m src/agentcore/source.test.ts [2m([22m[2m44 tests[22m[2m)[22m[32m 298[2mms[22m[39m
+ [32m✓[39m src/agentcore/transports.test.ts [2m([22m[2m20 tests[22m[2m)[22m[33m 303[2mms[22m[39m
+ [32m✓[39m src/core/accumulate.test.ts [2m([22m[2m29 tests[22m[2m)[22m[32m 101[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/chunks.test.ts [2m([22m[2m50 tests[22m[2m)[22m[32m 144[2mms[22m[39m
+ [32m✓[39m src/next/composed-approval.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 204[2mms[22m[39m
+ [32m✓[39m src/core/json.test.ts [2m([22m[2m20 tests[22m[2m)[22m[33m 313[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/request.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 43[2mms[22m[39m
+ [32m✓[39m src/core/abort.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 196[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/edges.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 107[2mms[22m[39m
+ [32m✓[39m src/strands/b2-regressions.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 187[2mms[22m[39m
+ [32m✓[39m src/core/translator/tool-tracker.test.ts [2m([22m[2m49 tests[22m[2m)[22m[32m 36[2mms[22m[39m
+ [32m✓[39m src/compose.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 92[2mms[22m[39m
+ [32m✓[39m src/strands/f29-multi-turn.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 223[2mms[22m[39m
+ [32m✓[39m src/next/chat-finish.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 105[2mms[22m[39m
+ [32m✓[39m src/strands/events.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 101[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/branches.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 188[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 105[2mms[22m[39m
+ [32m✓[39m src/strands/branches.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 84[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/agent-like.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 163[2mms[22m[39m
+ [32m✓[39m src/compose-coverage.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 174[2mms[22m[39m
+ [32m✓[39m src/core/bridge.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 107[2mms[22m[39m
+ [32m✓[39m src/strands/approval.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 43[2mms[22m[39m
+ [32m✓[39m src/core/coverage-gaps-accumulate.test.ts [2m([22m[2m52 tests[22m[2m)[22m[32m 102[2mms[22m[39m
+ [32m✓[39m src/core/translator/transition.test.ts [2m([22m[2m34 tests[22m[2m)[22m[32m 31[2mms[22m[39m
+ [32m✓[39m src/strands/coverage.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 85[2mms[22m[39m
+ [32m✓[39m src/core/translator/driver-abort.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 98[2mms[22m[39m
+ [32m✓[39m src/core/translator/step-deferral.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/branches.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m src/agentcore/legacy.test.ts [2m([22m[2m25 tests[22m[2m)[22m[32m 92[2mms[22m[39m
+ [32m✓[39m src/agentcore/coverage-gaps.test.ts [2m([22m[2m35 tests[22m[2m)[22m[32m 85[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-in.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+ [32m✓[39m src/testing/scenarios.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 90[2mms[22m[39m
+ [32m✓[39m src/core/translator/driver.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/strands/branches4.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 82[2mms[22m[39m
+ [32m✓[39m src/agentcore/normalize.test.ts [2m([22m[2m35 tests[22m[2m)[22m[32m 34[2mms[22m[39m
+ [32m✓[39m src/strands/branches2.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 73[2mms[22m[39m
+ [32m✓[39m src/strands/branches6.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 72[2mms[22m[39m
+ [32m✓[39m src/strands/branches5.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 71[2mms[22m[39m
+ [32m✓[39m src/testing/mock-transport.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 75[2mms[22m[39m
+ [32m✓[39m src/strands-sdk/contract-v119.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 81[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-out.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m src/testing/scripted-source.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/strands/guards.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 79[2mms[22m[39m
+ [32m✓[39m src/core/observers.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/strands/dialect-port.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 70[2mms[22m[39m
+ [32m✓[39m src/testing/collect.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+ [32m✓[39m src/core/data-names.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/deserialize-error.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/strands/branches7.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 63[2mms[22m[39m
+ [32m✓[39m src/core/events.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/core/translator/tool-common.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/agentcore/legacy-fixtures.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+ [32m✓[39m src/core/translator/sanitize-coverage.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 39[2mms[22m[39m
+ [32m✓[39m src/core/warnings.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/strands/guards-coverage.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 75[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/tool-output.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m src/strands/wire-tool-result.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m src/strands/branches3.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 73[2mms[22m[39m
+ [32m✓[39m src/core/branches.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+ [32m✓[39m src/strands/interrupt-responses.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/core/coverage-gaps-settled.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/agentcore/async-queue.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/testing/canonical-events.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/core/frontier.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/testing/sse-fixture.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 67[2mms[22m[39m
+ [32m✓[39m src/core/errors.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 21[2mms[22m[39m
+ [32m✓[39m src/testing/fixtures.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 77[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/messages-in-parts.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/testing/ids.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/core/event-guards.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/core/translator/step-tracker.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m src/agentcore/factory-validation.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 61[2mms[22m[39m
+ [32m✓[39m src/core/ids.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/core/limits.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m90 passed[39m[22m[90m (90)[39m
+[2m      Tests [22m [1m[32m1579 passed[39m[22m[90m (1579)[39m
+[2m   Start at [22m 19:17:03
+[2m   Duration [22m 37.51s[2m (tests 64%, import 31%, transform 3%, worker 2%)[22m
+
+[2m    Isolate [22m [33m90 workers spawned[39m[2m · ~459ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~13.30s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+exit: 0

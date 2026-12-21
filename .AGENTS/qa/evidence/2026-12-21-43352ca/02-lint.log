@@ -1,0 +1,19 @@
+=== npm run lint ===
+
+> strands-ai-sdk-adapter@0.1.0 lint
+> eslint .
+
+exit: 0
+=== G2 BITE-PROOF: npx eslint src/bite-probe.ts (expect FAIL: no-nested-ternary + no-floating-promises) ===
+
+/home/hatch/workspace/strands-ai-sdk-adapter-b7/src/bite-probe.ts
+  1:8   error  Async function 'biteProbe' has no 'await' expression                                                                                                                @typescript-eslint/require-await
+  2:17  error  Do not nest ternary expressions                                                                                                                                     no-nested-ternary
+  2:28  error  Unnecessary conditional, value is always falsy                                                                                                                      @typescript-eslint/no-unnecessary-condition
+  2:28  error  Nested ternaries are banned. Extract an intermediate variable or use if/switch                                                                                      no-restricted-syntax
+  3:3   error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+✖ 5 problems (5 errors, 0 warnings)
+
+eslint exit: 1 (nonzero = bite confirmed)
+=== probe file deleted ===

@@ -1,0 +1,13 @@
+=== npx vitest run src/ai-sdk/fixture-oracle.test.ts src/ai-sdk/oracle.test.ts ===
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/strands-ai-sdk-adapter-b7[39m
+
+ [32m✓[39m src/ai-sdk/oracle.test.ts [2m([22m[2m56 tests[22m[2m)[22m[33m 477[2mms[22m[39m
+ [32m✓[39m src/ai-sdk/fixture-oracle.test.ts [2m([22m[2m98 tests[22m[2m)[22m[33m 593[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m154 passed[39m[22m[90m (154)[39m
+[2m   Start at [22m 19:17:42
+[2m   Duration [22m 1.49s[2m (tests 49%, import 41%, transform 9%, worker 1%)[22m
+
+exit: 0

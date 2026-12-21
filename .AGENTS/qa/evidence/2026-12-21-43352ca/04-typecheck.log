@@ -1,0 +1,9 @@
+=== npm run typecheck ===
+
+> strands-ai-sdk-adapter@0.1.0 typecheck
+> tsc -b
+
+exit: 0
+=== grep -rn 'node:' src/core (expect empty) ===
+src/core/warnings.test.ts:1:import { readFileSync } from "node:fs";
+grep exit: 0 (1 = no hits)
